@@ -89,6 +89,10 @@ def esc(s):
 
 
 def build(works, collected, dead, date):
+    gallery_n = sum(1 for _d in (ROOT / "原画" / "画廊").iterdir() if _d.is_dir()
+                    for _f in _d.iterdir()
+                    if _f.is_file() and _f.suffix.lower() in
+                    {".jpg", ".jpeg", ".png", ".webp"})
     wall = [w for w in works if w.get("slug") and w["slug"] not in collected]
     wall.sort(key=lambda w: w["slug"])
     total = len(wall)
@@ -107,7 +111,7 @@ def build(works, collected, dead, date):
     L = []
     L.append("# 画廊索引")
     L.append("")
-    L.append(f"画廊里收了 102 张，原站另有 **{total} 件没进画廊**。"
+    L.append(f"画廊里收了 {gallery_n} 张，原站另有 **{total} 件没进画廊**。"
              f"这 {total} 件不是被漏掉了是**没法合规收**——"
              f"其中 **{n_unsigned} 件的作品页写着「原作者未标注」**，原站自己也不知道作者是谁。")
     L.append("")

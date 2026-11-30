@@ -1,0 +1,245 @@
+{
+ "clones": {
+  "clones": [
+   {
+    "count": 5,
+    "timestamp": "2026-11-16T00:00:00Z",
+    "uniques": 4
+   },
+   {
+    "count": 1,
+    "timestamp": "2026-11-17T00:00:00Z",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "timestamp": "2026-11-18T00:00:00Z",
+    "uniques": 2
+   },
+   {
+    "count": 6,
+    "timestamp": "2026-11-19T00:00:00Z",
+    "uniques": 6
+   },
+   {
+    "count": 4,
+    "timestamp": "2026-11-20T00:00:00Z",
+    "uniques": 4
+   },
+   {
+    "count": 33,
+    "timestamp": "2026-11-21T00:00:00Z",
+    "uniques": 19
+   },
+   {
+    "count": 7,
+    "timestamp": "2026-11-22T00:00:00Z",
+    "uniques": 5
+   },
+   {
+    "count": 45,
+    "timestamp": "2026-11-23T00:00:00Z",
+    "uniques": 21
+   },
+   {
+    "count": 38,
+    "timestamp": "2026-11-24T00:00:00Z",
+    "uniques": 22
+   },
+   {
+    "count": 9,
+    "timestamp": "2026-11-25T00:00:00Z",
+    "uniques": 6
+   },
+   {
+    "count": 20,
+    "timestamp": "2026-11-26T00:00:00Z",
+    "uniques": 14
+   },
+   {
+    "count": 6,
+    "timestamp": "2026-11-27T00:00:00Z",
+    "uniques": 6
+   },
+   {
+    "count": 30,
+    "timestamp": "2026-11-28T00:00:00Z",
+    "uniques": 19
+   },
+   {
+    "count": 44,
+    "timestamp": "2026-11-29T00:00:00Z",
+    "uniques": 23
+   }
+  ],
+  "count": 250,
+  "uniques": 132
+ },
+ "date": "2026-11-30",
+ "popular_paths": [
+  {
+   "count": 197,
+   "path": "/saya-ch/model-muses",
+   "title": "Overview",
+   "uniques": 136
+  },
+  {
+   "count": 49,
+   "path": "/saya-ch/model-muses/blob/master/docs/画廊.md",
+   "title": "/blob/master/docs/画廊.md",
+   "uniques": 32
+  },
+  {
+   "count": 39,
+   "path": "/saya-ch/model-muses/tree/master/原画",
+   "title": "/tree/master/原画",
+   "uniques": 26
+  },
+  {
+   "count": 26,
+   "path": "/saya-ch/model-muses/blob/master/docs/画廊索引.md",
+   "title": "/blob/master/docs/画廊索引.md",
+   "uniques": 8
+  },
+  {
+   "count": 25,
+   "path": "/saya-ch/model-muses/blob/master/原画/deepseek-ref.jpg",
+   "title": "/blob/master/原画/deepseek-ref.jpg",
+   "uniques": 19
+  },
+  {
+   "count": 23,
+   "path": "/saya-ch/model-muses/blob/master/原画/gemini-ref.jpg",
+   "title": "/blob/master/原画/gemini-ref.jpg",
+   "uniques": 19
+  },
+  {
+   "count": 22,
+   "path": "/saya-ch/model-muses/tree/master/原画/画廊/梗图",
+   "title": "/tree/master/原画/画廊/梗图",
+   "uniques": 4
+  },
+  {
+   "count": 20,
+   "path": "/saya-ch/model-muses/tree/master/原画/画廊",
+   "title": "/tree/master/原画/画廊",
+   "uniques": 12
+  },
+  {
+   "count": 15,
+   "path": "/saya-ch/model-muses/blob/master/原画/claude-ref.jpg",
+   "title": "/blob/master/原画/claude-ref.jpg",
+   "uniques": 13
+  },
+  {
+   "count": 14,
+   "path": "/saya-ch/model-muses/blob/master/原画/gpt-ref.jpg",
+   "title": "/blob/master/原画/gpt-ref.jpg",
+   "uniques": 13
+  }
+ ],
+ "popular_referrers": [
+  {
+   "count": 79,
+   "referrer": "Google",
+   "uniques": 59
+  },
+  {
+   "count": 31,
+   "referrer": "github.com",
+   "uniques": 20
+  },
+  {
+   "count": 7,
+   "referrer": "Bing",
+   "uniques": 3
+  },
+  {
+   "count": 1,
+   "referrer": "Baidu",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "referrer": "chat.qwen.ai",
+   "uniques": 1
+  }
+ ],
+ "repo": "saya-ch/model-muses",
+ "views": {
+  "count": 803,
+  "uniques": 179,
+  "views": [
+   {
+    "count": 52,
+    "timestamp": "2026-11-16T00:00:00Z",
+    "uniques": 12
+   },
+   {
+    "count": 53,
+    "timestamp": "2026-11-17T00:00:00Z",
+    "uniques": 11
+   },
+   {
+    "count": 27,
+    "timestamp": "2026-11-18T00:00:00Z",
+    "uniques": 9
+   },
+   {
+    "count": 45,
+    "timestamp": "2026-11-19T00:00:00Z",
+    "uniques": 9
+   },
+   {
+    "count": 31,
+    "timestamp": "2026-11-20T00:00:00Z",
+    "uniques": 14
+   },
+   {
+    "count": 140,
+    "timestamp": "2026-11-21T00:00:00Z",
+    "uniques": 19
+   },
+   {
+    "count": 63,
+    "timestamp": "2026-11-22T00:00:00Z",
+    "uniques": 18
+   },
+   {
+    "count": 25,
+    "timestamp": "2026-11-23T00:00:00Z",
+    "uniques": 13
+   },
+   {
+    "count": 36,
+    "timestamp": "2026-11-24T00:00:00Z",
+    "uniques": 10
+   },
+   {
+    "count": 24,
+    "timestamp": "2026-11-25T00:00:00Z",
+    "uniques": 13
+   },
+   {
+    "count": 163,
+    "timestamp": "2026-11-26T00:00:00Z",
+    "uniques": 23
+   },
+   {
+    "count": 31,
+    "timestamp": "2026-11-27T00:00:00Z",
+    "uniques": 10
+   },
+   {
+    "count": 43,
+    "timestamp": "2026-11-28T00:00:00Z",
+    "uniques": 17
+   },
+   {
+    "count": 70,
+    "timestamp": "2026-11-29T00:00:00Z",
+    "uniques": 15
+   }
+  ]
+ }
+}

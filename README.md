@@ -186,12 +186,12 @@
 <tr>
 <td width="170"><b>Muse（Meta）</b><br><a href="https://ai.meta.com/">官网</a> · <a href="https://huggingface.co/meta-muse">模型页</a> · <a href="https://github.com/meta-muse">GitHub</a></td>
 <td width="130" align="center"><a href="原画/muse-ref.jpg" title="点开看原图"><img src="原画/thumbs/muse.jpg" width="120"></a></td>
-<td>Muse 出自 Meta，是 Llama 之后 Meta 开放权重线的新代表：旗舰款 <b>MoE 稀疏架构</b>＋全系<b>原生多模态</b>（轻量档为稠密），面向 agent 任务优化；轻量档以 <b>Apache 2.0</b> 开放，旗舰开权重款走自有的 Muse 模型许可。</td>
+<td>Muse 出自 Meta，是 Llama 之后 Meta 开放权重线的新代表，分轻量与旗舰两档：轻量档用<b>稠密架构</b>配<b>感知编码器</b>，为消费级显存做了取舍；旗舰款改<b>稀疏 MoE</b>，把文本、图像、音频与视频接进同一上下文窗口。两档都从闭源的 Muse Spark <b>蒸馏</b>而来，定位是<b>端侧与长程 agent</b>——多步推理、工具调用与失败恢复。轻量档以 <b>Apache 2.0</b> 开放，旗舰开权重款走自有的 Muse 模型许可。</td>
 </tr>
 <tr>
 <td width="170"><b>Suno</b><br><a href="https://suno.com/">官网</a></td>
 <td width="130" align="center"><a href="原画/suno-ref.jpg" title="点开看原图"><img src="原画/thumbs/suno.jpg" width="120"></a></td>
-<td>Suno 出自 Suno AI是订阅制 AI 音乐创作平台：文本提示一次生成带人声的完整歌曲，<b>作曲、编曲与演唱</b>在同一次生成中完成；另有翻唱、续写与<b>分轨编辑</b>的产品线。</td>
+<td>Suno 出自 Suno AI，是订阅制 AI 音乐创作平台：给一句描述或自带歌词，<b>人声、编曲与曲式结构</b>在同一次生成里一起出来，而不是先出伴奏再配音。生成后可<b>续写</b>首尾、<b>换风格翻唱</b>、按段落重做，也能拆成最多 12 轨<b>分轨</b>导出到 DAW；<b>Persona / Voices</b> 把一首歌的音色抽出来跨曲复用，Voices 还能用本人声线演唱（需声纹验证）。往上还有多轨的 Suno Studio 工作台。</td>
 </tr>
 </table>
 

@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """重建 docs/画廊索引.md：站点全量 works 快照 − 画廊已收 ＝ 索引墙。
 
-数据源：站点源码仓库的 data/works.json（默认现下现用，可加 --works 指定本地快照）。
+数据源：站点 OpenAPI 快照（默认现下现用，可加 --works 指定本地快照）。
+  站点 2026-12 上线 DB 化架构，老的 data/works.json 已下线，改为
+  https://xn--pssy23gqgbz2d718b.com/open-api/v1/works/page/N.json（pageSize=100）。
 画廊已收：解析 docs/来源与版权.md「三之三」逐图总表里站内作品页链接的 slug。
 死亡登记：scripts/dead-links.txt 里的 /works/<slug>.html保留条目只在标题后标注。
 
 用法
-  python scripts/build_gallery_index.py --works _maint/works.json
-  python scripts/build_gallery_index.py --works _maint/works.json --check   # 只比对不写盘
+  python scripts/build_gallery_index.py --works _maint/works-2026-12-09.json
+  python scripts/build_gallery_index.py --works _maint/works-2026-12-09.json --check   # 只比对不写盘
 """
 
 import argparse
@@ -15,14 +17,14 @@ import html
 import json
 import re
 import sys
+import time
 import urllib.request
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://xn--pssy23gqgbz2d718b.com"
-WORKS_URL = ("https://raw.githubusercontent.com/lmy414/bluedafeiyu"
-             "/main/data/works.json")
+OPENAPI = SITE + "/open-api/v1"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
 
@@ -33,6 +35,10 @@ CHAR_NAMES = {
     "minimax": "MiniMax", "stepfun": "阶跃星辰", "mimo": "MiMo", "opencode": "OpenCode",
     "huggingface": "Hugging Face", "zcode": "ZCode", "rwkv": "RWKV",
     "perplexity": "Perplexity", "hunyuan": "混元", "novelai": "NovelAI", "llama": "Llama",
+    "codex": "Codex", "diandian": "点点", "gemma": "Gemma", "ling": "Ling",
+    "longcat": "LongCat", "mai": "MAI", "moss": "MOSS", "muse": "Muse",
+    "nemotron": "Nemotron", "unisound": "Unisound", "workbuddy": "WorkBuddy",
+    "liangzi": "梁子", "owner-picks": "站长自用",
 }
 TYPE_NAMES = {"standing": "立绘", "illustration": "插画", "meme": "梗图",
               "setting": "设定", "comic": "漫画", "other": "其他"}
@@ -40,12 +46,43 @@ TYPE_ORDER = ["standing", "illustration", "meme", "setting", "comic", "other"]
 PER_ROW = 8
 
 
+def char_of(w):
+    return w.get("characterId") or (w.get("characterIds") or ["other"])[0]
+
+
+def cat_of(w):
+    return (w.get("categoryIds") or ["other"])[0]
+
+
+def author_of(w):
+    return ((w.get("author") or {}).get("name") or "").strip()
+
+
+def thumb_of(w):
+    return ((w.get("image") or {}).get("thumbnailUrl") or "").strip()
+
+
+def page_of(w):
+    url = (w.get("url") or "").strip()
+    if url:
+        return url
+    return f"{SITE}/works/{w['slug']}.html"
+
+
 def load_works(path):
     if path:
         return json.loads(Path(path).read_text(encoding="utf-8"))
-    req = urllib.request.Request(WORKS_URL, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    idx_req = urllib.request.Request(OPENAPI + "/index.json", headers={"User-Agent": UA})
+    with urllib.request.urlopen(idx_req, timeout=60) as resp:
+        total_pages = json.loads(resp.read().decode("utf-8"))["totalPages"]
+    items = []
+    for p in range(1, total_pages + 1):
+        req = urllib.request.Request(f"{OPENAPI}/works/page/{p}.json",
+                                     headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            items.extend(json.loads(resp.read().decode("utf-8"))["items"])
+        time.sleep(0.3)
+    return items
 
 
 def collected_site_slugs():
@@ -80,10 +117,6 @@ def dead_slugs():
     return out
 
 
-def unsigned(work):
-    return not ((work.get("origin") or {}).get("author") or "").strip()
-
-
 def esc(s):
     return html.escape(s or "", quote=True)
 
@@ -96,17 +129,15 @@ def build(works, collected, dead, date):
     wall = [w for w in works if w.get("slug") and w["slug"] not in collected]
     wall.sort(key=lambda w: w["slug"])
     total = len(wall)
-    n_unsigned = sum(1 for w in wall if unsigned(w))
+    n_unsigned = sum(1 for w in wall if not author_of(w))
 
     by_char = {}
     for w in wall:
-        by_char.setdefault(w.get("characterId") or "other", []).append(w)
+        by_char.setdefault(char_of(w), []).append(w)
     order = sorted(by_char, key=lambda c: (-len(by_char[c]),
                                            min(w["slug"] for w in by_char[c])))
 
-    type_total = Counter()
-    for w in wall:
-        type_total[(w.get("categoryIds") or ["other"])[0]] += 1
+    type_total = Counter(cat_of(w) for w in wall)
 
     L = []
     L.append("# 画廊索引")
@@ -145,7 +176,7 @@ def build(works, collected, dead, date):
     for c in order:
         name = CHAR_NAMES.get(c, c)
         members = by_char[c]
-        u = sum(1 for w in members if unsigned(w))
+        u = sum(1 for w in members if not author_of(w))
         L.append(f"| **{name}** | {len(members)} | {u} | "
                  f"[看{name}的 {len(members)} 张](#{name}) |")
     L.append("")
@@ -160,7 +191,7 @@ def build(works, collected, dead, date):
     for c in order:
         name = CHAR_NAMES.get(c, c)
         members = by_char[c]
-        u = sum(1 for w in members if unsigned(w))
+        u = sum(1 for w in members if not author_of(w))
         L.append(f"## {name}")
         L.append("")
         L.append(f"{len(members)} 件未收其中 {u} 件原站未署名。"
@@ -168,7 +199,7 @@ def build(works, collected, dead, date):
         L.append("")
         by_type = {}
         for w in members:
-            by_type.setdefault((w.get("categoryIds") or ["other"])[0], []).append(w)
+            by_type.setdefault(cat_of(w), []).append(w)
         present = [t for t in TYPE_ORDER if t in by_type]
         L.append("| 类型 | 件数 | 跳转 |")
         L.append("| --- | --- | --- |")
@@ -183,14 +214,14 @@ def build(works, collected, dead, date):
             for i in range(0, len(rows), PER_ROW):
                 L.append("<table><tr>")
                 for w in rows[i:i + PER_ROW]:
-                    author = (w.get("origin") or {}).get("author") or "未署名"
+                    author = author_of(w) or "未署名"
                     title = f"{w.get('name') or w['slug']} · {author}"
                     if w["slug"] in dead:
                         title += " · 原作品页已下线"
                     L.append(
                         f'<td align="center" width="12%">'
-                        f'<a href="{SITE}/works/{w["slug"]}.html" title="{esc(title)}">'
-                        f'<img src="{SITE}/{w.get("thumbnailPath") or ""}" width="90">'
+                        f'<a href="{esc(page_of(w))}" title="{esc(title)}">'
+                        f'<img src="{esc(thumb_of(w))}" width="90">'
                         f"</a></td>")
                 L.append("</tr></table>")
                 L.append("")
@@ -212,7 +243,7 @@ def build(works, collected, dead, date):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--works", help="本地 works.json 快照路径（默认从站点仓库现下）")
+    ap.add_argument("--works", help="本地 works.json 快照路径（默认从站点 OpenAPI 现下）")
     ap.add_argument("--check", action="store_true", help="只比对不写盘")
     ap.add_argument("--date", default="", help="复核日期YYYY-MM-DD（默认今天）")
     args = ap.parse_args()

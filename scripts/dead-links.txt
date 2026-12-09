@@ -3,15 +3,18 @@
 # 用途：站点删页或上游改地址后，链接确实打不开，但条目本身要留档。
 # check_links.py 会跳过这里的 URL；如果某个 URL 又能访问了，脚本会提示从本文件移除。
 #
-# 格式：URL  #  发现日期  原因
-https://xn--pssy23gqgbz2d718b.com/works/claude202610240002.html  # 2026-11-11 原作品页被站点删除（画廊索引墙「Claude 娘在废墟草原上的午后茶会」）
-https://xn--pssy23gqgbz2d718b.com/works/deepseek202610020010.html  # 2026-11-11 原作品页被站点删除（画廊索引墙「小笨蛋模型」）
-https://xn--pssy23gqgbz2d718b.com/works/deepseek202610050002.html  # 2026-11-11 原作品页被站点删除（画廊索引墙「做噩梦了吗」）
-https://xn--pssy23gqgbz2d718b.com/works/deepseek202610050039.html  # 2026-11-11 原作品页被站点删除（画廊索引墙「噩梦」）
-https://xn--pssy23gqgbz2d718b.com/works/deepseek202610230023.html  # 2026-11-11 原作品页被站点删除（画廊索引墙「偷吃米饭被抓包的 DeepSeek 娘」）
-https://xn--pssy23gqgbz2d718b.com/submissions/previews/deepseek/d2cc76d9cec64054.webp  # 2026-11-11 随上述作品页一并失效（索引墙缩略图）
-https://xn--pssy23gqgbz2d718b.com/works/claude202611110001.html  # 2026-11-21 站点快照里有但作品页 404（画廊索引墙「Claude娘在联大讲台撕毁联合国宪章」）
-https://xn--pssy23gqgbz2d718b.com/works/claude202611110002.html  # 2026-11-21 站点快照里有但作品页 404（画廊索引墙「Claude娘在安理会举起小瓶子」）
-https://xn--pssy23gqgbz2d718b.com/works/deepseek202611110009.html  # 2026-11-21 站点快照里有但作品页 404（画廊索引墙「大海航行靠舵手」）
-https://xn--pssy23gqgbz2d718b.com/works/deepseek202611110010.html  # 2026-11-21 站点快照里有但作品页 404（画廊索引墙「在联大发言控诉帝国主义的鲸鱼娘」）
-https://xn--pssy23gqgbz2d718b.com/works/deepseek202611110011.html  # 2026-11-21 站点快照里有但作品页 404（画廊索引墙「AI娘的笑」）
+# 2026-12-09 清理：以下 12 条对应的作品页已从站点数据库彻底删除
+# （新版 OpenAPI 快照里连 slug 都没有了），索引墙重建时已不再收录，
+# 故整段注释掉——万一哪天恢复，取消注释即可重新纳入登记。
+# https://xn--pssy23gqgbz2d718b.com/works/claude202610240002.html  # 2026-11-11 原作品页被站点删除（画廊索引墙「Claude 娘在废墟草原上的午后茶会」）
+# https://xn--pssy23gqgbz2d718b.com/works/deepseek202610020010.html  # 2026-11-11 原作品页被站点删除（画廊索引墙「小笨蛋模型」）
+# https://xn--pssy23gqgbz2d718b.com/works/deepseek202610050002.html  # 2026-11-11 原作品页被站点删除（画廊索引墙「做噩梦了吗」）
+# https://xn--pssy23gqgbz2d718b.com/works/deepseek202610050039.html  # 2026-11-11 原作品页被站点删除（画廊索引墙「噩梦」）
+# https://xn--pssy23gqgbz2d718b.com/works/deepseek202610230023.html  # 2026-11-11 原作品页被站点删除（画廊索引墙「偷吃米饭被抓包的 DeepSeek 娘」）
+# https://xn--pssy23gqgbz2d718b.com/submissions/previews/deepseek/d2cc76d9cec64054.webp  # 2026-11-11 随上述作品页一并失效（索引墙缩略图）
+# https://xn--pssy23gqgbz2d718b.com/works/claude202611110001.html  # 2026-11-21 站点快照里有但作品页 404（画廊索引墙「Claude娘在联大讲台撕毁联合国宪章」）
+# https://xn--pssy23gqgbz2d718b.com/works/claude202611110002.html  # 2026-11-21 站点快照里有但作品页 404（画廊索引墙「Claude娘在安理会举起小瓶子」）
+# https://xn--pssy23gqgbz2d718b.com/works/deepseek202611110009.html  # 2026-11-21 站点快照里有但作品页 404（画廊索引墙「大海航行靠舵手」）
+# https://xn--pssy23gqgbz2d718b.com/works/deepseek202611110010.html  # 2026-11-21 站点快照里有但作品页 404（画廊索引墙「在联大发言控诉帝国主义的鲸鱼娘」）
+# https://xn--pssy23gqgbz2d718b.com/works/deepseek202611110011.html  # 2026-11-21 站点快照里有但作品页 404（画廊索引墙「AI娘的笑」）
+# https://xn--pssy23gqgbz2d718b.com/works/deepseek202610180003.html  # 2026-12-09 外链体检报 404（画廊索引墙「泡澡的DeepSeek娘」）

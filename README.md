@@ -26,7 +26,7 @@
 <tr>
 <td width="170"><b>DeepSeek</b><br><a href="https://www.deepseek.com/">官网</a> · <a href="https://api-docs.deepseek.com/">API 文档</a> · <a href="https://github.com/deepseek-ai">GitHub</a></td>
 <td width="130" align="center"><a href="原画/deepseek-ref.jpg" title="点开看原图"><img src="原画/thumbs/deepseek.jpg" width="120"></a></td>
-<td>DeepSeek（深度求索）背后是量化投资公司幻方量化，模型走稀疏 MoE 路线。注意力侧从早期的 <b>MLA</b> 换到<b>压缩稀疏注意力</b>——沿序列维度压 KV cache，现行架构已走成跨层共享 KV、复用稀疏索引的 <b>CSA2</b>，不再叠那层压缩注意力；结构上用<b>流形约束超连接</b>把残差映射约束到双随机矩阵流形，配 <b>Muon</b> 优化器稳收敛。训练保留<b>多 token 预测</b>，强化学习后训练走自研 <b>GRPO</b>；推理分非思考 / 高思考 / 极限三档，视觉侧以「<b>视觉原语</b>」把点与框坐标当推理单元。MIT 开放。</td>
+<td>DeepSeek（深度求索）背后是量化投资公司幻方量化，模型走稀疏 MoE 路线。注意力侧从早期的 <b>MLA</b> 换到<b>压缩稀疏注意力</b>——沿序列维度压 KV cache，现行架构已走成跨层共享 KV、复用稀疏索引的 <b>CSA2</b>，不再叠那层压缩注意力；结构上用<b>流形约束超连接</b>把残差映射约束到双随机矩阵流形，配 <b>Muon</b> 优化器稳收敛。训练已不再保留<b>多 token 预测</b>、改用 <b>DSpark</b> 推测解码，强化学习后训练走自研 <b>GRPO</b>；推理分非思考 / 高思考 / 极限三档，视觉侧以「<b>视觉原语</b>」把点与框坐标当推理单元。MIT 开放。</td>
 </tr>
 <tr>
 <td width="170"><b>GPT（OpenAI）</b><br><a href="https://openai.com/">官网</a> · <a href="https://platform.openai.com/docs">开发者文档</a> · <a href="https://github.com/openai">GitHub</a></td>
@@ -66,7 +66,7 @@
 <tr>
 <td width="170"><b>混元（腾讯）</b><br><a href="https://github.com/Tencent-Hunyuan">GitHub</a> · <a href="https://hunyuan.tencent.com/">混元官网</a></td>
 <td width="130" align="center"><a href="原画/hunyuan-ref.jpg" title="点开看原图"><img src="原画/thumbs/hunyuan.jpg" width="120"></a></td>
-<td>混元是腾讯自研的大模型系列，走<b>中文语料加全模态</b>路线，文本、图像、语音、视频与 3D 生成并行推进。深度依托腾讯云，微信侧已非默认底座，针对中文语境与本土知识优化。开源版本覆盖语言、<b>视频世界模型</b>与 <b>3D 重建</b>方向：前者按片段生成、过程中可用文字介入改写场景，后者能在单张消费级显卡上秒级重建 3D 世界。语言线以 <b>Apache 2.0</b> 发布，视频与 3D 线走<b>腾讯混元社区许可</b>，含地域限制。</td>
+<td>混元是腾讯自研的大模型系列，走<b>中文语料加全模态</b>路线，文本、图像、语音、视频与 3D 生成并行推进。深度依托腾讯云，微信侧已非默认底座，针对中文语境与本土知识优化。开源版本覆盖语言、<b>视频世界模型</b>与 <b>3D 重建</b>方向：前者按片段生成、过程中可用文字介入改写场景，后者能在单张消费级显卡上秒级重建 3D 世界。语言线与视频世界模型线以 <b>Apache 2.0</b> 发布，视频生成与 3D 线走<b>腾讯混元社区许可</b>，含地域限制。</td>
 </tr>
 <tr>
 <td width="170"><b>豆包 Seed（字节跳动）</b><br><a href="https://seed.bytedance.com/">Seed 官网</a> · <a href="https://www.volcengine.com/docs/ark">火山方舟文档</a> · <a href="https://github.com/volcengine">GitHub</a></td>
@@ -186,7 +186,7 @@
 <tr>
 <td width="170"><b>Muse（Meta）</b><br><a href="https://ai.meta.com/">官网</a> · <a href="https://huggingface.co/meta-muse">模型页</a> · <a href="https://github.com/meta-muse">GitHub</a></td>
 <td width="130" align="center"><a href="原画/muse-ref.jpg" title="点开看原图"><img src="原画/thumbs/muse.jpg" width="120"></a></td>
-<td>Muse 出自 Meta是 Llama 之后 Meta 开放权重线的新代表：<b>MoE 稀疏架构</b>＋<b>原生多模态</b>，面向 agent 任务优化；轻量档以 <b>Apache 2.0</b> 开放，旗舰开权重款走自有的 Muse 模型许可。</td>
+<td>Muse 出自 Meta，是 Llama 之后 Meta 开放权重线的新代表：旗舰款 <b>MoE 稀疏架构</b>＋全系<b>原生多模态</b>（轻量档为稠密），面向 agent 任务优化；轻量档以 <b>Apache 2.0</b> 开放，旗舰开权重款走自有的 Muse 模型许可。</td>
 </tr>
 <tr>
 <td width="170"><b>Suno</b><br><a href="https://suno.com/">官网</a></td>
@@ -270,6 +270,6 @@ AI娘原画/
 
 ---
 
-*最后更新：2026-11-29。主表新增 Muse、Suno（第 33、34 个对象，画师 B 站动态 11 月新作）。索引墙按站点快照（`data/works.json`，1953 件）重建为 1916 件；15 段技术描述按 11 月现况复核修订。溯源方式：抓取蓝色大肥鱼站 24 个角色页 + 全部 54 页作品列表 + 526 个作品详情页 → 解析 JSON-LD（创作者 / 版权声明 / 授权 / 尺寸 / 描述）→ 下载原图并逐张做完整性校验与白底特征检测 → 本目录图片与站点预览缩略图做整图灰度相关度匹配，22/22 命中相关度 1.000（完全一致）。文心一言娘不在该站作品库中，改由 [ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) 的 `参考原图/04_文心一言娘/` 取得同一画师的原始作品（1143×2048，白底坐姿全身，四角像素 255），整幅格式转换入库。ComfyUI 一张取自画师本人的 pixiv 合集（《一些更新》150718881 · p4，941×1672）。另 9 张（昇腾、阶跃星辰、JEV、LobeHub、GitHub Copilot、Microsoft Copilot、Cloudflare、Muse、Suno）取自画师 B 站动态，其中 8 张为透明底、整幅合成白底，Cloudflare 一张原图为白底。画廊 110 张同样整幅处理：21 张取自画师 B 站动态（透明底合成白底）、38 张取自站点原图仓、8 张取自 GitHub 开源项目、43 张取自蓝色大肥鱼档案馆，**横版与方图按原比例保存，未缩放、未裁切、未补齐**。**MiMo（小米）一张是主表里唯一的非 ZipZipPipe 作品**，出自画师 @甶丶（站点授权字段为 `license-cc-by-nc`，即署名 + 非商业），1024×1536 透明底，整幅合成白底。全程未做任何截图、裁切或切片。*
+*最后更新：2026-12-09。主表收录 34 个对象（Muse、Suno 为第 33、34 个），画廊 110 张，索引墙 1916 件。全部 34 段技术描述按 12 月现况复核：DeepSeek 改为 DSpark 推测解码、混元视频世界模型线为 Apache 2.0、Muse 轻量档为稠密架构。溯源方式：抓取蓝色大肥鱼站 24 个角色页 + 全部 54 页作品列表 + 526 个作品详情页 → 解析 JSON-LD（创作者 / 版权声明 / 授权 / 尺寸 / 描述）→ 下载原图并逐张做完整性校验与白底特征检测 → 本目录图片与站点预览缩略图做整图灰度相关度匹配，22/22 命中相关度 1.000（完全一致）。文心一言娘不在该站作品库中，改由 [ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) 的 `参考原图/04_文心一言娘/` 取得同一画师的原始作品（1143×2048，白底坐姿全身，四角像素 255），整幅格式转换入库。ComfyUI 一张取自画师本人的 pixiv 合集（《一些更新》150718881 · p4，941×1672）。另 9 张（昇腾、阶跃星辰、JEV、LobeHub、GitHub Copilot、Microsoft Copilot、Cloudflare、Muse、Suno）取自画师 B 站动态，其中 8 张为透明底、整幅合成白底，Cloudflare 一张原图为白底。画廊 110 张同样整幅处理：21 张取自画师 B 站动态（透明底合成白底）、38 张取自站点原图仓、8 张取自 GitHub 开源项目、43 张取自蓝色大肥鱼档案馆，**横版与方图按原比例保存，未缩放、未裁切、未补齐**。**MiMo（小米）一张是主表里唯一的非 ZipZipPipe 作品**，出自画师 @甶丶（站点授权字段为 `license-cc-by-nc`，即署名 + 非商业），1024×1536 透明底，整幅合成白底。全程未做任何截图、裁切或切片。*
 
 > **关于技术描述的时效性**：本表刻意只写**架构机制、能力方向、协议授权**这类相对稳定的结构性事实，**不写具体版本号、跑分、价格、份额与发布日期** —— 这些数字更新极快，写进仓库文档必然过期。每行末尾的官方链接是查证最新信息的入口，请以官方文档为准。

@@ -52,7 +52,7 @@
 <tr>
 <td width="170"><b>混元（腾讯）</b><br><a href="https://github.com/Tencent-Hunyuan">GitHub</a> · <a href="https://hunyuan.tencent.com/">混元官网</a></td>
 <td width="130" align="center"><a href="原画/hunyuan-ref.jpg" title="点开看原图"><img src="原画/thumbs/hunyuan.jpg" width="120"></a></td>
-<td>混元是腾讯自研的大模型系列，走<b>中文语料加全模态</b>路线，文本、图像、语音、视频与 3D 生成并行推进。深度依托腾讯云，微信侧已非默认底座，针对中文语境与本土知识优化。开源版本覆盖语言、<b>视频世界模型</b>与 <b>3D 重建</b>方向：前者按片段生成、过程中可用文字介入改写场景，后者能在单张消费级显卡上秒级重建 3D 世界。语言线与视频世界模型线以 <b>Apache 2.0</b> 发布，视频生成与 3D 线走<b>腾讯混元社区许可</b>，含地域限制。</td>
+<td>混元是腾讯自研的大模型系列，走<b>中文语料加全模态</b>路线，文本、图像、语音、视频与 3D 生成并行推进。深度依托腾讯云，微信侧已非默认底座，针对中文语境与本土知识优化。开源版本覆盖语言、<b>视频世界模型</b>与 <b>3D 重建</b>方向：前者按片段生成、过程中可用文字介入改写场景，后者能在单张消费级显卡上重建 3D 世界。语言线与视频世界模型线以 <b>Apache 2.0</b> 发布，视频生成与 3D 线走<b>腾讯混元社区许可</b>，含地域限制。</td>
 </tr>
 <tr>
 <td width="170"><b>豆包 Seed（字节跳动）</b><br><a href="https://seed.bytedance.com/">Seed 官网</a> · <a href="https://www.volcengine.com/docs/ark">火山方舟文档</a> · <a href="https://github.com/volcengine">GitHub</a></td>
@@ -62,7 +62,7 @@
 <tr>
 <td width="170"><b>文心一言（百度）</b><br><a href="https://yiyan.baidu.com/">产品页</a> · <a href="https://ernie.baidu.com/">文心官方博客</a> · <a href="https://github.com/PaddlePaddle/ERNIE">开源仓库</a></td>
 <td width="130" align="center"><a href="原画/wenxin-ref.jpg" title="点开看原图"><img src="原画/thumbs/wenxin.jpg" width="120"></a></td>
-<td>文心一言（百度，2025 年 11 月改名「文心」，2026 年 7 月整体并入<b>文心助手</b>）的本体是文心大模型 ERNIE 系列。技术基因是<b>知识增强</b>——预训练阶段融入大规模知识图谱。旗舰走<b>原生全模态</b>：文本、图像、音频、视频映射进同一符号空间，用统一的「<b>下一组 token 预测</b>」端到端优化，分模态再各设专门目标（视觉走下一帧与尺度预测、音频走下一编解码预测），而非在后挂专用解码器；MoE 用<b>模态无关路由</b>，专家按 token 特征而非模态分配。开源侧另有 Apache 2.0 的多模态异构 MoE 系列。</td>
+<td>文心一言（百度，2025 年 11 月改名「文心」，2026 年 6 月整体并入<b>文心助手</b>）的本体是文心大模型 ERNIE 系列。技术基因是<b>知识增强</b>——预训练阶段融入大规模知识图谱。旗舰走<b>原生全模态</b>：文本、图像、音频、视频映射进同一符号空间，用统一的「<b>下一组 token 预测</b>」端到端优化，分模态再各设专门目标（视觉走下一帧与尺度预测、音频走下一编解码预测），而非在后挂专用解码器；MoE 用<b>模态无关路由</b>，专家按 token 特征而非模态分配。开源侧另有 Apache 2.0 的多模态异构 MoE 系列。</td>
 </tr>
 <tr>
 <td width="170"><b>阶跃星辰（StepFun）</b><br><a href="https://www.stepfun.com/">官网</a> · <a href="https://platform.stepfun.com/">开放平台</a> · <a href="https://github.com/stepfun-ai">GitHub</a></td>
@@ -92,7 +92,7 @@
 <tr>
 <td width="170"><b>Perplexity</b><br><a href="https://www.perplexity.ai/">官网</a> · <a href="https://docs.perplexity.ai/">API 文档</a> · <a href="https://github.com/perplexityai">GitHub</a></td>
 <td width="130" align="center"><a href="原画/perplexity-ref.jpg" title="点开看原图"><img src="原画/thumbs/perplexity.jpg" width="120"></a></td>
-<td>Perplexity 出自 Perplexity AI，本质是<b>检索增强生成（RAG）引擎</b>，而非参数化知识模型——每次回答都必须经过实时检索。核心资产是自建的实时网页索引，由预索引与实时抓取两套爬虫持续更新，索引层以自建实时爬虫与持续更新的索引为核心，并混合外部搜索 API，经相关性与权威性等多道关卡筛选后综合成带内联引用的回答。综合层默认用自研 <b>Sonar</b>（基于 Llama 后训练）出答案更难的查询经 <b>Agent API</b> 按 preset 路由到多家前沿模型；之上是能多步检索并交叉核验的深度研究模式。</td>
+<td>Perplexity 出自 Perplexity AI，本质是<b>检索增强生成（RAG）引擎</b>，而非参数化知识模型——每次回答默认都经过实时检索。核心资产是自建的实时网页索引，由预索引与实时抓取两套爬虫持续更新，索引层以自建实时爬虫与持续更新的索引为核心，并混合外部搜索 API，经相关性与权威性等多道关卡筛选后综合成带内联引用的回答。综合层默认用自研 <b>Sonar</b>（基于 Llama 后训练）出答案更难的查询经 <b>Agent API</b> 按 preset 路由到多家前沿模型；之上是能多步检索并交叉核验的深度研究模式。</td>
 </tr>
 <tr>
 <td width="170"><b>JEV（TypeSafe AI）</b><br><a href="https://typesafe.ai/">官网</a> · <a href="https://baike.baidu.com/item/Jev/69087529">百科条目</a></td>

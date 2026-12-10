@@ -27,7 +27,7 @@
 <tr>
 <td width="170"><b>Gemini（Google）</b><br><a href="https://deepmind.google/models/gemini/">模型页</a> · <a href="https://ai.google.dev/gemini-api/docs">API 文档</a> · <a href="https://github.com/google-deepmind">GitHub</a></td>
 <td width="130" align="center"><a href="原画/gemini-ref.jpg" title="点开看原图"><img src="原画/thumbs/gemini.jpg" width="120"></a></td>
-<td>Gemini 出自 Google DeepMind，是唯一以<b>原生多模态</b>为核心的全栈模型：单模型同时处理文本、图像、音频、视频、PDF 与代码，无需外挂专用模型拼接。推理深度可按档位调节；与 Google 搜索、地图等第一方服务<b>原生打通</b>，可直接注入已验证的检索结果。</td>
+<td>Gemini 出自 Google DeepMind，是以<b>原生多模态</b>为核心的全栈模型：单模型同时处理文本、图像、音频、视频、PDF 与代码，无需外挂专用模型拼接。推理深度可按档位调节；与 Google 搜索、地图等第一方服务<b>原生打通</b>，可直接注入已验证的检索结果。</td>
 </tr>
 <tr>
 <td width="170"><b>Grok（xAI）</b><br><a href="https://x.ai/">官网</a> · <a href="https://docs.x.ai/">API 文档</a> · <a href="https://github.com/xai-org">GitHub</a></td>
@@ -42,12 +42,12 @@
 <tr>
 <td width="170"><b>Qwen（通义千问）</b><br><a href="https://qwenlm.github.io/">官网</a> · <a href="https://github.com/QwenLM">GitHub</a></td>
 <td width="130" align="center"><a href="原画/qwen-ref.jpg" title="点开看原图"><img src="原画/thumbs/qwen.jpg" width="120"></a></td>
-<td>Qwen（千问原通义千问）是阿里通义实验室的开源模型系列，<b>覆盖最全的一条产品线</b>：轻量稠密到大规模 MoE，端侧到企业级。技术亮点是<b>混合思考模式</b>（开关切换分步推理与快速响应，配思考预算控成本）、多语言支持、统一多模态编码与<b>原生 MCP</b>。主流型号 <b>Apache 2.0</b> 商用无附加条件，旗舰级开权重型号另带署名与营收门槛的自定义许可。</td>
+<td>Qwen（千问原通义千问）是阿里通义实验室的开源模型系列，产品线从轻量稠密覆盖到大规模 MoE，从端侧覆盖到企业级。技术亮点是<b>混合思考模式</b>（开关切换分步推理与快速响应，配思考预算控成本）、多语言支持、统一多模态编码与<b>原生 MCP</b>。主流型号 <b>Apache 2.0</b> 商用无附加条件，旗舰级开权重型号另带署名与营收门槛的自定义许可。</td>
 </tr>
 <tr>
 <td width="170"><b>GLM（智谱）</b><br><a href="https://docs.bigmodel.cn/">开放文档</a> · <a href="https://github.com/THUDM">GitHub</a></td>
 <td width="130" align="center"><a href="原画/glm-ref.jpg" title="点开看原图"><img src="原画/thumbs/glm.jpg" width="120"></a></td>
-<td>GLM 出自智谱（现英文名 <b>Z.AI</b>，原名 Zhipu AI，源自清华知识工程实验室），采用 MoE 架构。<b>参数效率</b>是核心卖点——轻量版本可比肩更大的闭源模型。<b>混合推理模式</b>可切，针对工具调用、网页浏览与软件工程做了专门优化；另有<b>原生多模态分支</b>，与 OCR、语音、图像生成等细分模型构成全模态矩阵。权重以 <b>MIT</b> 协议开放，最新旗舰另有带安全审查条款的自定义许可。</td>
+<td>GLM 出自智谱（现英文名 <b>Z.AI</b>，原名 Zhipu AI，源自清华知识工程实验室），采用 MoE 架构。<b>参数效率</b>是核心卖点——轻量版本参数量更小、部署成本更低。<b>混合推理模式</b>可切，针对工具调用、网页浏览与软件工程做了专门优化；另有<b>原生多模态分支</b>，与 OCR、语音、图像生成等细分模型构成全模态矩阵。权重以 <b>MIT</b> 协议开放，旗舰另有带安全审查条款的自定义许可。</td>
 </tr>
 <tr>
 <td width="170"><b>混元（腾讯）</b><br><a href="https://github.com/Tencent-Hunyuan">GitHub</a> · <a href="https://hunyuan.tencent.com/">混元官网</a></td>
@@ -57,7 +57,7 @@
 <tr>
 <td width="170"><b>豆包 Seed（字节跳动）</b><br><a href="https://seed.bytedance.com/">Seed 官网</a> · <a href="https://www.volcengine.com/docs/ark">火山方舟文档</a> · <a href="https://github.com/volcengine">GitHub</a></td>
 <td width="130" align="center"><a href="原画/seed-ref.jpg" title="点开看原图"><img src="原画/thumbs/seed.jpg" width="120"></a></td>
-<td>豆包 Seed 是字节跳动 Seed 团队的模型系列，经火山引擎对外提供服务，主线是<b>统一多模态架构</b>——单主干同时接收文本、图像、视频并做跨模态联合推理，而非拼接多个专用模型，音频另走<b>端到端实时语音</b>专线。工程重点在视觉编码器瘦身与长上下文访存成本。产品侧另有一条<b>按周迭代的动态模型</b>，以统一模型 ID 持续推送最新版本；生成侧另有图像、视频、语音与 3D 资产的独立模型线。</td>
+<td>豆包 Seed 是字节跳动 Seed 团队的模型系列，经火山引擎对外提供服务，主线是<b>统一多模态架构</b>——单主干同时接收文本、图像、视频并做跨模态联合推理，而非拼接多个专用模型，音频另走<b>端到端实时语音</b>专线。工程重点在视觉编码器瘦身与长上下文访存成本。产品侧另有一条持续迭代的动态模型，以统一模型 ID 推送新版本；生成侧另有图像、视频、语音与 3D 资产的独立模型线。</td>
 </tr>
 <tr>
 <td width="170"><b>文心一言（百度）</b><br><a href="https://yiyan.baidu.com/">产品页</a> · <a href="https://ernie.baidu.com/">文心官方博客</a> · <a href="https://github.com/PaddlePaddle/ERNIE">开源仓库</a></td>
@@ -77,7 +77,7 @@
 <tr>
 <td width="170"><b>Llama（Meta）</b><br><a href="https://llama.meta.com/">官网</a> · <a href="https://huggingface.co/meta-llama">模型页</a></td>
 <td width="130" align="center"><a href="原画/llama-ref.jpg" title="点开看原图"><img src="原画/thumbs/llama.jpg" width="120"></a></td>
-<td>Llama 来自 Meta，曾是<b>开放权重路线</b>的代表——Meta 已把开放权重线转到 <b>Muse</b>，Llama 停在原代不再往前推：权重公开，衍生出大量微调版与量化版，主导私有化部署与学术复现生态，最新一代采用<b>早期融合的原生多模态 MoE</b> 设计。它同时是别人的底座——多个主流产品以其为基座后训练。授权为社区许可：可商用，但须标注「Built with Llama」、衍生模型名以 Llama 开头，且超出月活阈值的大平台需单独取得授权。</td>
+<td>Llama 来自 Meta，曾是<b>开放权重路线</b>的代表——Meta 已把开放权重线转到 <b>Muse</b>，Llama 停在原代不再往前推：权重公开，衍生出大量微调版与量化版，主导私有化部署与学术复现生态，其多模态版本采用<b>早期融合的原生多模态 MoE</b> 设计。它同时是别人的底座——多个主流产品以其为基座后训练。授权为社区许可：可商用，但须标注「Built with Llama」、衍生模型名以 Llama 开头，且超出月活阈值的大平台需单独取得授权。</td>
 </tr>
 <tr>
 <td width="170"><b>Mistral AI</b><br><a href="https://mistral.ai/">官网</a> · <a href="https://docs.mistral.ai/">文档</a> · <a href="https://github.com/mistralai">GitHub</a></td>
@@ -137,7 +137,7 @@
 <tr>
 <td width="170"><b>RWKV</b><br><a href="https://wiki.rwkv.com/">官方 Wiki</a> · <a href="https://rwkv.cn/">中文站</a> · <a href="https://github.com/RWKV">GitHub</a></td>
 <td width="130" align="center"><a href="原画/rwkv-ref.jpg" title="点开看原图"><img src="原画/thumbs/rwkv.jpg" width="120"></a></td>
-<td>RWKV 由彭博（Bo Peng）提出，2023 年并入 Linux 基金会，现为其下的开源非营利项目，是一种<b>非 Transformer 架构</b>的线性注意力语言模型。原理是把 softmax 点积注意力改写为线性递推：训练时并行展开，推理时退化为 RNN——<b>显存与生成速度恒定、完全不需要 KV cache</b>。第七代架构引入动态状态演化，突破了注意力范式的表达力上限。代价是失去任意回看任意 token 的能力，长文精确回忆偏弱。权重 Apache 2.0。</td>
+<td>RWKV 由彭博（Bo Peng）提出，2023 年并入 Linux 基金会，现为其下的开源非营利项目，是一种<b>非 Transformer 架构</b>的线性注意力语言模型。原理是把 softmax 点积注意力改写为线性递推：训练时并行展开，推理时退化为 RNN——<b>显存与生成速度恒定、完全不需要 KV cache</b>。新一代架构引入动态状态演化，突破了注意力范式的表达力上限。代价是失去任意回看任意 token 的能力，长文精确回忆偏弱。权重 Apache 2.0。</td>
 </tr>
 <tr>
 <td width="170"><b>OpenCode</b><br><a href="https://opencode.ai/">官网</a> · <a href="https://github.com/anomalyco/opencode">GitHub</a></td>
@@ -162,7 +162,7 @@
 <tr>
 <td width="170"><b>ComfyUI</b><br><a href="https://www.comfy.org/">官网</a> · <a href="https://docs.comfy.org/">文档</a> · <a href="https://github.com/Comfy-Org/ComfyUI">GitHub</a></td>
 <td width="130" align="center"><a href="原画/comfyui-ref.jpg" title="点开看原图"><img src="原画/thumbs/comfyui.jpg" width="120"></a></td>
-<td>ComfyUI 是开源的节点式 AI 工作流引擎，2023 年 1 月由 comfyanonymous 放上 GitHub，以 <b>GPL-3.0</b> 发布。它把生成流程拆成一张<b>有向无环图</b>：加载、编码、采样、解码各是一个节点，连线即数据流；服务端按依赖拓扑排序执行，改动哪条分支就只重跑哪条，不必整条重算。GUI、HTTP/WebSocket API 与图执行后端是三件套，同一份工作流 JSON 既能手拖也能被程序调用。它<b>不自带模型权重</b>，SD、FLUX 之类要自己放进 `models/`——工具与资产分离正是它的取向。官方只把云 GPU 与合作伙伴节点做成可选付费层，开源核心不做功能阉割。</td>
+<td>ComfyUI 是开源的节点式 AI 工作流引擎，由 comfyanonymous 放上 GitHub，以 <b>GPL-3.0</b> 发布。它把生成流程拆成一张<b>有向无环图</b>：加载、编码、采样、解码各是一个节点，连线即数据流；服务端按依赖拓扑排序执行，改动哪条分支就只重跑哪条，不必整条重算。GUI、HTTP/WebSocket API 与图执行后端是三件套，同一份工作流 JSON 既能手拖也能被程序调用。它<b>不自带模型权重</b>，SD、FLUX 之类要自己放进 `models/`——工具与资产分离正是它的取向。官方只把云 GPU 与合作伙伴节点做成可选付费层，开源核心不做功能阉割。</td>
 </tr>
 <tr>
 <td width="170"><b>ZCode（智谱）</b><br><a href="https://zcode-ai.com/">官网</a> · <a href="https://zcode-ai.com/cn/docs">文档</a></td>

@@ -85,9 +85,10 @@ def main():
           r"\+ (\d+) more in the gallery", gallery_total)
     check("开头收录对象数", readme, "README.md", r"本仓库收录 (\d+) 个", len(main_imgs))
     check("画廊行张数", readme, "README.md",
-          r"(\d+) 张，每张都能点开看原图", gallery_total)
-    check("画廊索引行件数", readme, "README.md", r"\| (\d+) 件，点图进原作品页", idx_count)
-    check("画廊索引行未署名", readme, "README.md", r"含 (\d+) 件原站未署名的", idx_unsigned)
+          r"\[画廊\]\(docs/画廊\.md\)（(\d+) 张）", gallery_total)
+    check("画廊索引行件数", readme, "README.md",
+          r"\[画廊索引\]\(docs/画廊索引\.md\)，(\d+) 件", idx_count)
+    check("画廊索引行未署名", readme, "README.md", r"含 (\d+) 件未署名", idx_unsigned)
     check("文档导航画廊索引件数", readme, "README.md",
           r"(?:原站|站内) (\d+) 件[^\n]*缩略图墙", idx_count)
     check("文档导航画廊索引未署名", readme, "README.md",

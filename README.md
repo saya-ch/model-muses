@@ -42,7 +42,7 @@
 <tr>
 <td width="170"><b>Qwen（通义千问）</b><br><a href="https://qwenlm.github.io/">官网</a> · <a href="https://github.com/QwenLM">GitHub</a></td>
 <td width="143" align="center"><a href="原画/qwen-ref.jpg" title="点开看原图"><img src="原画/thumbs/qwen.jpg" width="132"></a></td>
-<td>Qwen（千问原通义千问）是阿里通义实验室的开源模型系列，产品线从轻量稠密覆盖到大规模 MoE，从端侧覆盖到企业级。技术亮点是<b>混合思考模式</b>（开关切换分步推理与快速响应，配思考预算控成本）、多语言支持、统一多模态编码与<b>原生 MCP</b>。主流型号 <b>Apache 2.0</b> 商用无附加条件，旗舰级开权重型号另带署名与营收门槛的自定义许可。</td>
+<td>Qwen（千问，原通义千问）是阿里通义实验室的开源模型系列。2026 年走<b>双轨</b>：旗舰 <b>Qwen4-Max</b>（2.4T 参数、71B 激活、1M 上下文）只开 API 不放权重；12 月 4 日放出首个开源 Qwen4——<b>Qwen4-35B-A3B</b>，Apache 2.0 无条件商用，35B 总参只激活 3B，1M 原生上下文、原生读图文视频。架构是<b>混合线性注意力</b>：每 4 层里 3 层 Gated DeltaNet 保持定长记忆、1 层 Qwen Sparse Attention 回看选定 token，这才让百万上下文跑得动。外部评测把它列进同尺寸开源第一，代价是话多——跑完评测用了 1.75 亿输出 token，是同类中位数的近两倍。同期落地国行 iPhone：iOS 27.3 的 Apple Intelligence 由 Qwen 驱动Siri、写作与视觉，但不含新一代 Siri AI。</td>
 </tr>
 <tr>
 <td width="170"><b>GLM（智谱）</b><br><a href="https://docs.bigmodel.cn/">开放文档</a> · <a href="https://github.com/THUDM">GitHub</a></td>

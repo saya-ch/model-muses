@@ -182,7 +182,7 @@
 <tr>
 <td width="170"><b>Nano Banana</b><br><a href="https://gemini.google.com/">Gemini App</a> · <a href="https://aistudio.google.com/">AI Studio</a> · <a href="https://ai.google.dev/gemini-api/docs/image-generation">API 文档</a></td>
 <td width="130" align="center"><a href="原画/nanobanana-ref.jpg" title="点开看原图"><img src="原画/thumbs/nanobanana.jpg" width="120"></a></td>
-<td>Nano Banana 是 Google 给 Gemini 图像能力的品牌名，从 LMArena 盲测代号做成产品线，最新一版 <b>Nano Banana 3</b>（2026-12-08 上线，适配 Gemini 3.6 Flash）。主轴不是画得更好看而是<b>编辑精度</b>：点选或一句话只改局部、整体不动，能把图拆成背景 / 物体 / 文字多层并补全被遮挡处，原生输出透明 PNG 与带活文字的分层 SVG。全系带 <b>SynthID</b> 与 <b>C2PA</b> 可查验水印；API 无免费档、按张计费。</td>
+<td>Nano Banana 是 Google 给 Gemini 图像能力的品牌名，从 LMArena 盲测代号做成产品线，最新一版 <b>Nano Banana 3</b>（2026-12-08 上线，底座为 Gemini 3.6 Flash）。主轴不是画得更好看而是<b>编辑精度</b>：点选或一句话只改局部、整体不动，能把图拆成背景 / 物体 / 文字多层并补全被遮挡处，原生输出透明 PNG 与带活文字的分层 SVG。全系带 <b>SynthID</b> 与 <b>C2PA</b> 可查验水印；API 无免费档、按张计费。</td>
 </tr>
 </table>
 

@@ -87,7 +87,7 @@
 <tr>
 <td width="170"><b>Mistral AI</b><br><a href="https://mistral.ai/">官网</a> · <a href="https://docs.mistral.ai/">文档</a> · <a href="https://github.com/mistralai">GitHub</a></td>
 <td width="143" align="center"><a href="原画/mistral-ref.jpg" title="点开看原图"><img src="原画/thumbs/mistral.jpg" width="132"></a></td>
-<td>Mistral AI 是总部在巴黎的欧洲厂商，早期以<b>高效小模型与开放权重</b>立身，2026 年却把旗舰做到了万亿级：<b>Mistral Large 4</b> 是 1T 总参 / 49B 激活的多模态 MoE，1M 上下文，开放权重版多训三周 <b>强化学习</b>，Terminal-Bench 4.0 从 28% 升到 41%。它押的方向具体——<b>网络安全</b>：在 AA Cyber Index 上得 51%，对越狱与恶意请求的拒绝率达 96.6%。授权分层：小模型与部分中杯走 <b>Apache 2.0</b> 或改版 MIT，旗舰走 <b>Mistral Ecosystem Open-Weight License</b>——底子是 MIT，唯一例外是把模型当托管 API 对外售卖需另签。12 月又跨界一步，发 <b>Crashtral</b> 物理基础模型：用 4 万次整车有限元仿真预训练，几秒内预测碰撞形变，权重定于 2027 年 1 月放出。</td>
+<td>Mistral AI 是总部在巴黎的欧洲厂商，早期以<b>高效小模型与开放权重</b>立身，2026 年却把旗舰做到了万亿级：<b>Mistral Large 4</b> 是 1T 总参 / 49B 激活的多模态 MoE，1M 上下文，开放权重版多训三周 <b>强化学习</b>，Terminal-Bench 4.0 从 28% 升到 41%。它押的方向具体——<b>网络安全</b>：在 AA Cyber Index 上得 51%，对越狱与恶意请求的拒绝率达 96.6%。授权分层：小模型与部分中杯走 <b>Apache 2.0</b> 或改版 MIT，旗舰走 <b>Mistral Ecosystem Open-Weight License</b>——底子是 MIT，唯一例外是把模型当托管 API 对外售卖需另签。12 月又跨界一步，发 <b>Crashtral</b> 物理基础模型：用 4 万次整车有限元仿真预训练，秒级预测碰撞形变，权重 2027 年 1 月放出。</td>
 </tr>
 <tr>
 <td width="170"><b>Perplexity</b><br><a href="https://www.perplexity.ai/">官网</a> · <a href="https://docs.perplexity.ai/">API 文档</a> · <a href="https://github.com/perplexityai">GitHub</a></td>

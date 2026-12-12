@@ -82,7 +82,7 @@
 <tr>
 <td width="170"><b>Llama（Meta）</b><br><a href="https://llama.meta.com/">官网</a> · <a href="https://huggingface.co/meta-llama">模型页</a></td>
 <td width="143" align="center"><a href="原画/llama-ref.jpg" title="点开看原图"><img src="原画/thumbs/llama.jpg" width="132"></a></td>
-<td>Llama 来自 Meta，曾是<b>开放权重路线</b>的代表——Meta 已把开放权重线转到 <b>Muse</b>，Llama 停在原代不再往前推：权重公开，衍生出大量微调版与量化版，主导私有化部署与学术复现生态，其多模态版本采用<b>早期融合的原生多模态 MoE</b> 设计。它同时是别人的底座——多个主流产品以其为基座后训练。授权为社区许可：可商用，但须标注「Built with Llama」、衍生模型名以 Llama 开头，且超出月活阈值的大平台需单独取得授权。</td>
+<td>Llama 来自 Meta，曾是<b>开放权重路线</b>的代表，如今更像一段已完成的历史：Meta 2026 年的新模型全部走 <b>Muse</b> 品牌，Llama 停在 <b>Llama 4</b> 不再往前推，Behemoth 版训练中搁置未发。连带变化是 llama.com 已 301 到 dev.meta.ai，官方托管的 Llama API 预览也在 7 月 6 日关停——现在想用只能自己下载部署，或走第三方云。存量价值仍在：权重公开，衍生出大量微调版与量化版，主导私有化部署与学术复现生态；Llama 4 的多模态版本采用<b>早期融合的原生多模态 MoE</b>，Scout 号称能一次读千万 token。它同时是别人的底座——多个主流产品以其为基座后训练。授权为社区许可：可商用，但须标注「Built with Llama」、衍生模型名以 Llama 开头，发布时月活超 7 亿的产品需单独申请授权。</td>
 </tr>
 <tr>
 <td width="170"><b>Mistral AI</b><br><a href="https://mistral.ai/">官网</a> · <a href="https://docs.mistral.ai/">文档</a> · <a href="https://github.com/mistralai">GitHub</a></td>

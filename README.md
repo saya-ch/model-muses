@@ -157,7 +157,7 @@
 <tr>
 <td width="170"><b>NovelAI</b><br><a href="https://novelai.net/">官网</a></td>
 <td width="143" align="center"><a href="原画/novelai-ref.jpg" title="点开看原图"><img src="原画/thumbs/novelai.jpg" width="132"></a></td>
-<td>NovelAI 由 Anlatan 运营，是订阅制 AI 创作平台，本体是「写作加绘画」双产品。文本侧是自研微调模型序列，配 <b>Lorebook</b>（把角色、地点、世界规则结构化，模型按需召回以维持长篇一致性）。绘画侧是<b>从零自训的原创扩散模型</b>，不再基于 Stable Diffusion 公共基座，在 <b>Danbooru 数据集</b>上训练，专攻二次元风格，支持图生图、局部重绘与画布编辑。</td>
+<td>NovelAI 由 Anlatan 运营，2021 年上线的浏览器订阅服务，一路做两件事：写作与画图。文本侧旗舰 <b>Xialong</b> 是智谱 GLM-4.6 的 355B 微调，上下文 28,672 token 再加 8,192 回滚窗口，配 <b>Lorebook</b>——把角色、地点、世界规则写进去，按关键词触发，只在相关时才占上下文，长篇才不至于前后错乱。图像侧是自研 <b>NovelAI Diffusion V5</b>，8 月 21 日上线，规模是 V4.5 的两倍，官方称烧了 26.8 万 B200 卡时从零训练，不基于 Stable Diffusion 公共基座；单次可定位 22 个角色，支持 alpha 透明与英日中文字渲染，还能一次出多格漫画。代价说得明白：V5 算力涨了，Opus 档也从「无限」改成限额，约每月七千张；没有永久免费层，只有一次性试用。</td>
 </tr>
 <tr>
 <td width="170"><b>ComfyUI</b><br><a href="https://www.comfy.org/">官网</a> · <a href="https://docs.comfy.org/">文档</a> · <a href="https://github.com/Comfy-Org/ComfyUI">GitHub</a></td>

@@ -37,7 +37,7 @@
 <tr>
 <td width="170"><b>Kimi（月之暗面）</b><br><a href="https://www.moonshot.cn/">官网</a> · <a href="https://platform.moonshot.cn/">开放平台</a> · <a href="https://github.com/MoonshotAI">GitHub</a></td>
 <td width="143" align="center"><a href="原画/kimi-ref.jpg" title="点开看原图"><img src="原画/thumbs/kimi.jpg" width="132"></a></td>
-<td>Kimi 来自月之暗面（Moonshot AI），走 MoE 路线，自研 <b>Kimi Delta Attention</b> 混合线性注意力与<b>注意力残差</b>，配合量化感知训练直接产出低比特权重，支撑起百万级上下文。模型系列本身即 <b>agentic</b>，接上工具能自主完成多步任务。推理侧思考<b>常开</b>，用推理档位调深浅。开放权重，采用带附加条件的开放许可。</td>
+<td>Kimi 来自月之暗面（Moonshot AI），走 MoE 路线，自研 <b>Kimi Delta Attention</b> 混合线性注意力与<b>注意力残差</b>，配合量化感知训练直接产出低比特权重，支撑起百万级上下文。模型系列本身即 <b>agentic</b>，推理侧思考<b>常开</b>，用档位调深浅。2026 年旗舰 <b>K3.1 Pro</b> 是 2.8T 参数、104B 激活的开放权重模型，权重按自定义许可发布：内部使用免费，对外做 MaaS 且年收超 2000 万美元需另签。12 月 8 日英国 AISI 实测它在三套加固企业网络靶场上与 Claude Mythos 5 表现相当——首个达到该攻击能力等级的开放权重模型，且全程零拒绝、无需越狱。代价是太吃硬件：K3 发布三天就因算力不足暂停新付费订阅，12 月已在准备适配国产芯片的轻量 Flash 版。</td>
 </tr>
 <tr>
 <td width="170"><b>Qwen（通义千问）</b><br><a href="https://qwenlm.github.io/">官网</a> · <a href="https://github.com/QwenLM">GitHub</a></td>

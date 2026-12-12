@@ -12,7 +12,7 @@
 <tr>
 <td width="170"><b>DeepSeek</b><br><a href="https://www.deepseek.com/">官网</a> · <a href="https://api-docs.deepseek.com/">API 文档</a> · <a href="https://github.com/deepseek-ai">GitHub</a></td>
 <td width="130" align="center"><a href="原画/deepseek-ref.jpg" title="点开看原图"><img src="原画/thumbs/deepseek.jpg" width="120"></a></td>
-<td>DeepSeek（深度求索）背后是量化投资公司幻方量化，模型走稀疏 MoE 路线。注意力侧从早期的 <b>MLA</b> 换到<b>压缩稀疏注意力</b>——沿序列维度压 KV cache，现行架构已走成跨层共享 KV、复用稀疏索引的 <b>CSA2</b>；结构上用<b>流形约束超连接</b>把残差映射约束到双随机矩阵流形，配 <b>Muon</b> 优化器稳收敛，推测解码由 <b>DSpark</b> 承担，强化学习后训练走自研 <b>GRPO</b>，推理分非思考 / 高思考 / 极限三档。2026 年 12 月开源生产级推理框架 <b>DeepInfer</b>（Apache 2.0）：自家 V4.1 Flash 的真实流量已跑在华为昇腾 950DT 上；但只放出离线推理，服务端的 KV 缓存、PD 分离与负载均衡并未开源。MIT 开放。</td>
+<td>DeepSeek（深度求索）背后是量化投资公司幻方量化，模型走稀疏 MoE 路线。注意力侧从早期的 <b>MLA</b> 换到<b>压缩稀疏注意力</b>——沿序列维度压 KV cache，现行架构已走成跨层共享 KV、复用稀疏索引的 <b>CSA2</b>；结构上用<b>流形约束超连接</b>把残差映射约束到双随机矩阵流形，配 <b>Muon</b> 优化器稳收敛，推测解码由 <b>DSpark</b> 承担，强化学习后训练走自研 <b>GRPO</b>，推理分非思考 / 高思考 / 极限三档。2026 年 10 月开源生产级推理框架 <b>DeepInfer</b>（Apache 2.0），首版即同时支持英伟达 SM100 与华为昇腾 950；12 月又补齐昇腾 950DT 的生产级优化，自家 V4.1 Flash 的真实流量已跑在上面。但只放出离线推理，服务端的 KV 缓存、PD 分离与负载均衡并未开源。MIT 开放。</td>
 </tr>
 <tr>
 <td width="170"><b>GPT（OpenAI）</b><br><a href="https://openai.com/">官网</a> · <a href="https://platform.openai.com/docs">开发者文档</a> · <a href="https://github.com/openai">GitHub</a></td>

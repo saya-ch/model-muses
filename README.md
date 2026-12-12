@@ -122,7 +122,7 @@
 <tr>
 <td width="170"><b>Hugging Face</b><br><a href="https://huggingface.co/">官网</a> · <a href="https://huggingface.co/docs/transformers/index">transformers 文档</a></td>
 <td width="143" align="center"><a href="原画/huggingface-ref.jpg" title="点开看原图"><img src="原画/thumbs/huggingface.jpg" width="132"></a></td>
-<td>Hugging Face 是同名公司运营的<b>模型托管与分发平台</b>，不是模型本身。核心是 Hub（模型/数据集/应用的托管与版本管理），配套的 <a href="https://huggingface.co/docs/transformers/index"><b>transformers</b></a> 库已成为开源模型加载的事实标准抽象层。该平台 2026 年 9 月与英伟达达成约 129 亿美元收购协议，官方承诺继续作为开放平台独立运营、不强制绑定自家算力。</td>
+<td>Hugging Face 是同名公司运营的模型托管与分发平台，核心是 Hub：托管模型、数据集与应用（Spaces）的版本管理，2026 年底已有 300 多万个模型、100 万个数据集和 150 万个 Spaces，1800 多万开发者与研究者、20 万家公司在用。配套的 <a href="https://huggingface.co/docs/transformers/index"><b>transformers</b></a> 库已成为开源模型加载的事实标准抽象层，Inference Providers 则把推理做成统一按量调用。除文本外平台的另一条增长线是机器人：2024 年起的 LeRobot 开源机器人框架带火了社区，机器人已是平台第二大任务类别，数据集上传同比涨 15 倍。9 月 3 日英伟达宣布以约 129 亿美元收购它，承诺保留开放品牌、不强制用自家算力；10 月美国司法部已就此问询，交割预计 2027 年上半年。</td>
 </tr>
 <tr>
 <td width="170"><b>LobeHub</b><br><a href="https://lobehub.com/">官网</a> · <a href="https://github.com/lobehub/lobehub">GitHub</a> · <a href="https://lobehub.com/docs">文档</a></td>

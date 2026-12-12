@@ -92,7 +92,7 @@
 <tr>
 <td width="170"><b>Perplexity</b><br><a href="https://www.perplexity.ai/">官网</a> · <a href="https://docs.perplexity.ai/">API 文档</a> · <a href="https://github.com/perplexityai">GitHub</a></td>
 <td width="143" align="center"><a href="原画/perplexity-ref.jpg" title="点开看原图"><img src="原画/thumbs/perplexity.jpg" width="132"></a></td>
-<td>Perplexity 出自 Perplexity AI，本质是<b><a href="https://arxiv.org/abs/2005.11401">检索增强生成（RAG）引擎</a></b>，而非参数化知识模型——每次回答默认都经过实时检索。核心资产是自建的实时网页索引，由预索引与实时抓取两套爬虫持续更新，索引层以自建实时爬虫与持续更新的索引为核心，并混合外部搜索 API，经相关性与权威性等多道关卡筛选后综合成带内联引用的回答。综合层默认用自研 <a href="https://docs.perplexity.ai/"><b>Sonar</b></a>（基于 Llama 后训练）出答案更难的查询经 <a href="https://docs.perplexity.ai/"><b>Agent API</b></a> 按 preset 路由到多家前沿模型；之上是能多步检索并交叉核验的深度研究模式。</td>
+<td>Perplexity 出自 Perplexity AI，本质是<b>检索增强生成（RAG）引擎</b>而非参数化知识模型——每次回答默认都经过实时检索。核心资产是自建的实时网页索引，由预索引与实时抓取两套爬虫持续更新；综合层默认用自研 <b>Sonar</b>（基于 Llama 后训练）出答案，更难的查询经 <b>Agent API</b> 按 preset 路由到多家前沿模型。2026 年产品线已不止问答：<b>Comet</b> 是内置助手的 AI 浏览器，<b>Computer</b> 是能在云端、也能通过浏览器扩展在你已登录标签页里干活的 agent。12 月 2 日给 Agent API 加了 <b>Code Mode</b>——模型写一段 JavaScript 并行调工具，跑在嵌入的 QuickJS 里而非容器，官方基准上单任务成本降三成；11 月还加了 <b>Multiagent</b> 档，让主 agent 把任务分给跑不同前沿模型的下属再合并结果。</td>
 </tr>
 <tr>
 <td width="170"><b>JEV（TypeSafe AI）</b><br><a href="https://typesafe.ai/">官网</a> · <a href="https://baike.baidu.com/item/Jev/69087529">百科条目</a></td>

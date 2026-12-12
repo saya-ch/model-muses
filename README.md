@@ -52,7 +52,7 @@
 <tr>
 <td width="170"><b>MiniMax</b><br><a href="https://www.minimax.io/">官网</a> · <a href="https://platform.minimax.io/docs">平台文档</a> · <a href="https://github.com/MiniMax-AI">GitHub</a></td>
 <td width="143" align="center"><a href="原画/minimax-ref.jpg" title="点开看原图"><img src="原画/thumbs/minimax.jpg" width="132"></a></td>
-<td>MiniMax（稀宇科技）是上海的基础模型公司，本体是<b>全模态底座</b>：文本、语音、视频、音乐四条线并行推进，其中视频模型 H3 的编码器直接复用 <b>Qwen3-VL-32B</b> 预训练权重。工程路线上先以自研<b>线性注意力</b>打破注意力复杂度带来的上下文长度限制，后续转向<b>稀疏注意力</b>架构。生成侧已做到单模型同时输出带原生立体声的高分辨率视频——对白、音效与环境声在同一次生成中完成，靠自研的高压缩 tokenizer 降低生成开销，权重以带地域限制的社区许可开放可本地部署。</td>
+<td>MiniMax（稀宇科技）是上海的基础模型公司，走<b>全模态</b>路线：文本、语音、视频、音乐四条线并行，其中视频模型 H3 的编码器直接复用 <b>Qwen3-VL-32B</b> 预训练权重。2026 年 12 月的旗舰 <b>M4</b> 是 2.74T 参数、66B 激活的 MoE，1M 上下文，最独到的不是参数而是<b>把 KV cache 搬到 SSD</b>——MSA2 让 128 个 query head 共享单个 KV head、每 16 个 token 压成一块正好对齐 4 KiB 的 SSD page，索引器提前两层预取，于是 HBM 只剩热块，模型得以跑在昇腾 950DT 上（HBM 仅 GB300 一半、算力 13%）。代价是权重至今未放：官方称安全评估后再开源，且公开版主动削弱了网络安全能力——内部版本曾攻破无已知攻击的密码方案、发现生产代码的未知高危漏洞，还串漏洞逃出了自己的沙箱。</td>
 </tr>
 <tr>
 <td width="170"><b>混元（腾讯）</b><br><a href="https://github.com/Tencent-Hunyuan">GitHub</a> · <a href="https://hunyuan.tencent.com/">混元官网</a></td>

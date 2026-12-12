@@ -12,17 +12,17 @@
 <tr>
 <td width="170"><b>DeepSeek</b><br><a href="https://www.deepseek.com/">官网</a> · <a href="https://api-docs.deepseek.com/">API 文档</a> · <a href="https://github.com/deepseek-ai">GitHub</a></td>
 <td width="130" align="center"><a href="原画/deepseek-ref.jpg" title="点开看原图"><img src="原画/thumbs/deepseek.jpg" width="120"></a></td>
-<td>DeepSeek（深度求索）背后是量化投资公司幻方量化，模型走稀疏 MoE 路线。注意力侧从早期的 <b>MLA</b> 换到<b>压缩稀疏注意力</b>——沿序列维度压 KV cache，现行架构已走成跨层共享 KV、复用稀疏索引的 <b>CSA2</b>；结构上用<b>流形约束超连接</b>把残差映射约束到双随机矩阵流形，配 <b>Muon</b> 优化器稳收敛，推测解码由 <b>DSpark</b> 承担，强化学习后训练走自研 <b>GRPO</b>，推理分非思考 / 高思考 / 极限三档。2026 年 12 月开源生产级推理框架 <b>DeepInfer</b>（Apache 2.0）：自家 V4.1 Flash 的真实流量已跑在华为昇腾 950DT 上，是模型厂商头一回拿生产数据给国产芯片背书；但只放出离线推理，服务端的 KV 缓存、PD 分离与负载均衡并未开源。MIT 开放。</td>
+<td>DeepSeek（深度求索）背后是量化投资公司幻方量化，模型走稀疏 MoE 路线。注意力侧从早期的 <b>MLA</b> 换到<b>压缩稀疏注意力</b>——沿序列维度压 KV cache，现行架构已走成跨层共享 KV、复用稀疏索引的 <b>CSA2</b>；结构上用<b>流形约束超连接</b>把残差映射约束到双随机矩阵流形，配 <b>Muon</b> 优化器稳收敛，推测解码由 <b>DSpark</b> 承担，强化学习后训练走自研 <b>GRPO</b>，推理分非思考 / 高思考 / 极限三档。2026 年 12 月开源生产级推理框架 <b>DeepInfer</b>（Apache 2.0）：自家 V4.1 Flash 的真实流量已跑在华为昇腾 950DT 上；但只放出离线推理，服务端的 KV 缓存、PD 分离与负载均衡并未开源。MIT 开放。</td>
 </tr>
 <tr>
 <td width="170"><b>GPT（OpenAI）</b><br><a href="https://openai.com/">官网</a> · <a href="https://platform.openai.com/docs">开发者文档</a> · <a href="https://github.com/openai">GitHub</a></td>
 <td width="130" align="center"><a href="原画/gpt-ref.jpg" title="点开看原图"><img src="原画/thumbs/gpt.jpg" width="120"></a></td>
-<td>GPT 来自 OpenAI，是闭源前沿通用模型的代表。真正的护城河在<b>工具调用协议与生态集成</b>——结构化接口稳定驱动外部工具，长流程不易崩格式，第三方 Agent 框架的适配面最大；近年重心进一步转向<b>可执行的编程代理</b>形态，把推理直接落成对仓库与环境的操作。闭源，不可自部署。</td>
+<td>GPT 出自 OpenAI，闭源前沿通用模型的代表，真正的护城河在工具调用协议与生态集成：结构化接口稳定驱动外部工具，长流程不崩格式，第三方 Agent 框架的适配面最大。2026 年 9 月起产品线改为「代号即能力档」——旗舰 <b>Astra</b>、日常主力 <b>Sol</b>、视觉与电脑操作专家 <b>Terra</b>、高吞吐 <b>Luna</b>，四档共用约 105 万 token 上下文。12 月连发两版：Terra 专攻看屏幕点按钮式的电脑操作，<b>GPT-6.3 Astra</b> 首次原生接收音视频、并加入可连续工作约一天的持久模式。值得注意的是 Astra 只是 OpenAI 已发布的最强模型——它自曝另有内部模型数学能力显著更强，但从未放出。</td>
 </tr>
 <tr>
 <td width="170"><b>Claude（Anthropic）</b><br><a href="https://www.anthropic.com/">官网</a> · <a href="https://docs.claude.com/">文档</a> · <a href="https://github.com/anthropics">GitHub</a></td>
 <td width="130" align="center"><a href="原画/claude-ref.jpg" title="点开看原图"><img src="原画/thumbs/claude.jpg" width="120"></a></td>
-<td>Claude 出自 Anthropic，主打<b>长程智能体可靠性与代码能力</b>。四个关键机制：<b>可调推理强度</b>（effort 从低到最高多档，另设供长程任务用的扩展档，同一模型即可切换快慢与花费）、<b>自适应思考</b>（由模型自行判断哪一步值得深想）、<b>上下文压缩</b>（接近阈值时服务端自动摘要旧上下文，可配阈值）、以及<b>提示缓存</b>（复用历史前缀，Agent 循环不重复付费）。Agent 侧已从单代理走向<b>多代理协作</b>。</td>
+<td>Claude 出自 Anthropic，主打长程智能体可靠性与代码能力：可调推理强度、自适应思考、服务端上下文压缩、提示缓存，Agent 侧已从单代理走向多代理协作。2026 年它的独特之处不在跑得多快而在敢踩刹车——11 月主动推迟前沿模型发布，把下一代预训练从 11 月推到次年 1 月，理由是留时间加固权重安全与对齐；12 月又把「用 AI 训练后继模型」的内部风险评级从「低」上调到「不确定」。同期它仍交出硬货：一个未发布的内部模型独立找到后量子密码标准底层数学的量子攻击路径，并用 Lean 机器验证了证明；Claude 也开始能跑进客户自己的数据中心。</td>
 </tr>
 <tr>
 <td width="170"><b>Gemini（Google）</b><br><a href="https://deepmind.google/models/gemini/">模型页</a> · <a href="https://ai.google.dev/gemini-api/docs">API 文档</a> · <a href="https://github.com/google-deepmind">GitHub</a></td>

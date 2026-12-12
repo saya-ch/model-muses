@@ -87,7 +87,7 @@
 <tr>
 <td width="170"><b>Mistral AI</b><br><a href="https://mistral.ai/">官网</a> · <a href="https://docs.mistral.ai/">文档</a> · <a href="https://github.com/mistralai">GitHub</a></td>
 <td width="143" align="center"><a href="原画/mistral-ref.jpg" title="点开看原图"><img src="原画/thumbs/mistral.jpg" width="132"></a></td>
-<td>Mistral AI 是一家总部位于巴黎的欧洲厂商，以<b>高效小模型与开放权重</b>著称：参数压得比同档更狠而质量不降，小尺寸系列广泛用于端侧与边缘部署，另有稀疏 MoE 版与长文档结构化输出模型。授权分层明确——多数开源模型用 Apache 2.0，部分走改版 MIT（月营收超阈值需转商业授权），旗舰权重走自有的 <b>Open-Weight License</b>：自用与自建产品放开，只有转做托管模型服务才需单独授权。另有 OCR、语音等周边模型。</td>
+<td>Mistral AI 是总部在巴黎的欧洲厂商，早期以<b>高效小模型与开放权重</b>立身，2026 年却把旗舰做到了万亿级：<b>Mistral Large 4</b>（代号 Le Chonk）是 1T 总参 / 49B 激活的多模态 MoE，1M 上下文，开放权重版比预览又多训了三周 <b>强化学习</b>，Terminal-Bench 4.0 从 28% 升到 41%。它押的方向很具体——<b>网络安全</b>：在 AA Cyber Index 上得 51%，对越狱与恶意请求的拒绝率达 96.6%。授权分层清晰：小模型与部分中杯走 <b>Apache 2.0</b> 或改版 MIT，旗舰走 <b>Mistral Ecosystem Open-Weight License</b>——底子是 MIT，唯一例外是把模型当托管 API 对外售卖需另签。12 月又跨界一步，发 <b>Crashtral</b> 物理基础模型：用 4 万次整车有限元仿真预训练，几秒内预测碰撞形变，权重定于 2027 年 1 月放出。</td>
 </tr>
 <tr>
 <td width="170"><b>Perplexity</b><br><a href="https://www.perplexity.ai/">官网</a> · <a href="https://docs.perplexity.ai/">API 文档</a> · <a href="https://github.com/perplexityai">GitHub</a></td>

@@ -102,7 +102,7 @@
 <tr>
 <td width="170"><b>GitHub</b><br><a href="https://github.com/">官网</a> · <a href="https://docs.github.com/en/copilot">Copilot 文档</a></td>
 <td width="143" align="center"><a href="原画/github-ref.jpg" title="点开看原图"><img src="原画/thumbs/github.jpg" width="132"></a></td>
-<td>GitHub 是微软旗下的代码托管平台，<b>本体是协作基础设施而非 AI 模型</b>。对 AI 时代的影响有两条线：<b>Copilot</b> 已从编辑器补全扩展成终端里的完整 agentic 开发环境——计划与自动驾驶模式、内置子代理、并行执行与后台委派，支持 MCP、插件、Agent Skills 与自定义 agent，并接上多家前沿模型，直接作用于仓库、PR、Issue 与 CI。12 月 7 日 <b>Copilot Fusion</b> 转为 GA，是这条路线的关键一步：它不再替用户选模型，而是<b>逐轮</b>决定用哪个模型、哪档思考强度、哪种编排（单模型直出、快模型起草加只读评委打分不过 3 就升级、或一模型起草加最多三个跨家族批评者挑错），并让一个主模型持有对话以保住提示缓存命中率。另有 <b>Agentic Workflows</b> 让编码 agent 在 Actions 里分诊 Issue、分析 CI 失败、写文档与测试，默认只读且带沙箱与花费预测。</td>
+<td>GitHub 是微软旗下的代码托管平台，<b>本体是协作基础设施而非 AI 模型</b>，体量大到自成基础设施：到 2026 年 10 月累计 343 亿次提交、13 亿个 PR、开发者超 2.25 亿人，每月新增 3030 万个仓库，Actions 一年跑 454 亿个作业。当年 <b>Octoverse</b> 里最扎眼的是量级：合并 PR 每月从 5000 万涨到 2.2 亿，支撑这轮膨胀的是 agent——agent 发起的 PR 占比从 17% 升到 40% 以上。代价同样真实：8 月 17 日 github.com、Actions、PR 与 Issue 集体降级 <b>7 小时 47 分</b>，根因是核心组件没能跟上流量。AI 侧 Copilot 已从补全扩展成终端里的完整 agentic 环境，12 月 7 日 <b>Copilot Fusion</b> 转为 GA，改为<b>逐轮</b>决定用哪个模型、哪档思考强度与哪种编排，并让一个主模型持有对话以保住提示缓存命中率。</td>
 </tr>
 <tr>
 <td width="170"><b>GitLab</b><br><a href="https://about.gitlab.com/">官网</a> · <a href="https://docs.gitlab.com/">文档</a></td>

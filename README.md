@@ -97,7 +97,7 @@
 <tr>
 <td width="170"><b>JEV（TypeSafe AI）</b><br><a href="https://typesafe.ai/">官网</a> · <a href="https://baike.baidu.com/item/Jev/69087529">百科条目</a></td>
 <td width="143" align="center"><a href="原画/jev-ref.jpg" title="点开看原图"><img src="原画/thumbs/jev.jpg" width="132"></a></td>
-<td>Jev 出自 TypeSafe AI（创始人 Diogo Almeida 此前在 OpenAI 参与 ChatGPT 相关方法研究），是对「模型该输出什么」的重写：不生成文本，只把非结构化状态映射成<b>带校准概率的类型化决策</b>，直接交给程序分支。名字取自<b>杰文斯悖论</b>，定位是卡尼曼意义上的「系统一」——快判断而非慢推理。实现上是新架构加<b>并行采样器</b>：一次调用并行算完多个问题，合法答案类型调用前就声明好，故不会输出 schema 外的值（判断仍可能错）。训练用自研 <b>RLCD</b>，优化概率与真实频率的吻合度。它的卖点始终是单位成本与延迟而非绝对精度：官方基准 67.8%，低于 GPT-5.6 Sol 的 74.1% 与 Claude Opus 5 的 73.1%，但输入价仅 $0.042/百万 token、输出免费。10 月拿到 8.7 亿美元 A 轮、估值 75 亿美元。闭源 API，许可禁止用其输出蒸馏模型。</td>
+<td>Jev 出自 TypeSafe AI（创始人系前 OpenAI 研究者），是对「模型该输出什么」的重写：不生成文本，只把非结构化状态映射成<b>带校准概率的类型化决策</b>，直接交给程序分支。名字取自<b>杰文斯悖论</b>，定位是卡尼曼意义上的「系统一」——快判断而非慢推理。实现上是新架构加<b>并行采样器</b>——一次调用并行算完多个问题，合法答案类型调用前就声明好，故不会输出 schema 外的值（判断仍可能错）。训练用自研 <b>RLCD</b>，优化概率与真实频率的吻合度。它的卖点始终是单位成本与延迟而非绝对精度：官方基准 67.8%，低于 GPT-5.6 Sol 的 74.1% 与 Claude Opus 5 的 73.1%，但输入价仅 $0.042/百万 token、输出免费。10 月拿到 8.7 亿美元 A 轮、估值 75 亿美元。闭源 API，许可禁止用其输出蒸馏模型。</td>
 </tr>
 <tr>
 <td width="170"><b>GitHub</b><br><a href="https://github.com/">官网</a> · <a href="https://docs.github.com/en/copilot">Copilot 文档</a></td>

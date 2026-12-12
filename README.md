@@ -77,7 +77,7 @@
 <tr>
 <td width="170"><b>MiMo（小米）</b><br><a href="https://mimo.xiaomi.com/zh/">官网</a> · <a href="https://www.xiaomi-mimo-ai.com/">模型站</a> · <a href="https://github.com/XiaomiMiMo">GitHub</a></td>
 <td width="143" align="center"><a href="原画/mimo-ref.jpg" title="点开看原图"><img src="原画/thumbs/mimo.jpg" width="132"></a></td>
-<td>MiMo 是小米自研的大模型系列，走<b>推理优先</b>路线。架构上是 MoE 加<b>动态激活</b>——按 token 选专家，把激活参数压到远小于总量，配<b>混合注意力</b>与<b>多层多 token 预测</b>，解码速度明显快于同档稠密模型。<b>端侧优先</b>是它最鲜明的取向：INT4 量化、结构化剪枝与硬件感知 kernel 让它能跑在手机、车机与音箱上，而不只是云端。产品线从端侧小模型一路铺到万亿级 MoE 旗舰，另有全模态、语音、视觉与终端编码 agent 等分支。权重以 MIT 协议开放，可商用与微调。</td>
+<td>MiMo 是小米自研的大模型系列，走<b>推理优先</b>路线，架构是稀疏 MoE 加<b>动态激活</b>——按 token 选专家，把激活参数压到远小于总量。<b>端侧优先</b>是最鲜明的取向：量化、剪枝与硬件感知 kernel 让它能跑在手机、车机上。旗舰 <b>MiMo-V2.6-Pro</b> 是 1.02T 总参 / 42B 激活的全模态 MoE，1M 上下文，384 路由专家取 8；训练以<b>强化学习</b>为主轴，用完全异步 <b>GRPO</b>，还把训练曲线、算力分配与失败日志一并公开。权重以 <b>MIT</b> 开放（Pro 卡另附使用限制，禁军事与恶意网络活动）。12 月 8 日又发 <b>MiMiMo</b> 循环架构论文：708.9B 底座把自解码器 22 层跑两遍，<b>只共享路由专家</b>、注意力与路由器各自独立，加 0.74% 参数追平需增 38% 的深度扩展，DeepSWE 通过率 23%→44%；该技术将用于 MiMo-V3，权重尚未放出。</td>
 </tr>
 <tr>
 <td width="170"><b>Llama（Meta）</b><br><a href="https://llama.meta.com/">官网</a> · <a href="https://huggingface.co/meta-llama">模型页</a></td>

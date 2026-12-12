@@ -92,7 +92,7 @@
 <tr>
 <td width="170"><b>Perplexity</b><br><a href="https://www.perplexity.ai/">官网</a> · <a href="https://docs.perplexity.ai/">API 文档</a> · <a href="https://github.com/perplexityai">GitHub</a></td>
 <td width="143" align="center"><a href="原画/perplexity-ref.jpg" title="点开看原图"><img src="原画/thumbs/perplexity.jpg" width="132"></a></td>
-<td>Perplexity 出自 Perplexity AI，本质是<b>检索增强生成（RAG）引擎</b>而非参数化知识模型——每次回答默认都经过实时检索。核心资产是自建的实时网页索引，由预索引与实时抓取两套爬虫持续更新；综合层默认用自研 <b>Sonar</b>（基于 Llama 后训练）出答案，更难的查询经 <b>Agent API</b> 按 preset 路由到多家前沿模型。2026 年产品线已不止问答：<b>Comet</b> 是内置助手的 AI 浏览器，<b>Computer</b> 是能在云端、也能通过浏览器扩展在你已登录标签页里干活的 agent。12 月 2 日给 Agent API 加了 <b>Code Mode</b>——模型写一段 JavaScript 并行调工具，跑在嵌入的 QuickJS 里而非容器，官方基准上单任务成本降三成；11 月还加了 <b>Multiagent</b> 档，让主 agent 把任务分给跑不同前沿模型的下属再合并结果。</td>
+<td>Perplexity 出自 Perplexity AI，本质是<a href="https://arxiv.org/abs/2005.11401"><b>检索增强生成（RAG）</b></a>引擎而非参数化知识模型——每次回答默认都经过实时检索。核心资产是自建的<a href="https://docs.perplexity.ai/docs/search/overview">实时网页索引</a>，由预索引与实时抓取两套<a href="https://docs.perplexity.ai/docs/resources/perplexity-crawlers">爬虫</a>持续更新；综合层默认用自研 <a href="https://docs.perplexity.ai/docs/legacy/sonar/models"><b>Sonar</b></a>（基于 <a href="https://dev.meta.ai/llama/models/llama-3">Llama</a> 后训练）出答案，更难的查询经 <a href="https://docs.perplexity.ai/docs/agent-api/quickstart"><b>Agent API</b></a> 按 <a href="https://docs.perplexity.ai/docs/agent-api/effort">preset</a> 路由到多家前沿模型。2026 年产品线已不止问答：<a href="https://www.perplexity.ai/comet"><b>Comet</b></a> 是内置助手的 AI 浏览器，<a href="https://www.perplexity.ai/help-center/en/articles/13837784-what-is-computer"><b>Computer</b></a> 是能在云端、也能通过浏览器扩展在你已登录标签页里干活的 agent。12 月 2 日给 <a href="https://docs.perplexity.ai/docs/agent-api/quickstart"><b>Agent API</b></a> 加了 <a href="https://docs.perplexity.ai/docs/agent-api/tools/code-mode"><b>Code Mode</b></a>——模型写一段 JavaScript 并行调工具，跑在嵌入的 <a href="https://bellard.org/quickjs/">QuickJS</a> 里而非<a href="https://docs.perplexity.ai/docs/agent-api/tools/sandbox">容器</a>，官方<a href="https://research.perplexity.ai/articles/wandr-benchmark-evaluating-research-agents-that-must-search-wide-and-deep">基准</a>上单任务成本降三成；11 月还加了 <a href="https://www.perplexity.ai/hub/blog/introducing-computer-multiagent"><b>Multiagent</b></a> 档，让主 agent 把任务分给跑不同前沿模型的下属再合并结果。</td>
 </tr>
 <tr>
 <td width="170"><b>JEV（TypeSafe AI）</b><br><a href="https://typesafe.ai/">官网</a> · <a href="https://baike.baidu.com/item/Jev/69087529">百科条目</a></td>
@@ -107,7 +107,7 @@
 <tr>
 <td width="170"><b>GitLab</b><br><a href="https://about.gitlab.com/">官网</a> · <a href="https://docs.gitlab.com/">文档</a></td>
 <td width="143" align="center"><a href="原画/gitlab-ref.jpg" title="点开看原图"><img src="原画/thumbs/gitlab.jpg" width="132"></a></td>
-<td>GitLab 出自 GitLab Inc.，以 <b>DevSecOps 全生命周期</b>为定位：代码托管、CI/CD、制品管理、安全扫描、容器注册表一站式覆盖。AI 侧是 <b>GitLab Duo Agent Platform</b>——把补全、代码解释、漏洞检测与 MR 评审嵌进流水线，并作为 MCP 客户端接入外部系统；差异在于<b>把 AI 放进 DevSecOps 的每个环节</b>。有 SaaS 与自托管开源版。</td>
+<td>GitLab 出自 GitLab Inc.，是把代码托管、CI/CD、制品管理、安全扫描与容器注册表收进同一平台的 <b>DevSecOps</b> 系统，SaaS、自托管开源版与托管专有云三条交付线并行。它 2026 年最显著的变化不是功能而是流量结构：第三财季 MR 量同比接近翻倍，营收 2.936 亿美元、同比增两成，净留存率 119%。CEO 把原因说得很直白：「AI 让代码变得廉价，信任成了瓶颈。」平台给 agent 的层叫 <b>GitLab Duo Agent Platform</b>，是史上增长最快的产品，付费消耗运行率单季涨逾八成，计费走可跨产品通用的 <b>Flex</b> 额度。10 月 29 日 GA 的 <b>GitLab Orbit</b> 是覆盖整个开发生命周期的知识图谱：实时索引推送、合并与部署（逾 150 万项目、8TB 图数据），接入后内部测试里同一任务重试最多降 45 倍、token 省 4.5 倍。GitLab <b>MCP server</b> 把这一切暴露给外部 agent，19.6 起每次工具调用都留审计事件，组负责人可逐工具设拒绝 / 询问 / 放行。</td>
 </tr>
 <tr>
 <td width="170"><b>Gitee（码云）</b><br><a href="https://gitee.com/">官网</a></td>

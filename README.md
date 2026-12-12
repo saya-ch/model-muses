@@ -167,7 +167,7 @@
 <tr>
 <td width="170"><b>ZCode（智谱）</b><br><a href="https://zcode-ai.com/">官网</a> · <a href="https://zcode-ai.com/cn/docs">文档</a></td>
 <td width="143" align="center"><a href="原画/zcode-ref.jpg" title="点开看原图"><img src="原画/thumbs/zcode.jpg" width="132"></a></td>
-<td>ZCode 是智谱（Z.AI）出品的 <b>AI 编程工作台（Agentic Development Environment）</b>，自研 Agent 内核，深度适配自家旗舰模型。桌面、浏览器、终端共用一套工作区，同一任务内持续保持目标、文件、终端结果与 Git 状态，从规划推进到实现与验证。支持 <a href="https://modelcontextprotocol.io/"><b>MCP</b></a> 与执行模式权限管理，并可通过微信、飞书、Telegram 的 Bot 通道远程下发指令与查看进度。以 Apache-2.0 协议开源。</td>
+<td>ZCode 是智谱（Z.AI）的 <b>Agentic 开发环境</b>，7 月上线、9 月 20 日以 <b>Apache-2.0</b> 开源，TypeScript 写成，非测试代码约 84 万行。它把 agent 对话而非代码文件摆在中心，文件、终端、Git、浏览器预览都成了它调的工具。一个运行时撑三种宿主——终端 TUI、Electron 桌面、自托管 Web，后两者把运行时当子进程，经自研 <b>ZCode Protocol</b> 驱动。回合循环、权限、压缩、子 Agent 全自己写，没借开源 agent 的壳。最有特色的是<b>动态工作流</b>：模型写一段 TypeScript 编排脚本，过硬类型检查、污点分析与 JSON Schema 合成，再进 vm 沙箱调度一群子 Agent 并行。默认配 GLM-5.3 的 1M 上下文，也能 <b>BYOK</b> 接别家 API；微信、飞书、Telegram 可远程下发指令。</td>
 </tr>
 <tr>
 <td width="170"><b>Muse（Meta）</b><br><a href="https://ai.meta.com/">官网</a> · <a href="https://huggingface.co/meta-muse">模型页</a> · <a href="https://github.com/meta-muse">GitHub</a></td>

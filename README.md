@@ -72,7 +72,7 @@
 <tr>
 <td width="170"><b>阶跃星辰（StepFun）</b><br><a href="https://www.stepfun.com/">官网</a> · <a href="https://platform.stepfun.com/">开放平台</a> · <a href="https://github.com/stepfun-ai">GitHub</a></td>
 <td width="143" align="center"><a href="原画/stepfun-ref.jpg" title="点开看原图"><img src="原画/thumbs/stepfun.jpg" width="132"></a></td>
-<td>阶跃星辰（StepFun）是上海的基础模型公司，路线是<b>原生多模态</b>——模型从训练之初统一处理文本、图像与视频。产品结构是一个 Step 基座向上生长：轻量模型下沉到手机、汽车与 IoT，另配 <b>Step-GUI</b> 做跨应用操作，复杂任务上云。12 月 1 日的旗舰 <b>Step 5</b> 是 600B 总参、27B 激活的稀疏 MoE，1M 上下文，走的是反潮流的路：不追更长思考而追 <b>Token 效率</b>——92 层「窄而深」，3:1 交错滑动窗口注意力与稀疏全注意力，配 <b>Sparse GQA</b> 压长上下文开销，单任务输出 token 比预览版少 53%、API 成本降 36%。发布前它曾以代号 <b>HungerG</b> 匿名挂在 Qoder、OpenCode 上测，一度进周调用量前三。首席科学家张祥雨自陈：效率主要归功后训练数据，架构深度与效率尚无因果证据，还发现相邻层冗余严重——「把深度变成了宽度」。</td>
+<td>阶跃星辰（StepFun）是上海的基础模型公司，路线是<b>原生多模态</b>——模型从训练之初统一处理文本、图像与视频。产品结构是一个 Step 基座向上生长：轻量模型下沉到手机、汽车与 IoT，另配 <b>Step-GUI</b> 跨应用操作，复杂任务上云。12 月 1 日的旗舰 <b>Step 5</b> 是 600B 总参、27B 激活的稀疏 MoE，1M 上下文，走的是反潮流的路：不追更长思考而追 <b>Token 效率</b>——92 层「窄而深」，3:1 交错滑动窗口注意力与稀疏全注意力，配 <b>Sparse GQA</b> 压长上下文开销，单任务输出 token 比预览版少 53%、API 成本降 36%。发布前它曾以代号 <b>HungerG</b> 匿名挂在 Qoder、OpenCode 上测，曾进周调用量前三。首席科学家张祥雨自陈：效率主要归功后训练数据，架构深度与效率尚无因果证据，还发现相邻层冗余严重——「把深度变成了宽度」。</td>
 </tr>
 <tr>
 <td width="170"><b>MiMo（小米）</b><br><a href="https://mimo.xiaomi.com/zh/">官网</a> · <a href="https://www.xiaomi-mimo-ai.com/">模型站</a> · <a href="https://github.com/XiaomiMiMo">GitHub</a></td>

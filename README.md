@@ -82,7 +82,7 @@
 <tr>
 <td width="170"><b>Llama（Meta）</b><br><a href="https://llama.meta.com/">官网</a> · <a href="https://huggingface.co/meta-llama">模型页</a></td>
 <td width="143" align="center"><a href="原画/llama-ref.jpg" title="点开看原图"><img src="原画/thumbs/llama.jpg" width="132"></a></td>
-<td>Llama 来自 Meta，曾是<b>开放权重路线</b>的代表，如今更像一段已完成的历史：Meta 2026 年的新模型全部走 <b>Muse</b> 品牌，Llama 停在 <b>Llama 4</b> 不再往前推，Behemoth 版训练中搁置未发。连带变化是 llama.com 已 301 到 dev.meta.ai，官方托管的 Llama API 预览也在 7 月 6 日关停——现在想用只能自己下载部署，或走第三方云。存量价值仍在：权重公开，衍生出大量微调版与量化版，主导私有化部署与学术复现生态；Llama 4 的多模态版本采用<b>早期融合的原生多模态 MoE</b>，Scout 号称能一次读千万 token。它同时是别人的底座——多个主流产品以其为基座后训练。授权为社区许可：可商用，但须标注「Built with Llama」、衍生模型名以 Llama 开头，发布时月活超 7 亿的产品需单独申请授权。</td>
+<td>Llama 来自 Meta，是开放权重路线的开创者：权重公开下载，衍生出大量微调版与量化版，撑起私有化部署与学术复现生态，也常被拿去当底座再后训练。最后一代 <b>Llama 4</b>（2025 年 4 月）首次原生多模态，走<b>早期融合</b>路线——Scout 约 170 亿激活、16 专家，靠 iRoPE 把上下文扩到千万 token；Maverick 4000 亿总参、128 专家、百万上下文；原本预告的 Behemoth 训练中搁置未发。授权为社区许可：可商用，但须标注「Built with Llama」、衍生模型名以 Llama 开头，月活超 7 亿的产品需单独申请。2026 年 Meta 的新模型已全部转到 <b>Muse</b> 品牌，llama.com 跳转开发者站，官方托管的 Llama API 预览也已关停——现在用 Llama 只能自部署或走第三方云。</td>
 </tr>
 <tr>
 <td width="170"><b>Mistral AI</b><br><a href="https://mistral.ai/">官网</a> · <a href="https://docs.mistral.ai/">文档</a> · <a href="https://github.com/mistralai">GitHub</a></td>
@@ -112,7 +112,7 @@
 <tr>
 <td width="170"><b>Gitee（码云）</b><br><a href="https://gitee.com/">官网</a></td>
 <td width="143" align="center"><a href="原画/gitee-ref.jpg" title="点开看原图"><img src="原画/thumbs/gitee.jpg" width="132"></a></td>
-<td>Gitee（码云）是开源中国（OSCHINA）旗下的代码托管平台，2020 年被工信部选为国家级开源代码托管底座。企业版主打一站式研发管理：代码、项目、文档、测试、流水线（<b>Gitee Go</b>）与效能度量，SaaS 与私有化并行。在 2026 年国产仓库横评里它被归为中小团队的轻量之选——复杂流水线与深度安全门禁不是它的强项。安全上它有个现成教材：10 月有研究扫了 725 万个公开仓库，挖出 <b>2.64 万个仍有效的云与 AI 密钥</b>（阿里云最多，其次 DeepSeek、智谱），删掉代码也删不掉提交历史里的密钥。AI 侧只做补全与对话助手，模型可对接国产大模型，满足私有化与数据不出域。12 月 4 日母公司完成 D 轮融资，累计超 25 亿元，资金投向 Gitee-DevSecOps 与姊妹平台 MoArk AI，并筹备股改与上市前融资。</td>
+<td>Gitee（码云）是开源中国（OSCHINA）旗下的代码托管平台，2020 年被工信部选为<a href="https://thehackernews.com/2026/10/26400-valid-cloud-and-ai-credentials.html">国家级开源代码托管底座</a>。企业版主打一站式研发管理：代码、项目、文档、测试、流水线（<b><a href="https://help.gitee.com/enterprise/pipeline">Gitee Go</a></b>）与<a href="https://help.gitee.com/enterprise/insight">效能度量</a>，SaaS 与私有化并行。在 <a href="https://gitlab.cn/news/cmxcwctaa0007wz0i46xghdg7">2026 年国产仓库横评</a>里它被归为中小团队的轻量之选——复杂流水线与深度安全门禁不是它的强项。安全上它有个现成教材：10 月有研究扫了 725 万个公开仓库，挖出 <b><a href="https://thehackernews.com/2026/10/26400-valid-cloud-and-ai-credentials.html">2.64 万个仍有效的云与 AI 密钥</a></b>（阿里云最多，其次 DeepSeek、智谱），删掉代码也删不掉提交历史里的密钥。AI 侧只做补全与对话助手，模型可对接国产大模型，满足私有化与数据不出域。12 月 4 日母公司完成 <a href="https://justraised.io/rounds/3824">D 轮融资</a>，累计超 25 亿元，资金投向 Gitee-DevSecOps 与姊妹平台 <a href="https://moark.ai/">MoArk AI</a>，并筹备股改与上市前融资。</td>
 </tr>
 <tr>
 <td width="170"><b>Cloudflare</b><br><a href="https://www.cloudflare.com/">官网</a> · <a href="https://developers.cloudflare.com/workers-ai/">Workers AI 文档</a> · <a href="https://github.com/cloudflare">GitHub</a></td>

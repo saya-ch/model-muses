@@ -112,7 +112,7 @@
 <tr>
 <td width="170"><b>Gitee（码云）</b><br><a href="https://gitee.com/">官网</a></td>
 <td width="143" align="center"><a href="原画/gitee-ref.jpg" title="点开看原图"><img src="原画/thumbs/gitee.jpg" width="132"></a></td>
-<td>Gitee（码云）由开源中国（OSCHINA）推出，是国内的代码托管平台，重心在<b>国产化适配</b>：支持信创软硬件环境、代码安全合规扫描、对接企业内部研发系统。AI 侧提供补全与对话式助手，并配套自有的模型分发平台，可对接国产大模型以满足私有化与数据不出域。</td>
+<td>Gitee（码云）是开源中国（OSCHINA）旗下的代码托管平台，2020 年被工信部选为国家级开源代码托管底座。企业版主打一站式研发管理：代码、项目、文档、测试、流水线（<b>Gitee Go</b>）与效能度量，SaaS 与私有化并行。在 2026 年国产仓库横评里它被归为中小团队的轻量之选——复杂流水线与深度安全门禁不是它的强项。安全上它有个现成教材：10 月有研究扫了 725 万个公开仓库，挖出 <b>2.64 万个仍有效的云与 AI 密钥</b>（阿里云最多，其次 DeepSeek、智谱），删掉代码也删不掉提交历史里的密钥。AI 侧只做补全与对话助手，模型可对接国产大模型，满足私有化与数据不出域。12 月 4 日母公司完成 D 轮融资，累计超 25 亿元，资金投向 Gitee-DevSecOps 与姊妹平台 MoArk AI，并筹备股改与上市前融资。</td>
 </tr>
 <tr>
 <td width="170"><b>Cloudflare</b><br><a href="https://www.cloudflare.com/">官网</a> · <a href="https://developers.cloudflare.com/workers-ai/">Workers AI 文档</a> · <a href="https://github.com/cloudflare">GitHub</a></td>

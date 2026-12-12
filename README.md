@@ -67,7 +67,7 @@
 <tr>
 <td width="170"><b>文心一言（百度）</b><br><a href="https://yiyan.baidu.com/">产品页</a> · <a href="https://ernie.baidu.com/">文心官方博客</a> · <a href="https://github.com/PaddlePaddle/ERNIE">开源仓库</a></td>
 <td width="143" align="center"><a href="原画/wenxin-ref.jpg" title="点开看原图"><img src="原画/thumbs/wenxin.jpg" width="132"></a></td>
-<td>文心一言（百度，2025 年 11 月改名「文心」，2026 年 6 月整体并入<b>文心助手</b>）的本体是文心大模型 ERNIE 系列。技术基因是<b>知识增强</b>——预训练阶段融入大规模知识图谱。旗舰走<b>原生全模态</b>：文本、图像、音频、视频映射进同一符号空间，用统一的「<b>下一组 token 预测</b>」端到端优化，分模态再各设专门目标（视觉走下一帧与尺度预测、音频走下一编解码预测），而非在后挂专用解码器；MoE 用<b>模态无关路由</b>，专家按 token 特征而非模态分配。开源侧另有 Apache 2.0 的多模态异构 MoE 系列。</td>
+<td>文心一言（百度，2025 年 11 月改名「文心」，2026 年 6 月整体并入<b>文心助手</b>）的本体是 ERNIE 系列，基因是<b>知识增强</b>——预训练阶段融入大规模知识图谱。1 月的 <b>ERNIE 5.0</b> 走原生全模态：四种模态映射进同一符号空间，用统一的「<b>下一组 token 预测</b>」端到端优化，MoE 用<b>模态无关路由</b>按 token 特征分配专家。11 月的 <b>ERNIE 5.5 Flash Preview</b> 回到纯文本，280B 总参 / 14B 激活、1M 上下文，架构为压推理成本倒推：43 层里 37 层用<b>重度压缩注意力</b>（每 128 token 存一个 KV 条目）、6 层用 <b>MLA-DSA</b> 稀疏注意力（只算 top-2048）；专家权重直接 FP4 存储（W4A8），配 <b>ECHO</b> 多 token 预测与 <b>DSpark</b> 推测解码。授权有个反转：11 月 5 日开源的 Base 带地域排除与 5000 万美元营收门槛，11 月 24 日的 Preview 权重回归纯 <b>Apache 2.0</b>。</td>
 </tr>
 <tr>
 <td width="170"><b>阶跃星辰（StepFun）</b><br><a href="https://www.stepfun.com/">官网</a> · <a href="https://platform.stepfun.com/">开放平台</a> · <a href="https://github.com/stepfun-ai">GitHub</a></td>

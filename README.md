@@ -182,7 +182,7 @@
 <tr>
 <td width="170"><b>Nano Banana</b><br><a href="https://gemini.google.com/">Gemini App</a> · <a href="https://aistudio.google.com/">AI Studio</a> · <a href="https://ai.google.dev/gemini-api/docs/image-generation">API 文档</a></td>
 <td width="130" align="center"><a href="原画/nanobanana-ref.jpg" title="点开看原图"><img src="原画/thumbs/nanobanana.jpg" width="120"></a></td>
-<td>Nano Banana 是 Google 给 Gemini 图像能力的品牌名：从 LMArena 盲测代号起家，一路做成产品线——2025 年 8 月初代（Gemini 2.5 Flash Image）、同年 11 月 Pro（Gemini 3 Pro 推理加成）、2026 年 2 月 2、10 月 2.1，最新一版是 2026 年 12 月 8 日上线的 <b>Nano Banana 3</b>（Adapted from Gemini 3.6 Flash，部分扩展能力来自 Gemini 4 Hydrogen）。这条线的主轴不是「画得更好看」而是<b>编辑精度</b>：点选、圈选或一句话描述即可只改局部，整体场景不动；能把平面图拆成背景 / 物体 / 文字多层并补全被遮挡处，原生输出带 alpha 通道的 PNG 与带活文字的分层 SVG，还支持按 hex 值改色。全系产出都带不可见的 <b>SynthID</b> 水印与 <b>C2PA</b> 内容凭证，可随时用 SynthID Detector 查验；API 无免费档、按张计费，每千像素图约 3.4 美分。</td>
+<td>Nano Banana 是 Google 给 Gemini 图像能力的品牌名，从 LMArena 盲测代号做成产品线，最新一版 <b>Nano Banana 3</b>（2026-12-08 上线，适配 Gemini 3.6 Flash）。主轴不是画得更好看而是<b>编辑精度</b>：点选或一句话只改局部、整体不动，能把图拆成背景 / 物体 / 文字多层并补全被遮挡处，原生输出透明 PNG 与带活文字的分层 SVG。全系带 <b>SynthID</b> 与 <b>C2PA</b> 可查验水印；API 无免费档、按张计费。</td>
 </tr>
 </table>
 

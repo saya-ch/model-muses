@@ -152,7 +152,7 @@
 <tr>
 <td width="170"><b>Microsoft Copilot</b><br><a href="https://www.microsoft.com/en-us/microsoft-copilot">产品页</a> · <a href="https://learn.microsoft.com/copilot/">文档</a></td>
 <td width="143" align="center"><a href="原画/mscopilot-ref.jpg" title="点开看原图"><img src="原画/thumbs/mscopilot.jpg" width="132"></a></td>
-<td>Microsoft Copilot 出自微软，本体是<b>模型编排层</b>而非单一模型：提问先经 <b>Prometheus / Orchestrator</b> 补检索上下文（办公走 Microsoft Graph，消费版走索引网页，代码走仓库），再按任务路由给基础模型，最后过一遍安全过滤。模型池有 OpenAI、Anthropic 与自研 <b>MAI</b> 系——Anthropic 已在商业租户默认启用；往上用 Copilot Studio 搭 agent（可接 MCP 与现成 Skills）；端侧另有 Phi 类小模型跑在带 NPU 的 PC 上。</td>
+<td>Microsoft Copilot 出自微软，本体是<b>模型编排层</b>而非单一模型：提问先经 <b>Prometheus / Orchestrator</b> 补检索上下文（办公走 Microsoft Graph，代码走仓库），再按任务路由给基础模型，最后过一遍安全过滤。模型池有 OpenAI、Anthropic 与自研 <b>MAI</b>——Claude 已在商业租户默认启用，多数人直接选 auto 让它挑。11 月 17 日 Ignite 一次发七个 MAI，编码的 <b>Code 2</b> 与专管路由的 <b>Decision 1.1</b> 最要紧；官方称 Code 2 达 GPT-6.1 Sol 的 98%，价格约四成。Nadella 自称落后六个月也是好位置，要的是每美元产出。往上是 Copilot Studio 搭 agent，可接 MCP 与 Skills；端侧另有 Phi 类小模型跑在带 NPU 的 PC 上。</td>
 </tr>
 <tr>
 <td width="170"><b>NovelAI</b><br><a href="https://novelai.net/">官网</a></td>

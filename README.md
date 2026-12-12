@@ -182,7 +182,7 @@
 <tr>
 <td width="170"><b>Nano Banana</b><br><a href="https://gemini.google.com/">Gemini App</a> · <a href="https://aistudio.google.com/">AI Studio</a> · <a href="https://ai.google.dev/gemini-api/docs/image-generation">API 文档</a></td>
 <td width="143" align="center"><a href="原画/nanobanana-ref.jpg" title="点开看原图"><img src="原画/thumbs/nanobanana.jpg" width="132"></a></td>
-<td>Nano Banana 是 Google 给 Gemini 图像能力的品牌名，从 LMArena 盲测代号做成产品线，最新一版 <a href="https://deepmind.google/models/gemini/"><b>Nano Banana 3</b></a>（2026-12-08 上线，底座为 Gemini 3.6 Flash）。主轴不是画得更好看而是<b>编辑精度</b>：点选或一句话只改局部、整体不动，能把图拆成背景 / 物体 / 文字多层并补全被遮挡处，原生输出透明 PNG 与带活文字的分层 SVG。全系带 <a href="https://deepmind.google/science/synthid/"><b>SynthID</b></a> 与 <a href="https://c2pa.org/"><b>C2PA</b></a> 可查验水印；API 无免费档、按张计费。模型卡也自陈短板：色彩控制输给 GPT-Image-2.5，风格化不如自家 2.1，1K 小字会糊。</td>
+<td>Nano Banana 是 Google 给 Gemini 图像能力的品牌名，从 LMArena 盲测代号做成产品线，12 月 8 日上线的 <b>Nano Banana 3</b>（底座为 Gemini 3.6 Flash）把重点从「画得好看」挪到「改得精准」：点一下、涂一笔或说一句话即可圈定某个对象，模型识别它的像素边界只改那一块，阴影、倒影与弯面贴字跟着自己调整；还能把扁平图拆成背景、物体、文字多层并补全被遮挡处，导出可编辑 SVG，文字直接改写重排而非重画整张。原生输出透明 PNG，可用十六进制色码指定颜色、点名换字体，跨轮编辑时角色与产品保持一致，最高升到 8K。评测里文字渲染与图层分解压过 GPT-Image-2.5 Sunburst，色彩与字体控制则输给对手；模型卡自陈 1K 小字会糊。全系带 <b>SynthID</b> 与 <b>C2PA</b> 水印，API 无免费档、按张计费。</td>
 </tr>
 </table>
 

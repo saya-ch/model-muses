@@ -107,7 +107,7 @@
 <tr>
 <td width="170"><b>GitLab</b><br><a href="https://about.gitlab.com/">官网</a> · <a href="https://docs.gitlab.com/">文档</a></td>
 <td width="143" align="center"><a href="原画/gitlab-ref.jpg" title="点开看原图"><img src="原画/thumbs/gitlab.jpg" width="132"></a></td>
-<td>GitLab 出自 GitLab Inc.，是把代码托管、CI/CD、制品管理、安全扫描与容器注册表收进同一平台的 <b>DevSecOps</b> 系统，SaaS、自托管开源版与托管专有云三条交付线并行。它 2026 年最显著的变化不是功能而是流量结构：第三财季 MR 量同比接近翻倍，营收 2.936 亿美元、同比增两成，净留存率 119%。CEO 把原因说得很直白：「AI 让代码变得廉价，信任成了瓶颈。」平台给 agent 的层叫 <b>GitLab Duo Agent Platform</b>，是史上增长最快的产品，付费消耗运行率单季涨逾八成，计费走可跨产品通用的 <b>Flex</b> 额度。10 月 29 日 GA 的 <b>GitLab Orbit</b> 是覆盖整个开发生命周期的知识图谱：实时索引推送、合并与部署（逾 150 万项目、8TB 图数据），接入后内部测试里同一任务重试最多降 45 倍、token 省 4.5 倍。GitLab <b>MCP server</b> 把这一切暴露给外部 agent，19.6 起每次工具调用都留审计事件，组负责人可逐工具设拒绝 / 询问 / 放行。</td>
+<td>GitLab 出自 GitLab Inc.，是把代码托管、CI/CD、制品管理、安全扫描与容器注册表收进同一平台的 <b>DevSecOps</b> 系统。2026 年最显著的变化不是功能而是流量结构：第三财季 MR 量同比接近翻倍，营收同比增两成，净留存率 119%——「AI 让代码变得廉价，信任成了瓶颈」。给 agent 的层叫 <b>GitLab Duo Agent Platform</b>，是史上增长最快的产品，付费消耗运行率单季涨逾八成，计费走跨产品通用的 <b>Flex</b> 额度。10 月 29 日 GA 的 <b>GitLab Orbit</b> 是覆盖整个开发生命周期的知识图谱：实时索引推送、合并与部署，接入后同一任务重试最多降 45 倍、token 省 4.5 倍。<b>GitLab MCP server</b> 把这一切暴露给外部 agent，每次工具调用都留审计事件，组负责人可逐工具设拒绝 / 询问 / 放行。</td>
 </tr>
 <tr>
 <td width="170"><b>Gitee（码云）</b><br><a href="https://gitee.com/">官网</a></td>

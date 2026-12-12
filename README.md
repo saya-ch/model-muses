@@ -27,7 +27,7 @@
 <tr>
 <td width="170"><b>Gemini（Google）</b><br><a href="https://deepmind.google/models/gemini/">模型页</a> · <a href="https://ai.google.dev/gemini-api/docs">API 文档</a> · <a href="https://github.com/google-deepmind">GitHub</a></td>
 <td width="130" align="center"><a href="原画/gemini-ref.jpg" title="点开看原图"><img src="原画/thumbs/gemini.jpg" width="120"></a></td>
-<td>Gemini 出自 Google DeepMind，是以<b>原生多模态</b>为核心的全栈模型：单模型同时处理文本、图像、音频、视频、PDF 与代码，无需外挂专用模型拼接。推理深度可按档位调节；与 Google 搜索、地图等第一方服务<b>原生打通</b>，可直接注入已验证的检索结果。</td>
+<td>Gemini 出自 Google DeepMind，是以<b>原生多模态</b>为核心的全栈模型：单模型同时处理文本、图像、音频、视频、PDF 与代码，无需外挂专用模型拼接；与 Google 搜索、地图等第一方服务<b>原生打通</b>，可直接注入已验证的检索结果。2026 年 10 月起彻底弃用 Pro/Flash 命名，改按化学元素分档——<b>Carbon</b> 最强、<b>Neon</b> 平衡、<b>Hydrogen</b> 日常默认（3.8 Flash 的继任者），早先的 <b>Argon</b> 已定于 12 月 15 日弃用、请求自动转到 Carbon。12 月 2 日发 <b>Gemini 4 Live</b>：语音首响压到 0.39 秒，比上代快三倍多，翻译覆盖 70 多种语言，还带一个「主动视频」——接入无障碍服务 Aira 后，盲人用户不必每次重新提问，模型看到画面变化会自己开口；12 月 10 日这套能力装进与三星合造的智能眼镜开卖。</td>
 </tr>
 <tr>
 <td width="170"><b>Grok（xAI）</b><br><a href="https://x.ai/">官网</a> · <a href="https://docs.x.ai/">API 文档</a> · <a href="https://github.com/xai-org">GitHub</a></td>

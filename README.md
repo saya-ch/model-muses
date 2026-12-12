@@ -142,7 +142,7 @@
 <tr>
 <td width="170"><b>OpenCode</b><br><a href="https://opencode.ai/">官网</a> · <a href="https://github.com/anomalyco/opencode">GitHub</a></td>
 <td width="143" align="center"><a href="原画/opencode-ref.jpg" title="点开看原图"><img src="原画/thumbs/opencode.jpg" width="132"></a></td>
-<td>OpenCode 由 Anomaly（原 SST）开源，本体是<b>与模型解耦的 AI 编码 agent 外壳</b>：终端、桌面、Web、IDE 扩展多形态，底层经 <a href="https://models.dev/"><b>Models.dev</b></a> 接入数十家<a href="https://opencode.ai/docs/providers/"><b>供应商</b></a>，也可直连部分家订阅账户（Anthropic 侧已禁 <a href="https://oauth.net/2/"><b>OAuth</b></a> 跨产品使用）。工程细节上原生支持 <a href="https://microsoft.github.io/language-server-protocol/"><b>LSP</b></a>（用<a href="https://opencode.ai/docs/lsp/"><b>语言服务器</b></a>取精确符号与诊断，而非粘贴文件内容）、多会话并行、<a href="https://opencode.ai/docs/agents/"><b>计划与执行双模式</b></a>、<a href="https://opencode.ai/docs/permissions/"><b>工具权限规则</b></a>与 <a href="https://modelcontextprotocol.io/"><b>MCP</b></a>。<a href="https://opensource.org/license/mit"><b>MIT</b></a> 协议。</td>
+<td>OpenCode 由 Anomaly（原 SST）开源，<b>MIT</b> 许可，本体是<b>与模型解耦的编码 agent</b>：终端、桌面、Web、IDE 扩展多形态，经 <b>Models.dev</b> 接七十五家以上供应商。2.0 是架构级重写：不再每个窗口各起一个进程，改成<b>一个后台服务</b>，所有客户端连同一份会话，关掉窗口任务照跑，<b>pair</b> 命令还能让别的机器接进来。核心是 <b>Code Mode</b>——<b>MCP</b> 服务器与 OpenAPI 端点被编译成 JS 函数，agent 写一段脚本一次链式调完，官方测试起始上下文降约九成；子代理与 shell 可后台跑，还能指定更便宜的模型。八十多个内部插件全部热重载，agent 能中途给自己写一个立刻用。代价明确：2.0 保留 <b>lsp</b> 配置却不再启动语言服务器，诊断得靠项目自己的 lint 与类型检查；1.x 插件与旧 server API 全不兼容。</td>
 </tr>
 <tr>
 <td width="170"><b>GitHub Copilot</b><br><a href="https://github.com/features/copilot">产品页</a> · <a href="https://docs.github.com/copilot">文档</a></td>

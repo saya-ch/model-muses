@@ -2,8 +2,8 @@
 """缩略图构建与体检：按文档声明的规格重新生成 thumbs，并校验是否已经一致。
 
 规格（与 README「目录结构」一节一致）
-  原画/thumbs/<name>.jpg        等比缩放进 220×320 的框，不放大，JPEG q90
-  原画/画廊/<区>/thumbs/<x>.jpg 等比缩放，长边 320，不放大，JPEG q90
+  原画/thumbs/<name>.jpg        等比缩放进 242×352 的框，不放大，JPEG q90
+  原画/画廊/<区>/thumbs/<x>.jpg 等比缩放，长边 352，不放大，JPEG q90
 
 为什么画廊用 320 而不是 260：docs/画廊.md 里插画／梗图／设定／漫画四区的图按
 width="240" 显示，竖版原图长边缩到 260 时宽度只有约 146px，被浏览器拉伸到 240
@@ -29,8 +29,8 @@ except ImportError:  # 没装 Pillow 时只做「有没有」的检查，不判�
     Image = None
 
 ROOT = Path(__file__).resolve().parent.parent
-MAIN_BOX = (220, 320)
-GALLERY_LONG_EDGE = 320
+MAIN_BOX = (242, 352)
+GALLERY_LONG_EDGE = 352
 QUALITY = 90
 SECTIONS = ("立绘", "插画", "梗图", "设定", "漫画")
 IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}

@@ -57,7 +57,7 @@
 <tr>
 <td width="170"><b>混元（腾讯）</b><br><a href="https://github.com/Tencent-Hunyuan">GitHub</a> · <a href="https://hunyuan.tencent.com/">混元官网</a></td>
 <td width="143" align="center"><a href="原画/hunyuan-ref.jpg" title="点开看原图"><img src="原画/thumbs/hunyuan.jpg" width="132"></a></td>
-<td>混元是腾讯自研的大模型系列，走<b>中文语料加全模态</b>路线，文本、图像、语音、视频与 3D 生成并行推进。深度依托腾讯云，微信侧已非默认底座，针对中文语境与本土知识优化。开源版本覆盖语言、<b>视频世界模型</b>与 <b>3D 重建</b>方向：前者按片段生成、过程中可用文字介入改写场景，后者能在单张消费级显卡上重建 3D 世界。语言线与视频世界模型线以 <b>Apache 2.0</b> 发布，视频生成与 3D 线走<b>腾讯混元社区许可</b>，含地域限制。</td>
+<td>混元是腾讯自研的大模型系列，走<b>中文语料加全模态</b>路线，文本、图像、语音、视频与 3D 生成并行推进。深度依托腾讯云，微信侧已非默认底座，针对中文语境与本土知识优化。旗舰 <b>Hy4</b> 是 770B 总参、49B 激活的原生多模态 MoE，1M 上下文；轻量版 Hy4 flash 降到 224B/12B。2026 年 12 月它做了件少见的事：拿 140 道文献里至今无解的开放数学题当基准（无答案可泄漏），Hy4 解出 52 道、配上多智能体 <b>HyProver</b> 再加 13 道，<b>416 条推理轨迹连同失败尝试全部公开</b>。亮点不在分数而在诚实——声称证完却出错的只 9.5%，解不出时 95.7% 会直说做不到，而同期三家国产开源模型这项是 40–46%。授权已收紧：preview 是纯 Apache 2.0，正式版改为<b>腾讯 Hy 许可</b>（MaaS 年收超 5000 万美元需另签）；视频生成与 3D 线仍走带地域限制的社区许可。</td>
 </tr>
 <tr>
 <td width="170"><b>豆包 Seed（字节跳动）</b><br><a href="https://seed.bytedance.com/">Seed 官网</a> · <a href="https://www.volcengine.com/docs/ark">火山方舟文档</a> · <a href="https://github.com/volcengine">GitHub</a></td>

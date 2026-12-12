@@ -177,7 +177,7 @@
 <tr>
 <td width="170"><b>Suno</b><br><a href="https://suno.com/">官网</a></td>
 <td width="143" align="center"><a href="原画/suno-ref.jpg" title="点开看原图"><img src="原画/thumbs/suno.jpg" width="132"></a></td>
-<td>Suno 出自 Suno AI，是订阅制 AI 音乐创作平台：给一句描述或自带歌词，<b>人声、编曲与曲式结构</b>在同一次生成里一起出来，而不是先出伴奏再配音。生成后可<b>续写</b>首尾、<b>换风格翻唱</b>、按段落重做，也能拆成最多 12 轨<b>分轨</b>导出到 DAW；<b>Persona / Voices</b> 把一首歌的音色抽出来跨曲复用，Voices 还能用本人声线演唱（需声纹验证）。往上还有多轨的 Suno Studio 工作台。</td>
+<td>Suno 是订阅制 AI 音乐平台，给一句描述或自带歌词，<b>人声、编曲与曲式结构</b>在同一次生成里出成品，而不是先出伴奏再配音。9 月 9 日的 <b>v6</b> 家族是第一代用授权曲库训练的模型（华纳、BMG、Believe），分 v6、v6-wild、v6-mini 三档，旧模型一并退役。它不只出歌：一句话就能只改某一段或单个歌词、不必重生成整首，也能拿文本、音频、图像或视频当参考。往上 Premier 档有 <b>Studio 2.0</b>，浏览器里的 DAW——MIDI 录制与钢琴卷帘、波表合成器、可绘制自动化曲线，分离 stem 时能从近百种乐器里点名要什么。12 月又加了改词与节日曲 remix。代价摆在台面上：Sony 与环球仍在起诉，指 v6 拿旧模型输出训练是「洗白」而非清洗，9 月已单独立案；Tidal 12 月 9 日一次删掉两千九百万首全 AI 曲目，授权仍只是部分覆盖。</td>
 </tr>
 <tr>
 <td width="170"><b>Nano Banana</b><br><a href="https://gemini.google.com/">Gemini App</a> · <a href="https://aistudio.google.com/">AI Studio</a> · <a href="https://ai.google.dev/gemini-api/docs/image-generation">API 文档</a></td>

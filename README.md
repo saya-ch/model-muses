@@ -62,7 +62,7 @@
 <tr>
 <td width="170"><b>豆包 Seed（字节跳动）</b><br><a href="https://seed.bytedance.com/">Seed 官网</a> · <a href="https://www.volcengine.com/docs/ark">火山方舟文档</a> · <a href="https://github.com/volcengine">GitHub</a></td>
 <td width="143" align="center"><a href="原画/seed-ref.jpg" title="点开看原图"><img src="原画/thumbs/seed.jpg" width="132"></a></td>
-<td>豆包 Seed 是字节跳动 Seed 团队的模型系列，经火山引擎对外提供服务，主线是<b>统一多模态架构</b>——单主干同时接收文本、图像、视频并做跨模态联合推理，而非拼接多个专用模型，音频另走<b>端到端实时语音</b>专线。工程重点在视觉编码器瘦身与长上下文访存成本。产品侧另有一条持续迭代的动态模型，以统一模型 ID 推送新版本；生成侧另有图像、视频、语音与 3D 资产的独立模型线。</td>
+<td>豆包 Seed 是字节跳动 Seed 团队的模型系列，经火山引擎对外提供服务，主线是<b>统一多模态架构</b>——单主干同时接收文本、图像、视频并做跨模态联合推理，音频另走端到端实时语音专线。2026 年它呈现出一种反差：产品侧断层领先，豆包 9 月月活 4.19 亿、同比增 143.6%，几乎是第二名千问与第三名 DeepSeek 之和，日均 Token 从 2024 年的 1200 亿涨到 180 万亿；但<b>语言主模型上一次大版本还是 6 月的 2.1</b>，是头部厂里唯一没进过主流评测最前列的。张一鸣自己说追平前沿基座最早要到 2029–2030 年，并拒绝走蒸馏捷径。真正在出货的是音频线：11 月底 Seed Audio 1.5 以视频为参考生成对白、音效与配乐，单次 6 分钟、30 多语种翻配、原生分轨；12 月 1 日 Seed TTS 3.0 用 82 个方括号标签把情绪与语气写进剧本，覆盖 100 多语种与 17 种方言。</td>
 </tr>
 <tr>
 <td width="170"><b>文心一言（百度）</b><br><a href="https://yiyan.baidu.com/">产品页</a> · <a href="https://ernie.baidu.com/">文心官方博客</a> · <a href="https://github.com/PaddlePaddle/ERNIE">开源仓库</a></td>

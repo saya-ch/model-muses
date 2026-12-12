@@ -50,6 +50,11 @@
 <td>GLM 出自智谱（现英文名 <b>Z.AI</b>，原名 Zhipu AI，源自清华知识工程实验室），采用 MoE 架构。<b>参数效率</b>是核心卖点——轻量版本参数量更小、部署成本更低。<b>混合推理模式</b>可切，针对工具调用、网页浏览与软件工程做了专门优化；另有<b>原生多模态分支</b>，与 OCR、语音、图像生成等细分模型构成全模态矩阵。权重以 <b>MIT</b> 协议开放，旗舰另有带安全审查条款的自定义许可。</td>
 </tr>
 <tr>
+<td width="170"><b>MiniMax</b><br><a href="https://www.minimax.io/">官网</a> · <a href="https://platform.minimax.io/docs">平台文档</a> · <a href="https://github.com/MiniMax-AI">GitHub</a></td>
+<td width="143" align="center"><a href="原画/minimax-ref.jpg" title="点开看原图"><img src="原画/thumbs/minimax.jpg" width="132"></a></td>
+<td>MiniMax（稀宇科技）是上海的基础模型公司，本体是<b>全模态底座</b>：文本、语音、视频、音乐四条线并行推进，其中视频模型 H3 的编码器直接复用 <b>Qwen3-VL-32B</b> 预训练权重。工程路线上先以自研<b>线性注意力</b>打破注意力复杂度带来的上下文长度限制，后续转向<b>稀疏注意力</b>架构。生成侧已做到单模型同时输出带原生立体声的高分辨率视频——对白、音效与环境声在同一次生成中完成，靠自研的高压缩 tokenizer 降低生成开销，权重以带地域限制的社区许可开放可本地部署。</td>
+</tr>
+<tr>
 <td width="170"><b>混元（腾讯）</b><br><a href="https://github.com/Tencent-Hunyuan">GitHub</a> · <a href="https://hunyuan.tencent.com/">混元官网</a></td>
 <td width="143" align="center"><a href="原画/hunyuan-ref.jpg" title="点开看原图"><img src="原画/thumbs/hunyuan.jpg" width="132"></a></td>
 <td>混元是腾讯自研的大模型系列，走<b>中文语料加全模态</b>路线，文本、图像、语音、视频与 3D 生成并行推进。深度依托腾讯云，微信侧已非默认底座，针对中文语境与本土知识优化。开源版本覆盖语言、<b>视频世界模型</b>与 <b>3D 重建</b>方向：前者按片段生成、过程中可用文字介入改写场景，后者能在单张消费级显卡上重建 3D 世界。语言线与视频世界模型线以 <b>Apache 2.0</b> 发布，视频生成与 3D 线走<b>腾讯混元社区许可</b>，含地域限制。</td>
@@ -83,11 +88,6 @@
 <td width="170"><b>Mistral AI</b><br><a href="https://mistral.ai/">官网</a> · <a href="https://docs.mistral.ai/">文档</a> · <a href="https://github.com/mistralai">GitHub</a></td>
 <td width="143" align="center"><a href="原画/mistral-ref.jpg" title="点开看原图"><img src="原画/thumbs/mistral.jpg" width="132"></a></td>
 <td>Mistral AI 是一家总部位于巴黎的欧洲厂商，以<b>高效小模型与开放权重</b>著称：参数压得比同档更狠而质量不降，小尺寸系列广泛用于端侧与边缘部署，另有稀疏 MoE 版与长文档结构化输出模型。授权分层明确——多数开源模型用 Apache 2.0，部分走改版 MIT（月营收超阈值需转商业授权），旗舰权重走自有的 <b>Open-Weight License</b>：自用与自建产品放开，只有转做托管模型服务才需单独授权。另有 OCR、语音等周边模型。</td>
-</tr>
-<tr>
-<td width="170"><b>MiniMax</b><br><a href="https://www.minimax.io/">官网</a> · <a href="https://platform.minimax.io/docs">平台文档</a> · <a href="https://github.com/MiniMax-AI">GitHub</a></td>
-<td width="143" align="center"><a href="原画/minimax-ref.jpg" title="点开看原图"><img src="原画/thumbs/minimax.jpg" width="132"></a></td>
-<td>MiniMax（稀宇科技）是上海的基础模型公司，本体是<b>全模态底座</b>：文本、语音、视频、音乐四条线并行推进，其中视频模型 H3 的编码器直接复用 <b>Qwen3-VL-32B</b> 预训练权重。工程路线上先以自研<b>线性注意力</b>打破注意力复杂度带来的上下文长度限制，后续转向<b>稀疏注意力</b>架构。生成侧已做到单模型同时输出带原生立体声的高分辨率视频——对白、音效与环境声在同一次生成中完成，靠自研的高压缩 tokenizer 降低生成开销，权重以带地域限制的社区许可开放可本地部署。</td>
 </tr>
 <tr>
 <td width="170"><b>Perplexity</b><br><a href="https://www.perplexity.ai/">官网</a> · <a href="https://docs.perplexity.ai/">API 文档</a> · <a href="https://github.com/perplexityai">GitHub</a></td>

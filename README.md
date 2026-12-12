@@ -47,7 +47,7 @@
 <tr>
 <td width="170"><b>GLM（智谱）</b><br><a href="https://docs.bigmodel.cn/">开放文档</a> · <a href="https://github.com/THUDM">GitHub</a></td>
 <td width="143" align="center"><a href="原画/glm-ref.jpg" title="点开看原图"><img src="原画/thumbs/glm.jpg" width="132"></a></td>
-<td>GLM 出自智谱（现英文名 <b>Z.AI</b>，原名 Zhipu AI，源自清华知识工程实验室），采用 MoE 架构。<b>参数效率</b>是核心卖点——轻量版本参数量更小、部署成本更低。<b>混合推理模式</b>可切，针对工具调用、网页浏览与软件工程做了专门优化；另有<b>原生多模态分支</b>，与 OCR、语音、图像生成等细分模型构成全模态矩阵。权重以 <b>MIT</b> 协议开放，旗舰另有带安全审查条款的自定义许可。</td>
+<td>GLM 出自智谱（现英文名 <b>Z.AI</b>，原名 Zhipu AI，源自清华知识工程实验室），MoE 架构。2026 年的路线是不堆参数换深度：11 月发布的旗舰 <b>GLM-5.4</b> 是首个 <b>Loop Transformer</b>——把 750B 基座的 28 层跑两遍，靠门控更新与混合 KV cache 控成本，1M 上下文、128K 输出，并首次加入视觉输入。官方只给了 30B 消融：同样参数、多 10% 算力，数学与长上下文明显提升，输出长度反降一成——部分推理从显式 token 挪进了循环的隐式深度。代价是它自陈会陷入「马拉松式思考」循环。授权在收紧：轻量与 Flash 档仍是 <b>MIT</b>，5.3 起改自定义许可（MaaS 年收超百亿美元需安全审查），而 <b>5.4 至今没放权重</b>，只能走 API。</td>
 </tr>
 <tr>
 <td width="170"><b>MiniMax</b><br><a href="https://www.minimax.io/">官网</a> · <a href="https://platform.minimax.io/docs">平台文档</a> · <a href="https://github.com/MiniMax-AI">GitHub</a></td>

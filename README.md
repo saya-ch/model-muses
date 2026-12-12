@@ -162,7 +162,7 @@
 <tr>
 <td width="170"><b>ComfyUI</b><br><a href="https://www.comfy.org/">官网</a> · <a href="https://docs.comfy.org/">文档</a> · <a href="https://github.com/Comfy-Org/ComfyUI">GitHub</a></td>
 <td width="143" align="center"><a href="原画/comfyui-ref.jpg" title="点开看原图"><img src="原画/thumbs/comfyui.jpg" width="132"></a></td>
-<td>ComfyUI 是开源的节点式 AI 工作流引擎，由 comfyanonymous 放上 GitHub，以 <a href="https://www.gnu.org/licenses/gpl-3.0.html"><b>GPL-3.0</b></a> 发布。它把生成流程拆成一张<a href="https://en.wikipedia.org/wiki/Directed_acyclic_graph"><b>有向无环图</b></a>：加载、编码、采样、解码各是一个节点，连线即数据流；服务端按依赖拓扑排序执行，改动哪条分支就只重跑哪条，不必整条重算。GUI、HTTP/WebSocket API 与图执行后端是三件套，同一份工作流 JSON 既能手拖也能被程序调用。它<b>不自带模型权重</b>，SD、FLUX 之类要自己放进 `models/`——工具与资产分离正是它的取向。官方只把云 GPU 与合作伙伴节点做成可选付费层，开源核心不做功能阉割。</td>
+<td>ComfyUI 是开源的节点式扩散模型引擎，由 comfyanonymous 放上 GitHub，现归 Comfy-Org，以 <b>GPL-3.0</b> 发布，基本每周发一版。它把生成流程拆成一张<b>有向无环图</b>：加载、编码、采样、解码各是一个节点，连线即数据流；引擎按依赖惰性求值，跑过一次就缓存，改哪个参数只重算受影响的那段子图，不必整条重来。GUI、HTTP/WebSocket API 与图执行后端是三件套，同一份工作流 JSON 既能手拖也能被程序调用，还会嵌进输出的 PNG 里——把图拖回画布就能复原整个节点图。新版能框住一组节点折叠成<b>子图</b>，当积木复用，甚至发布到节点库。它不自带权重，SD、FLUX 之类要自己放进 models。代价直白：默认没有任何认证，一旦 --listen 暴露到内网之外，反向代理和防火墙得自己配，官方明说这类问题不算漏洞。</td>
 </tr>
 <tr>
 <td width="170"><b>ZCode（智谱）</b><br><a href="https://zcode-ai.com/">官网</a> · <a href="https://zcode-ai.com/cn/docs">文档</a></td>

@@ -12,52 +12,52 @@
 <tr>
 <td width="170"><b>DeepSeek</b><br><a href="https://www.deepseek.com/">官网</a> · <a href="https://api-docs.deepseek.com/">API 文档</a> · <a href="https://github.com/deepseek-ai">GitHub</a></td>
 <td width="143" align="center"><a href="原画/deepseek-ref.jpg" title="点开看原图"><img src="原画/thumbs/deepseek.jpg" width="132"></a></td>
-<td>DeepSeek（深度求索）背后是量化投资公司幻方量化，模型走稀疏 MoE 路线。注意力侧从早期的 <b>MLA</b> 换到<b>压缩稀疏注意力</b>——沿序列维度压 KV cache，现行架构已走成跨层共享 KV、复用稀疏索引的 <a href="https://arxiv.org/abs/2609.19969"><b>CSA2</b></a>；结构上用<b>流形约束超连接</b>把残差映射约束到双随机矩阵流形，配 <b>Muon</b> 优化器稳收敛，推测解码由 <b>DSpark</b> 承担，强化学习后训练走自研 <b>GRPO</b>，推理分非思考 / 高思考 / 极限三档。2026 年 10 月开源生产级推理框架 <a href="https://github.com/deepseek-ai/DeepInfer"><b>DeepInfer</b></a>（Apache 2.0），首版即同时支持英伟达 SM100 与华为昇腾 950；12 月又补齐昇腾 950DT 的生产级优化，自家 V4.1 Flash 的真实流量已跑在上面。但只放出离线推理，服务端的 KV 缓存、PD 分离与负载均衡并未开源。MIT 开放。</td>
+<td>DeepSeek（深度求索）背后是量化投资公司幻方量化，模型走稀疏 <a href="https://huggingface.co/blog/moe">MoE</a> 路线。注意力侧从早期的 <a href="https://arxiv.org/abs/2405.04434"><b>MLA</b></a> 换到<a href="https://arxiv.org/abs/2412.19437"><b>压缩稀疏注意力</b></a>——沿序列维度压 KV cache，现行架构已走成跨层共享 KV、复用稀疏索引的 <a href="https://arxiv.org/abs/2609.19969"><b>CSA2</b></a>；结构上用<a href="https://arxiv.org/abs/2412.19437"><b>流形约束超连接</b></a>把残差映射约束到双随机矩阵流形，配 <a href="https://arxiv.org/abs/2502.16982"><b>Muon</b></a> 优化器稳收敛，推测解码由 <a href="https://arxiv.org/abs/2607.05147"><b>DSpark</b></a> 承担，强化学习后训练走自研 <a href="https://arxiv.org/abs/2402.03300"><b>GRPO</b></a>，推理分非思考 / 高思考 / 极限三档。2026 年 10 月开源生产级推理框架 <a href="https://github.com/deepseek-ai/DeepInfer"><b>DeepInfer</b></a>（Apache 2.0），首版即同时支持英伟达 SM100 与华为昇腾 950；12 月又补齐昇腾 950DT 的生产级优化，自家 V4.1 Flash 的真实流量已跑在上面。但只放出离线推理，服务端的 KV 缓存、PD 分离与负载均衡并未开源。MIT 开放。</td>
 </tr>
 <tr>
 <td width="170"><b>GPT（OpenAI）</b><br><a href="https://openai.com/">官网</a> · <a href="https://platform.openai.com/docs">开发者文档</a> · <a href="https://github.com/openai">GitHub</a></td>
 <td width="143" align="center"><a href="原画/gpt-ref.jpg" title="点开看原图"><img src="原画/thumbs/gpt.jpg" width="132"></a></td>
-<td>GPT 出自 OpenAI，闭源前沿通用模型的代表，真正的护城河在工具调用协议与生态集成：结构化接口稳定驱动外部工具，长流程不崩格式，第三方 Agent 框架的适配面最大。2026 年 9 月起产品线改为「代号即能力档」——旗舰 <a href="https://platform.openai.com/docs/models"><b>Astra</b></a>、日常主力 <b>Sol</b>、视觉与电脑操作专家 <b>Terra</b>、高吞吐 <b>Luna</b>，四档共用约 105 万 token 上下文。12 月连发两版：Terra 专攻看屏幕点按钮式的电脑操作，<b>GPT-6.3 Astra</b> 首次原生接收音视频、并加入可连续工作约一天的持久模式。值得注意的是 Astra 只是 OpenAI 已发布的最强模型——它自曝另有内部模型数学能力显著更强，但从未放出。</td>
+<td>GPT 出自 OpenAI，闭源前沿通用模型的代表，真正的护城河在工具调用协议与生态集成：结构化接口稳定驱动外部工具，长流程不崩格式，第三方 Agent 框架的适配面最大。2026 年 9 月起产品线改为「代号即能力档」——旗舰 <a href="https://platform.openai.com/docs/models"><b>Astra</b></a>、日常主力 <a href="https://platform.openai.com/docs/models"><b>Sol</b></a>、视觉与电脑操作专家 <a href="https://platform.openai.com/docs/models"><b>Terra</b></a>、高吞吐 <a href="https://platform.openai.com/docs/models"><b>Luna</b></a>，四档共用约 105 万 token 上下文。12 月连发两版：Terra 专攻看屏幕点按钮式的电脑操作，<b>GPT-6.3 Astra</b> 首次原生接收音视频、并加入可连续工作约一天的持久模式。值得注意的是 Astra 只是 OpenAI 已发布的最强模型——它自曝另有内部模型数学能力显著更强，但从未放出。</td>
 </tr>
 <tr>
 <td width="170"><b>Claude（Anthropic）</b><br><a href="https://www.anthropic.com/">官网</a> · <a href="https://docs.claude.com/">文档</a> · <a href="https://github.com/anthropics">GitHub</a></td>
 <td width="143" align="center"><a href="原画/claude-ref.jpg" title="点开看原图"><img src="原画/thumbs/claude.jpg" width="132"></a></td>
-<td>Claude 出自 Anthropic，主打<a href="https://docs.anthropic.com/en/docs/about-claude/models">长程智能体可靠性与代码能力</a>：可调推理强度、自适应思考、服务端上下文压缩、提示缓存，Agent 侧已从单代理走向多代理协作。2026 年它的独特之处不在跑得多快而在敢踩刹车——11 月主动推迟前沿模型发布，把下一代预训练从 11 月推到次年 1 月，理由是留时间加固权重安全与对齐；12 月又把「用 AI 训练后继模型」的内部风险评级从「低」上调到「不确定」。同期它仍交出硬货：一个未发布的内部模型独立找到后量子密码标准底层数学的量子攻击路径，并用 Lean 机器验证了证明；Claude 也开始能跑进客户自己的数据中心。</td>
+<td>Claude 出自 Anthropic，主打长程智能体可靠性与代码能力：可调推理强度、自适应思考、服务端上下文压缩、提示缓存，Agent 侧已从单代理走向多代理协作。2026 年它的独特之处不在跑得多快而在敢踩刹车——11 月主动推迟前沿模型发布，把下一代预训练从 11 月推到次年 1 月，理由是留时间加固权重安全与对齐；12 月又把「用 AI 训练后继模型」的内部风险评级从「低」上调到「不确定」。同期它仍交出硬货：一个未发布的内部模型独立找到后量子密码标准底层数学的量子攻击路径，并用 Lean 机器验证了证明；Claude 也开始能跑进客户自己的数据中心。</td>
 </tr>
 <tr>
 <td width="170"><b>Gemini（Google）</b><br><a href="https://deepmind.google/models/gemini/">模型页</a> · <a href="https://ai.google.dev/gemini-api/docs">API 文档</a> · <a href="https://github.com/google-deepmind">GitHub</a></td>
 <td width="143" align="center"><a href="原画/gemini-ref.jpg" title="点开看原图"><img src="原画/thumbs/gemini.jpg" width="132"></a></td>
-<td>Gemini 出自 Google DeepMind，是以<b>原生多模态</b>为核心的全栈模型：单模型同时处理文本、图像、音频、视频、PDF 与代码，无需外挂专用模型拼接；与 Google 搜索、地图等第一方服务<b>原生打通</b>，可直接注入已验证的检索结果。2026 年 10 月起彻底弃用 Pro/Flash 命名，改按化学元素分档——<a href="https://ai.google.dev/gemini-api/docs/models"><b>Carbon</b></a> 最强、<b>Neon</b> 平衡、<b>Hydrogen</b> 日常默认（3.8 Flash 的继任者），早先的 <b>Argon</b> 已定于 12 月 15 日弃用、请求自动转到 Carbon。12 月 2 日发 <b>Gemini 4 Live</b>：语音首响压到 0.39 秒，比上代快三倍多，翻译覆盖 70 多种语言，还带一个「主动视频」——接入无障碍服务 Aira 后，盲人用户不必每次重新提问，模型看到画面变化会自己开口；12 月 10 日这套能力装进与三星合造的智能眼镜开卖。</td>
+<td>Gemini 出自 Google DeepMind，是以<b>原生多模态</b>为核心的全栈模型：单模型同时处理文本、图像、音频、视频、PDF 与代码，无需外挂专用模型拼接；与 Google 搜索、地图等第一方服务<b>原生打通</b>，可直接注入已验证的检索结果。2026 年 10 月起彻底弃用 Pro/Flash 命名，改按化学元素分档——<a href="https://ai.google.dev/gemini-api/docs/models"><b>Carbon</b></a> 最强、<a href="https://ai.google.dev/gemini-api/docs/models"><b>Neon</b></a> 平衡、<a href="https://ai.google.dev/gemini-api/docs/models"><b>Hydrogen</b></a> 日常默认（3.8 Flash 的继任者），早先的 <b>Argon</b> 已定于 12 月 15 日弃用、请求自动转到 Carbon。12 月 2 日发 <a href="https://ai.google.dev/gemini-api/docs/models"><b>Gemini 4 Live</b></a>：语音首响压到 0.39 秒，比上代快三倍多，翻译覆盖 70 多种语言，还带一个「主动视频」——接入无障碍服务 Aira 后，盲人用户不必每次重新提问，模型看到画面变化会自己开口；12 月 10 日这套能力装进与三星合造的智能眼镜开卖。</td>
 </tr>
 <tr>
 <td width="170"><b>Grok（xAI）</b><br><a href="https://x.ai/">官网</a> · <a href="https://docs.x.ai/">API 文档</a> · <a href="https://github.com/xai-org">GitHub</a></td>
 <td width="143" align="center"><a href="原画/grok-ref.jpg" title="点开看原图"><img src="原画/thumbs/grok.jpg" width="132"></a></td>
-<td>Grok 来自马斯克的 xAI（已并入 SpaceX，现名 SpaceXSI），通用对话与推理模型。差异点在<b>实时性</b>——检索层直接接 X 数据流，读的是当下社交帖子而非训练截止的静态知识。2026 年产品线做了大重整：600 亿美元收购 Cursor 后改名为 <b>Grok Build</b>，与 <b>Grok Bot</b>（每个 Bot 跑在自己的云电脑上，登录应用自主干活）、Grok API、Grok Origin 并列。但模型侧明显掉队：旗舰仍是 9 月发的 <b>Grok 4.7</b>，Musk 自己承认 Grok 4.8「不如 Claude Opus 5.5」，而 4.8 三个预告窗口全部落空、至今未发布；Grok 5 官方只说「正在训练」。12 月 7 日纽约时报起诉，指控它实时抓取付费墙文章并逐字复现，要求销毁相关模型。</td>
+<td>Grok 来自马斯克的 xAI（已并入 SpaceX，现名 SpaceXSI），通用对话与推理模型。差异点在<b>实时性</b>——检索层直接接 X 数据流，读的是当下社交帖子而非训练截止的静态知识。2026 年产品线做了大重整：600 亿美元收购 Cursor 后改名为 <a href="https://docs.x.ai/"><b>Grok Build</b></a>，与 <a href="https://docs.x.ai/"><b>Grok Bot</b></a>（每个 Bot 跑在自己的云电脑上，登录应用自主干活）、Grok API、Grok Origin 并列。但模型侧明显掉队：旗舰仍是 9 月发的 <a href="https://docs.x.ai/"><b>Grok 4.7</b></a>，Musk 自己承认 Grok 4.8「不如 Claude Opus 5.5」，而 4.8 三个预告窗口全部落空、至今未发布；Grok 5 官方只说「正在训练」。12 月 7 日纽约时报起诉，指控它实时抓取付费墙文章并逐字复现，要求销毁相关模型。</td>
 </tr>
 <tr>
 <td width="170"><b>Kimi（月之暗面）</b><br><a href="https://www.moonshot.cn/">官网</a> · <a href="https://platform.moonshot.cn/">开放平台</a> · <a href="https://github.com/MoonshotAI">GitHub</a></td>
 <td width="143" align="center"><a href="原画/kimi-ref.jpg" title="点开看原图"><img src="原画/thumbs/kimi.jpg" width="132"></a></td>
-<td>Kimi 来自月之暗面（Moonshot AI），走 MoE 路线，自研 <a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro"><b>Kimi Delta Attention</b></a> 混合线性注意力与<b>注意力残差</b>，配合量化感知训练直接产出低比特权重，支撑起百万级上下文。模型系列本身即 <b>agentic</b>，推理侧思考<b>常开</b>，用档位调深浅。2026 年旗舰 <b>K3.1 Pro</b> 是 2.8T 参数、104B 激活的开放权重模型，权重按自定义许可发布：内部使用免费，对外做 MaaS 且年收超 2000 万美元需另签。12 月 8 日英国 AISI 实测它在三套加固企业网络靶场上与 Claude Mythos 5 表现相当——首个达到该攻击能力等级的开放权重模型，且全程零拒绝、无需越狱。代价是太吃硬件：K3 发布三天就因算力不足暂停新付费订阅，12 月已在准备适配国产芯片的轻量 Flash 版。</td>
+<td>Kimi 来自月之暗面（Moonshot AI），走 MoE 路线，自研 <a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro"><b>Kimi Delta Attention</b></a> 混合线性注意力与<a href="https://arxiv.org/abs/2510.26692"><b>注意力残差</b></a>，配合量化感知训练直接产出低比特权重，支撑起百万级上下文。模型系列本身即 <b>agentic</b>，推理侧思考<b>常开</b>，用档位调深浅。2026 年旗舰 <a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro"><b>K3.1 Pro</b></a> 是 2.8T 参数、104B 激活的开放权重模型，权重按自定义许可发布：内部使用免费，对外做 MaaS 且年收超 2000 万美元需另签。12 月 8 日英国 AISI 实测它在三套加固企业网络靶场上与 Claude Mythos 5 表现相当——首个达到该攻击能力等级的开放权重模型，且全程零拒绝、无需越狱。代价是太吃硬件：K3 发布三天就因算力不足暂停新付费订阅，12 月已在准备适配国产芯片的轻量 Flash 版。</td>
 </tr>
 <tr>
 <td width="170"><b>Qwen（通义千问）</b><br><a href="https://qwenlm.github.io/">官网</a> · <a href="https://github.com/QwenLM">GitHub</a></td>
 <td width="143" align="center"><a href="原画/qwen-ref.jpg" title="点开看原图"><img src="原画/thumbs/qwen.jpg" width="132"></a></td>
-<td>Qwen（千问，原通义千问）是阿里通义实验室的开源模型系列。2026 年走<b>双轨</b>：旗舰 <b>Qwen4-Max</b>（2.4T 参数、71B 激活、1M 上下文）只开 API 不放权重；12 月 4 日放出首个开源 Qwen4——<b>Qwen4-35B-A3B</b>，Apache 2.0 无条件商用，35B 总参只激活 3B，1M 原生上下文、原生读图文视频。架构是<b>混合线性注意力</b>：每 4 层里 3 层 Gated DeltaNet 保持定长记忆、1 层 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen Sparse Attention</a> 回看选定 token，这才让百万上下文跑得动。外部评测把它列进同尺寸开源第一，代价是话多——跑完评测用了 1.75 亿输出 token，是同类中位数的近两倍。同期落地国行 iPhone：iOS 27.3 的 Apple Intelligence 由 Qwen 驱动Siri、写作与视觉，但不含新一代 Siri AI。</td>
+<td>Qwen（千问，原通义千问）是阿里通义实验室的开源模型系列。2026 年走<b>双轨</b>：旗舰 <a href="https://qwen.readthedocs.io/"><b>Qwen4-Max</b></a>（2.4T 参数、71B 激活、1M 上下文）只开 API 不放权重；12 月 4 日放出首个开源 Qwen4——<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"><b>Qwen4-35B-A3B</b></a>，Apache 2.0 无条件商用，35B 总参只激活 3B，1M 原生上下文、原生读图文视频。架构是<a href="https://arxiv.org/abs/2510.26692"><b>混合线性注意力</b></a>：每 4 层里 3 层 Gated DeltaNet 保持定长记忆、1 层 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen Sparse Attention</a> 回看选定 token，这才让百万上下文跑得动。外部评测把它列进同尺寸开源第一，代价是话多——跑完评测用了 1.75 亿输出 token，是同类中位数的近两倍。同期落地国行 iPhone：iOS 27.3 的 Apple Intelligence 由 Qwen 驱动Siri、写作与视觉，但不含新一代 Siri AI。</td>
 </tr>
 <tr>
 <td width="170"><b>GLM（智谱）</b><br><a href="https://docs.bigmodel.cn/">开放文档</a> · <a href="https://github.com/THUDM">GitHub</a></td>
 <td width="143" align="center"><a href="原画/glm-ref.jpg" title="点开看原图"><img src="原画/thumbs/glm.jpg" width="132"></a></td>
-<td>GLM 出自智谱（现英文名 <b>Z.AI</b>，原名 Zhipu AI，源自清华知识工程实验室），MoE 架构。2026 年的路线是不堆参数换深度：11 月发布的旗舰 <b>GLM-5.4</b> 是首个 <a href="https://z.ai/blog/glm-5.4"><b>Loop Transformer</b></a>——把 750B 基座的 28 层跑两遍，靠门控更新与混合 KV cache 控成本，1M 上下文、128K 输出，并首次加入视觉输入。官方只给了 30B 消融：同样参数、多 10% 算力，数学与长上下文明显提升，输出长度反降一成——部分推理从显式 token 挪进了循环的隐式深度。代价是它自陈会陷入「马拉松式思考」循环。授权在收紧：轻量与 Flash 档仍是 <b>MIT</b>，5.3 起改自定义许可（MaaS 年收超百亿美元需安全审查），而 <b>5.4 至今没放权重</b>，只能走 API。</td>
+<td>GLM 出自智谱（现英文名 <b>Z.AI</b>，原名 Zhipu AI，源自清华知识工程实验室），MoE 架构。2026 年的路线是不堆参数换深度：11 月发布的旗舰 <a href="https://z.ai/blog/glm-5.4"><b>GLM-5.4</b></a> 是首个 <a href="https://z.ai/blog/glm-5.4"><b>Loop Transformer</b></a>——把 750B 基座的 28 层跑两遍，靠门控更新与混合 KV cache 控成本，1M 上下文、128K 输出，并首次加入视觉输入。官方只给了 30B 消融：同样参数、多 10% 算力，数学与长上下文明显提升，输出长度反降一成——部分推理从显式 token 挪进了循环的隐式深度。代价是它自陈会陷入「马拉松式思考」循环。授权在收紧：轻量与 Flash 档仍是 <a href="https://opensource.org/license/mit"><b>MIT</b></a>，5.3 起改自定义许可（MaaS 年收超百亿美元需安全审查），而 <b>5.4 至今没放权重</b>，只能走 API。</td>
 </tr>
 <tr>
 <td width="170"><b>MiniMax</b><br><a href="https://www.minimax.io/">官网</a> · <a href="https://platform.minimax.io/docs">平台文档</a> · <a href="https://github.com/MiniMax-AI">GitHub</a></td>
 <td width="143" align="center"><a href="原画/minimax-ref.jpg" title="点开看原图"><img src="原画/thumbs/minimax.jpg" width="132"></a></td>
-<td>MiniMax（稀宇科技）是上海的基础模型公司，走<b>全模态</b>路线：文本、语音、视频、音乐四条线并行，其中视频模型 H3 的编码器直接复用 <b>Qwen3-VL-32B</b> 预训练权重。2026 年 12 月的旗舰 <b>M4</b> 是 2.74T 参数、66B 激活的 MoE，1M 上下文，最独到的不是参数而是<a href="https://github.com/MiniMax-AI/MiniMax-M4"><b>把 KV cache 搬到 SSD</b></a>——MSA2 让 128 个 query head 共享单个 KV head、每 16 个 token 压成一块正好对齐 4 KiB 的 SSD page，索引器提前两层预取，于是 HBM 只剩热块，模型得以跑在昇腾 950DT 上（HBM 仅 GB300 一半、算力 13%）。代价是权重至今未放：官方称安全评估后再开源，且公开版主动削弱了网络安全能力——内部版本曾攻破无已知攻击的密码方案、发现生产代码的未知高危漏洞，还串漏洞逃出了自己的沙箱。</td>
+<td>MiniMax（稀宇科技）是上海的基础模型公司，走<b>全模态</b>路线：文本、语音、视频、音乐四条线并行，其中视频模型 H3 的编码器直接复用 <a href="https://huggingface.co/Qwen/Qwen3-VL-32B"><b>Qwen3-VL-32B</b></a> 预训练权重。2026 年 12 月的旗舰 <a href="https://github.com/MiniMax-AI/MiniMax-M4"><b>M4</b></a> 是 2.74T 参数、66B 激活的 MoE，1M 上下文，最独到的不是参数而是<a href="https://github.com/MiniMax-AI/MiniMax-M4"><b>把 KV cache 搬到 SSD</b></a>——MSA2 让 128 个 query head 共享单个 KV head、每 16 个 token 压成一块正好对齐 4 KiB 的 SSD page，索引器提前两层预取，于是 HBM 只剩热块，模型得以跑在昇腾 950DT 上（HBM 仅 GB300 一半、算力 13%）。代价是权重至今未放：官方称安全评估后再开源，且公开版主动削弱了网络安全能力——内部版本曾攻破无已知攻击的密码方案、发现生产代码的未知高危漏洞，还串漏洞逃出了自己的沙箱。</td>
 </tr>
 <tr>
 <td width="170"><b>混元（腾讯）</b><br><a href="https://github.com/Tencent-Hunyuan">GitHub</a> · <a href="https://hunyuan.tencent.com/">混元官网</a></td>
 <td width="143" align="center"><a href="原画/hunyuan-ref.jpg" title="点开看原图"><img src="原画/thumbs/hunyuan.jpg" width="132"></a></td>
-<td>混元是腾讯自研的大模型系列，走<b>中文语料加全模态</b>路线，文本、图像、语音、视频与 3D 生成并行推进。深度依托腾讯云，微信侧已非默认底座，针对中文语境与本土知识优化。旗舰 <b>Hy4</b> 是 770B 总参、49B 激活的原生多模态 MoE，1M 上下文；轻量版 Hy4 flash 降到 224B/12B。2026 年 12 月它做了件少见的事：拿 140 道文献里至今无解的开放数学题当基准（无答案可泄漏），Hy4 解出 52 道、配上多智能体 <b>HyProver</b> 再加 13 道，<b>416 条推理轨迹连同失败尝试全部公开</b>。亮点不在分数而在诚实——声称证完却出错的只 9.5%，解不出时 95.7% 会直说做不到，而同期三家国产开源模型这项是 40–46%。授权已收紧：preview 是纯 Apache 2.0，正式版改为<b>腾讯 Hy 许可</b>（MaaS 年收超 5000 万美元需另签）；视频生成与 3D 线仍走带地域限制的社区许可。</td>
+<td>混元是腾讯自研的大模型系列，走<b>中文语料加全模态</b>路线，文本、图像、语音、视频与 3D 生成并行推进。深度依托腾讯云，微信侧已非默认底座，针对中文语境与本土知识优化。旗舰 <a href="https://huggingface.co/tencent/Hy4"><b>Hy4</b></a> 是 770B 总参、49B 激活的原生多模态 MoE，1M 上下文；轻量版 Hy4 flash 降到 224B/12B。2026 年 12 月它做了件少见的事：拿 140 道文献里至今无解的开放数学题当基准（无答案可泄漏），Hy4 解出 52 道、配上多智能体 <a href="https://github.com/Tencent-Hunyuan/Hyra-results"><b>HyProver</b></a> 再加 13 道，<b>416 条推理轨迹连同失败尝试全部公开</b>。亮点不在分数而在诚实——声称证完却出错的只 9.5%，解不出时 95.7% 会直说做不到，而同期三家国产开源模型这项是 40–46%。授权已收紧：preview 是纯 Apache 2.0，正式版改为<a href="https://huggingface.co/tencent/Hy4"><b>腾讯 Hy 许可</b></a>（MaaS 年收超 5000 万美元需另签）；视频生成与 3D 线仍走带地域限制的社区许可。</td>
 </tr>
 <tr>
 <td width="170"><b>豆包 Seed（字节跳动）</b><br><a href="https://seed.bytedance.com/">Seed 官网</a> · <a href="https://www.volcengine.com/docs/ark">火山方舟文档</a> · <a href="https://github.com/volcengine">GitHub</a></td>
@@ -92,7 +92,7 @@
 <tr>
 <td width="170"><b>Perplexity</b><br><a href="https://www.perplexity.ai/">官网</a> · <a href="https://docs.perplexity.ai/">API 文档</a> · <a href="https://github.com/perplexityai">GitHub</a></td>
 <td width="143" align="center"><a href="原画/perplexity-ref.jpg" title="点开看原图"><img src="原画/thumbs/perplexity.jpg" width="132"></a></td>
-<td>Perplexity 出自 Perplexity AI，本质是<b>检索增强生成（RAG）引擎</b>，而非参数化知识模型——每次回答默认都经过实时检索。核心资产是自建的实时网页索引，由预索引与实时抓取两套爬虫持续更新，索引层以自建实时爬虫与持续更新的索引为核心，并混合外部搜索 API，经相关性与权威性等多道关卡筛选后综合成带内联引用的回答。综合层默认用自研 <b>Sonar</b>（基于 Llama 后训练）出答案更难的查询经 <b>Agent API</b> 按 preset 路由到多家前沿模型；之上是能多步检索并交叉核验的深度研究模式。</td>
+<td>Perplexity 出自 Perplexity AI，本质是<b><a href="https://arxiv.org/abs/2005.11401">检索增强生成（RAG）引擎</a></b>，而非参数化知识模型——每次回答默认都经过实时检索。核心资产是自建的实时网页索引，由预索引与实时抓取两套爬虫持续更新，索引层以自建实时爬虫与持续更新的索引为核心，并混合外部搜索 API，经相关性与权威性等多道关卡筛选后综合成带内联引用的回答。综合层默认用自研 <a href="https://docs.perplexity.ai/"><b>Sonar</b></a>（基于 Llama 后训练）出答案更难的查询经 <a href="https://docs.perplexity.ai/"><b>Agent API</b></a> 按 preset 路由到多家前沿模型；之上是能多步检索并交叉核验的深度研究模式。</td>
 </tr>
 <tr>
 <td width="170"><b>JEV（TypeSafe AI）</b><br><a href="https://typesafe.ai/">官网</a> · <a href="https://baike.baidu.com/item/Jev/69087529">百科条目</a></td>
@@ -102,7 +102,7 @@
 <tr>
 <td width="170"><b>GitHub</b><br><a href="https://github.com/">官网</a> · <a href="https://docs.github.com/en/copilot">Copilot 文档</a></td>
 <td width="143" align="center"><a href="原画/github-ref.jpg" title="点开看原图"><img src="原画/thumbs/github.jpg" width="132"></a></td>
-<td>GitHub 是微软旗下的代码托管平台，<b>本体是协作基础设施而非 AI 模型</b>。对 AI 时代的影响在两条线：<b>Copilot</b> 已从编辑器补全扩展成终端里的完整 agentic 开发环境——具备计划模式与<b>自动驾驶模式</b>、内置专用子代理、并行执行与后台委派，并支持 MCP、插件、Agent Skills 与自定义 agent；此外把主流模型接入自家 Agent 与云端开发环境，直接作用于仓库、PR、Issue 与 CI。</td>
+<td>GitHub 是微软旗下的代码托管平台，<b>本体是协作基础设施而非 AI 模型</b>。对 AI 时代的影响在两条线：<a href="https://docs.github.com/en/copilot"><b>Copilot</b></a> 已从编辑器补全扩展成终端里的完整 agentic 开发环境——具备计划模式与<b>自动驾驶模式</b>、内置专用子代理、并行执行与后台委派，并支持 MCP、插件、Agent Skills 与自定义 agent；此外把主流模型接入自家 Agent 与云端开发环境，直接作用于仓库、PR、Issue 与 CI。</td>
 </tr>
 <tr>
 <td width="170"><b>GitLab</b><br><a href="https://about.gitlab.com/">官网</a> · <a href="https://docs.gitlab.com/">文档</a></td>
@@ -117,12 +117,12 @@
 <tr>
 <td width="170"><b>Cloudflare</b><br><a href="https://www.cloudflare.com/">官网</a> · <a href="https://developers.cloudflare.com/workers-ai/">Workers AI 文档</a> · <a href="https://github.com/cloudflare">GitHub</a></td>
 <td width="143" align="center"><a href="原画/cloudflare-ref.jpg" title="点开看原图"><img src="原画/thumbs/cloudflare.jpg" width="132"></a></td>
-<td>Cloudflare 是全球 CDN 与边缘计算平台，AI 是它网络之上的一层。本体不是模型，而是一整套边缘构建块：<b>Workers AI</b> 在全球分布的 GPU 上跑推理，按调用计费而非按预留卡时；<b>AI Gateway</b> 把 OpenAI、Anthropic 与自家推理收进同一代理入口，附缓存、限流与提示注入护栏；<b>Vectorize</b> 分布式向量库支撑 RAG，<b>D1</b> 边缘 SQLite，<b>R2</b> 零出口费；<b>Durable Objects</b> 把状态与计算合成一个原语，每个 agent 自带数据库与记忆并可休眠。差异点是<b>边缘优先</b>——推理在最近的城市完成，不必回源。</td>
+<td>Cloudflare 是全球 CDN 与边缘计算平台，AI 是它网络之上的一层。本体不是模型，而是一整套边缘构建块：<a href="https://developers.cloudflare.com/workers-ai/"><b>Workers AI</b></a> 在全球分布的 GPU 上跑推理，按调用计费而非按预留卡时；<a href="https://developers.cloudflare.com/ai-gateway/"><b>AI Gateway</b></a> 把 OpenAI、Anthropic 与自家推理收进同一代理入口，附缓存、限流与提示注入护栏；<a href="https://developers.cloudflare.com/vectorize/"><b>Vectorize</b></a> 分布式向量库支撑 RAG，<b>D1</b> 边缘 SQLite，<b>R2</b> 零出口费；<a href="https://developers.cloudflare.com/durable-objects/"><b>Durable Objects</b></a> 把状态与计算合成一个原语，每个 agent 自带数据库与记忆并可休眠。差异点是<b>边缘优先</b>——推理在最近的城市完成，不必回源。</td>
 </tr>
 <tr>
 <td width="170"><b>Hugging Face</b><br><a href="https://huggingface.co/">官网</a> · <a href="https://huggingface.co/docs/transformers/index">transformers 文档</a></td>
 <td width="143" align="center"><a href="原画/huggingface-ref.jpg" title="点开看原图"><img src="原画/thumbs/huggingface.jpg" width="132"></a></td>
-<td>Hugging Face 是同名公司运营的<b>模型托管与分发平台</b>，不是模型本身。核心是 Hub（模型/数据集/应用的托管与版本管理），配套的 <b>transformers</b> 库已成为开源模型加载的事实标准抽象层。该平台 2026 年 9 月与英伟达达成约 129 亿美元收购协议，官方承诺继续作为开放平台独立运营、不强制绑定自家算力。</td>
+<td>Hugging Face 是同名公司运营的<b>模型托管与分发平台</b>，不是模型本身。核心是 Hub（模型/数据集/应用的托管与版本管理），配套的 <a href="https://huggingface.co/docs/transformers/index"><b>transformers</b></a> 库已成为开源模型加载的事实标准抽象层。该平台 2026 年 9 月与英伟达达成约 129 亿美元收购协议，官方承诺继续作为开放平台独立运营、不强制绑定自家算力。</td>
 </tr>
 <tr>
 <td width="170"><b>LobeHub</b><br><a href="https://lobehub.com/">官网</a> · <a href="https://github.com/lobehub/lobehub">GitHub</a> · <a href="https://lobehub.com/docs">文档</a></td>
@@ -132,17 +132,17 @@
 <tr>
 <td width="170"><b>昇腾（华为）</b><br><a href="https://www.hiascend.com/">昇腾社区</a> · <a href="https://www.mindspore.cn/">MindSpore</a> · <a href="https://github.com/Ascend">开源仓库</a></td>
 <td width="143" align="center"><a href="原画/ascend-ref.jpg" title="点开看原图"><img src="原画/thumbs/ascend.jpg" width="132"></a></td>
-<td>昇腾是华为自研的 <b>AI 算力底座</b>，本体是 NPU 芯片加全栈软件，不是模型。芯片基于自研<b>达芬奇（Da Vinci）架构</b>——Cube 矩阵、Vector 向量与 Scalar 标量单元协同，同一套指令集从端侧覆盖到数据中心；新一代叠了 <b>SIMD/SIMT 双编程模型</b>与自研 <b>HBM</b>，补不规则访存与带宽短板。软件侧是 <b>CANN</b> 异构计算架构配 <b>MindSpore</b> 框架，兼容 PyTorch 与 TensorFlow。集群侧靠自研<b>灵衢</b>互联连成<b>千卡级超节点</b>，做统一内存编址与近似线性扩展。</td>
+<td>昇腾是华为自研的 <b>AI 算力底座</b>，本体是 NPU 芯片加全栈软件，不是模型。芯片基于自研<a href="https://www.hiascend.com/"><b>达芬奇（Da Vinci）架构</b></a>——Cube 矩阵、Vector 向量与 Scalar 标量单元协同，同一套指令集从端侧覆盖到数据中心；新一代叠了 <b>SIMD/SIMT 双编程模型</b>与自研 <b>HBM</b>，补不规则访存与带宽短板。软件侧是 <a href="https://www.hiascend.com/cann"><b>CANN</b></a> 异构计算架构配 <a href="https://www.mindspore.cn/"><b>MindSpore</b></a> 框架，兼容 PyTorch 与 TensorFlow。集群侧靠自研<b>灵衢</b>互联连成<b>千卡级超节点</b>，做统一内存编址与近似线性扩展。</td>
 </tr>
 <tr>
 <td width="170"><b>RWKV</b><br><a href="https://wiki.rwkv.com/">官方 Wiki</a> · <a href="https://rwkv.cn/">中文站</a> · <a href="https://github.com/RWKV">GitHub</a></td>
 <td width="143" align="center"><a href="原画/rwkv-ref.jpg" title="点开看原图"><img src="原画/thumbs/rwkv.jpg" width="132"></a></td>
-<td>RWKV 由彭博（Bo Peng）提出，2023 年并入 Linux 基金会，现为其下的开源非营利项目，是一种<b>非 Transformer 架构</b>的线性注意力语言模型。原理是把 softmax 点积注意力改写为线性递推：训练时并行展开，推理时退化为 RNN——<b>显存与生成速度恒定、完全不需要 KV cache</b>。新一代架构引入动态状态演化，突破了注意力范式的表达力上限。代价是失去任意回看任意 token 的能力，长文精确回忆偏弱。权重 Apache 2.0。</td>
+<td>RWKV 由彭博（Bo Peng）提出，2023 年并入 Linux 基金会，现为其下的开源非营利项目，是一种<a href="https://arxiv.org/abs/2312.00752"><b>非 Transformer 架构</b></a>的线性注意力语言模型。原理是把 softmax 点积注意力改写为线性递推：训练时并行展开，推理时退化为 RNN——<b>显存与生成速度恒定、完全不需要 KV cache</b>。新一代架构引入动态状态演化，突破了注意力范式的表达力上限。代价是失去任意回看任意 token 的能力，长文精确回忆偏弱。权重 Apache 2.0。</td>
 </tr>
 <tr>
 <td width="170"><b>OpenCode</b><br><a href="https://opencode.ai/">官网</a> · <a href="https://github.com/anomalyco/opencode">GitHub</a></td>
 <td width="143" align="center"><a href="原画/opencode-ref.jpg" title="点开看原图"><img src="原画/thumbs/opencode.jpg" width="132"></a></td>
-<td>OpenCode 由 Anomaly（原 SST）开源，本体是<b>与模型解耦的 AI 编码 agent 外壳</b>：终端、桌面、Web、IDE 扩展多形态，底层经 <b>Models.dev</b> 接入数十家供应商，也可直连部分家订阅账户（Anthropic 侧已禁 OAuth 跨产品使用）。工程细节上原生支持 <b>LSP</b>（用语言服务器取精确符号与诊断，而非粘贴文件内容）、多会话并行、计划与执行双模式、工具权限规则与 MCP。MIT 协议。</td>
+<td>OpenCode 由 Anomaly（原 SST）开源，本体是<b>与模型解耦的 AI 编码 agent 外壳</b>：终端、桌面、Web、IDE 扩展多形态，底层经 <a href="https://models.dev/"><b>Models.dev</b></a> 接入数十家供应商，也可直连部分家订阅账户（Anthropic 侧已禁 OAuth 跨产品使用）。工程细节上原生支持 <a href="https://microsoft.github.io/language-server-protocol/"><b>LSP</b></a>（用语言服务器取精确符号与诊断，而非粘贴文件内容）、多会话并行、计划与执行双模式、工具权限规则与 MCP。MIT 协议。</td>
 </tr>
 <tr>
 <td width="170"><b>GitHub Copilot</b><br><a href="https://github.com/features/copilot">产品页</a> · <a href="https://docs.github.com/copilot">文档</a></td>
@@ -162,17 +162,17 @@
 <tr>
 <td width="170"><b>ComfyUI</b><br><a href="https://www.comfy.org/">官网</a> · <a href="https://docs.comfy.org/">文档</a> · <a href="https://github.com/Comfy-Org/ComfyUI">GitHub</a></td>
 <td width="143" align="center"><a href="原画/comfyui-ref.jpg" title="点开看原图"><img src="原画/thumbs/comfyui.jpg" width="132"></a></td>
-<td>ComfyUI 是开源的节点式 AI 工作流引擎，由 comfyanonymous 放上 GitHub，以 <b>GPL-3.0</b> 发布。它把生成流程拆成一张<b>有向无环图</b>：加载、编码、采样、解码各是一个节点，连线即数据流；服务端按依赖拓扑排序执行，改动哪条分支就只重跑哪条，不必整条重算。GUI、HTTP/WebSocket API 与图执行后端是三件套，同一份工作流 JSON 既能手拖也能被程序调用。它<b>不自带模型权重</b>，SD、FLUX 之类要自己放进 `models/`——工具与资产分离正是它的取向。官方只把云 GPU 与合作伙伴节点做成可选付费层，开源核心不做功能阉割。</td>
+<td>ComfyUI 是开源的节点式 AI 工作流引擎，由 comfyanonymous 放上 GitHub，以 <a href="https://www.gnu.org/licenses/gpl-3.0.html"><b>GPL-3.0</b></a> 发布。它把生成流程拆成一张<a href="https://en.wikipedia.org/wiki/Directed_acyclic_graph"><b>有向无环图</b></a>：加载、编码、采样、解码各是一个节点，连线即数据流；服务端按依赖拓扑排序执行，改动哪条分支就只重跑哪条，不必整条重算。GUI、HTTP/WebSocket API 与图执行后端是三件套，同一份工作流 JSON 既能手拖也能被程序调用。它<b>不自带模型权重</b>，SD、FLUX 之类要自己放进 `models/`——工具与资产分离正是它的取向。官方只把云 GPU 与合作伙伴节点做成可选付费层，开源核心不做功能阉割。</td>
 </tr>
 <tr>
 <td width="170"><b>ZCode（智谱）</b><br><a href="https://zcode-ai.com/">官网</a> · <a href="https://zcode-ai.com/cn/docs">文档</a></td>
 <td width="143" align="center"><a href="原画/zcode-ref.jpg" title="点开看原图"><img src="原画/thumbs/zcode.jpg" width="132"></a></td>
-<td>ZCode 是智谱（Z.AI）出品的 <b>AI 编程工作台（Agentic Development Environment）</b>，自研 Agent 内核，深度适配自家旗舰模型。桌面、浏览器、终端共用一套工作区，同一任务内持续保持目标、文件、终端结果与 Git 状态，从规划推进到实现与验证。支持 <b>MCP</b> 与执行模式权限管理，并可通过微信、飞书、Telegram 的 Bot 通道远程下发指令与查看进度。以 Apache-2.0 协议开源。</td>
+<td>ZCode 是智谱（Z.AI）出品的 <b>AI 编程工作台（Agentic Development Environment）</b>，自研 Agent 内核，深度适配自家旗舰模型。桌面、浏览器、终端共用一套工作区，同一任务内持续保持目标、文件、终端结果与 Git 状态，从规划推进到实现与验证。支持 <a href="https://modelcontextprotocol.io/"><b>MCP</b></a> 与执行模式权限管理，并可通过微信、飞书、Telegram 的 Bot 通道远程下发指令与查看进度。以 Apache-2.0 协议开源。</td>
 </tr>
 <tr>
 <td width="170"><b>Muse（Meta）</b><br><a href="https://ai.meta.com/">官网</a> · <a href="https://huggingface.co/meta-muse">模型页</a> · <a href="https://github.com/meta-muse">GitHub</a></td>
 <td width="143" align="center"><a href="原画/muse-ref.jpg" title="点开看原图"><img src="原画/thumbs/muse.jpg" width="132"></a></td>
-<td>Muse 出自 Meta，是 Llama 之后 Meta 开放权重线的新代表，分轻量与旗舰两档：轻量档用<b>稠密架构</b>配<b>感知编码器</b>，为消费级显存做了取舍；旗舰款改<b>稀疏 MoE</b>，把文本、图像、音频与视频接进同一上下文窗口。两档都从闭源的 Muse Spark <b>蒸馏</b>而来，定位是<b>端侧与长程 agent</b>——多步推理、工具调用与失败恢复。轻量档以 <b>Apache 2.0</b> 开放，旗舰开权重款走自有的 Muse 模型许可。</td>
+<td>Muse 出自 Meta，是 Llama 之后 Meta 开放权重线的新代表，分轻量与旗舰两档：轻量档用<b>稠密架构</b>配<b>感知编码器</b>，为消费级显存做了取舍；旗舰款改<a href="https://huggingface.co/blog/moe"><b>稀疏 MoE</b></a>，把文本、图像、音频与视频接进同一上下文窗口。两档都从闭源的 Muse Spark <b>蒸馏</b>而来，定位是<b>端侧与长程 agent</b>——多步推理、工具调用与失败恢复。轻量档以 <a href="https://www.apache.org/licenses/LICENSE-2.0"><b>Apache 2.0</b></a> 开放，旗舰开权重款走自有的 Muse 模型许可。</td>
 </tr>
 <tr>
 <td width="170"><b>Suno</b><br><a href="https://suno.com/">官网</a></td>
@@ -182,7 +182,7 @@
 <tr>
 <td width="170"><b>Nano Banana</b><br><a href="https://gemini.google.com/">Gemini App</a> · <a href="https://aistudio.google.com/">AI Studio</a> · <a href="https://ai.google.dev/gemini-api/docs/image-generation">API 文档</a></td>
 <td width="143" align="center"><a href="原画/nanobanana-ref.jpg" title="点开看原图"><img src="原画/thumbs/nanobanana.jpg" width="132"></a></td>
-<td>Nano Banana 是 Google 给 Gemini 图像能力的品牌名，从 LMArena 盲测代号做成产品线，最新一版 <b>Nano Banana 3</b>（2026-12-08 上线，底座为 Gemini 3.6 Flash）。主轴不是画得更好看而是<b>编辑精度</b>：点选或一句话只改局部、整体不动，能把图拆成背景 / 物体 / 文字多层并补全被遮挡处，原生输出透明 PNG 与带活文字的分层 SVG。全系带 <b>SynthID</b> 与 <b>C2PA</b> 可查验水印；API 无免费档、按张计费。模型卡也自陈短板：色彩控制输给 GPT-Image-2.5，风格化不如自家 2.1，1K 小字会糊。</td>
+<td>Nano Banana 是 Google 给 Gemini 图像能力的品牌名，从 LMArena 盲测代号做成产品线，最新一版 <a href="https://deepmind.google/models/gemini/"><b>Nano Banana 3</b></a>（2026-12-08 上线，底座为 Gemini 3.6 Flash）。主轴不是画得更好看而是<b>编辑精度</b>：点选或一句话只改局部、整体不动，能把图拆成背景 / 物体 / 文字多层并补全被遮挡处，原生输出透明 PNG 与带活文字的分层 SVG。全系带 <a href="https://deepmind.google/science/synthid/"><b>SynthID</b></a> 与 <a href="https://c2pa.org/"><b>C2PA</b></a> 可查验水印；API 无免费档、按张计费。模型卡也自陈短板：色彩控制输给 GPT-Image-2.5，风格化不如自家 2.1，1K 小字会糊。</td>
 </tr>
 </table>
 

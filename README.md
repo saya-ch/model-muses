@@ -147,7 +147,7 @@
 <tr>
 <td width="170"><b>GitHub Copilot</b><br><a href="https://github.com/features/copilot">产品页</a> · <a href="https://docs.github.com/copilot">文档</a></td>
 <td width="143" align="center"><a href="原画/ghcopilot-ref.jpg" title="点开看原图"><img src="原画/thumbs/ghcopilot.jpg" width="132"></a></td>
-<td>GitHub Copilot 是 GitHub 的<b>编码助手产品线</b>，与平台本体分开计。形态已从编辑器补全扩成终端里的 <b>agentic 开发环境</b>：<b>计划模式</b>先摊方案让你审，<b>自动驾驶模式</b>一路做到底；内置 Explore / Task / Code Review 等子代理并行干活，加 & 前缀可把任务甩给云端 agent 后台执行。扩展面覆盖 MCP、插件与 <b>Agent Skills</b>（markdown 写的可复用工作流）。订阅制，闭源。</td>
+<td>GitHub Copilot 是 GitHub 的<b>编码助手产品线</b>，与平台本体分开计：编辑器补全起家，现为终端里的 agentic 开发环境，分 <b>Ask / Plan / Agent</b> 三档，Plan 先出方案待审，Agent 多文件改加跑命令，子代理并行，前缀 & 可甩云端后台跑，MCP 与 Agent Skills 可扩展。12 月 7 日 <b>Fusion</b> 全量 GA：不是新模型，是逐轮选模型与编排的路由，按 <b>Standard / High / Max</b> 定用力度，单轮走 <b>Single / Cascade / Critique</b>，Max 放开 150 多种组合；一主模型持有对话保缓存命中。代价是按调用模型标准价计费，Max 档烧得最快，年底前付费档七折。</td>
 </tr>
 <tr>
 <td width="170"><b>Microsoft Copilot</b><br><a href="https://www.microsoft.com/en-us/microsoft-copilot">产品页</a> · <a href="https://learn.microsoft.com/copilot/">文档</a></td>

@@ -37,7 +37,18 @@ SKIP_PREFIX = (
     "mailto:",
 )
 
-URL_RE = re.compile(r"https?://[^\s)\"'`<>｜（）〔〕【】]+")
+# URL 里可以出现成对的括号（Wikipedia 的 `Foo_(bar)` 很常见），
+# 但孤立的 `)` 是句末标点、必须截断；用「普通字符 | 成对括号组」的结构匹配。
+URL_RE = re.compile(
+    r"https?://(?:[^\s\"'`<>｜（）〔〕【】()]|\([^\s()]*\))+")
+
+# 句末常见标点；`]`/`}`/中文括号等永远不是 URL 的一部分
+TRAILING_PUNCT = ".,;>/]}\u3002\uff0c\uff09\u3011\u3015`"
+
+
+def clean_url(raw):
+    """去掉 URL 末尾混进来的句末标点（`URL_RE` 已保证括号成对）。"""
+    return raw.rstrip(TRAILING_PUNCT)
 
 
 def collect_urls():
@@ -48,7 +59,7 @@ def collect_urls():
         rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
         with open(path, encoding="utf-8") as fh:
             for raw in URL_RE.findall(fh.read()):
-                url = raw.rstrip(".,;>/)]}\u3002\uff0c\uff09\u3011\u3015`")
+                url = clean_url(raw)
                 if not url or url.startswith(SKIP_PREFIX):
                     continue
                 # 含占位符的模板链接（如 <role>/<hash>），不是可访问的真实地址

@@ -8,14 +8,30 @@ on:
       - "docs/**.md"
       - "原画/**"
       - "scripts/verify_counts.py"
-      - ".github/workflows/consistency.yml"
+      - "scripts/build_thumbs.py"
+      - "scripts/build_gallery_index.py"
+      - "scripts/check_links.py"
+      - "scripts/traffic_snapshot.py"
+      - "scripts/audit.py"
+      - "scripts/cnt.py"
+      - "scripts/ci_paths.py"
+      - "scripts/ci_classify.py"
+      - ".github/workflows/**"
   pull_request:
     paths:
       - "README.md"
       - "docs/**.md"
       - "原画/**"
       - "scripts/verify_counts.py"
-      - ".github/workflows/consistency.yml"
+      - "scripts/build_thumbs.py"
+      - "scripts/build_gallery_index.py"
+      - "scripts/check_links.py"
+      - "scripts/traffic_snapshot.py"
+      - "scripts/audit.py"
+      - "scripts/cnt.py"
+      - "scripts/ci_paths.py"
+      - "scripts/ci_classify.py"
+      - ".github/workflows/**"
   workflow_dispatch:
 
 permissions:

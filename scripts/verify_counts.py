@@ -11,6 +11,12 @@
   2. 覆盖：主表 32 行、画廊 102 条，每张图都被文档引用到，且每个引用都指向真实文件
   3. 内部一致：画廊分档授权表、画廊索引的按对象表，分项之和等于总表
 
+还校验一件容易被漏掉的事（第 4 类）：
+  4. CI 覆盖：scripts/ 下每个被跟踪的 .py 都必须有 workflow 覆盖它，
+     .github/workflows/ 下每个 workflow 都必须有 workflow 覆盖它。
+     这两条在防「新增脚本忘了加进 paths 清单」—— 清单是手工维护的，
+     漏加一次，那个脚本的改动就不会触发任何 CI，静默漏校验，没人发现。
+
 用法：
   python scripts/verify_counts.py
 退出码：存在不符时为 1，否则为 0。
@@ -21,6 +27,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ci_paths  # noqa: E402  （同目录模块，要先把 scripts/ 放进 sys.path）
+
 SECTIONS = ("立绘", "插画", "梗图", "设定", "漫画")
 IMG_EXT = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".avif"}
 
@@ -57,6 +66,122 @@ def check(label, text, rel, pattern, expected, group=1):
         problems.append(
             f"{rel}:{line_of(text, m.start())} 「{label}」写 {got}，磁盘实际 {expected}")
     return m
+
+
+def _wf_names(workflows):
+    return "、".join(w["file"] for w in workflows) if workflows else "（哪个都没跑）"
+
+
+def check_ci_coverage():
+    """CI 覆盖反向断言 —— 防止新增脚本后 CI 静默不跑。
+
+    这条在防什么：workflow 的 paths 是一份手工维护的清单。新增一个脚本时
+    忘了把它加进清单，那个脚本的改动就不会触发任何 CI —— 校验静默漏掉，
+    而且没人会发现（因为 CI 看上去是绿的）。所以反过来查：
+
+      (a) scripts/ 下每个被 git 跟踪的 .py 都必须有 workflow 覆盖它
+      (b) .github/workflows/ 下每个 workflow 都必须有 workflow 覆盖它
+
+    「覆盖」分两类，分开报告：
+      · 被 paths 触发 —— 某个 workflow 的 paths 列表能匹配这个文件
+      · 被 always-on 或 schedule 间接跑到 —— 该 workflow 没有 paths 过滤
+        （每次 push/PR 都跑）或是 schedule 触发，它也算覆盖，只是方式不同
+
+    判定完全按静态清单来：push 事件下 github 上下文给的路径信息不可靠，
+    PR 事件下根本没有路径信息，所以不依赖运行时上下文，只看 workflow 文件本身。
+    """
+    global passed
+
+    # paths 语义自测：通配符写错了，上面两条断言就是空断言
+    fails = ci_paths.selftest()
+    if fails:
+        for item in fails:
+            problems.append(f"scripts/ci_paths.py: paths 匹配自测失败 —— {item}")
+    else:
+        passed += 1
+
+    workflows = ci_paths.parse_workflows(ROOT)
+    if not workflows:
+        problems.append(
+            "CI 覆盖断言：.github/workflows/ 下没解析出任何 workflow —— "
+            "请确认 workflow 文件还在、且 on: 段能解析")
+        return
+
+    # ---- (a) scripts/ 下每个被跟踪的 .py 都必须有 workflow 覆盖 ----
+    tracked, err = ci_paths.git_ls_files(ROOT, ("scripts",))
+    if tracked is None:
+        # git 不可用不是「跳过断言」的借口：退化到文件系统扫描，
+        # 但要在结果里说清楚覆盖范围变了
+        scripts = sorted(
+            str(p.relative_to(ROOT)).replace("\\", "/")
+            for p in (ROOT / "scripts").rglob("*.py")
+            if "__pycache__" not in p.parts
+        )
+        note = f"（git 不可用：{err}；已退化为文件系统扫描）"
+    else:
+        scripts = sorted(p for p in tracked if p.endswith(".py"))
+        note = ""
+
+    by_paths, by_indirect, uncovered = [], [], []
+    for rel in scripts:
+        cov = ci_paths.script_coverage(workflows, rel)
+        if cov["direct"]:
+            by_paths.append(rel)
+        if cov["indirect"]:
+            by_indirect.append(rel)
+        if not cov["covered"]:
+            uncovered.append((rel, cov))
+
+    # 两类覆盖分开报告
+    print(f"CI 覆盖 · scripts 下 {len(scripts)} 个被跟踪的 .py")
+    print(f"  · 被 paths 触发（{len(by_paths)}）：{'、'.join(by_paths) or '无'}")
+    print(f"  · 被 always-on/schedule 间接跑到（{len(by_indirect)}）："
+          f"{'、'.join(by_indirect) or '无'}")
+
+    if uncovered:
+        for rel, cov in uncovered:
+            # 说清四件事：哪个脚本没被覆盖、哪个 workflow 的 paths 没匹配它、
+            # 它当前实际在哪个 workflow 里跑（还是哪都没跑）、该怎么改
+            missed = [w["file"] for w in workflows
+                      if any(i.get("paths") for i in w["events"].values())
+                      and not ci_paths.workflow_paths_match(w, rel)]
+            where = _wf_names(cov["executed_by"])
+            fix = (f"改法：在 .github/workflows/consistency.yml 的 paths 里加上 {rel}")
+            problems.append(
+                f"scripts 覆盖断言：{rel} 没有任何 workflow 覆盖它{note} —— "
+                f"防止新增脚本后 CI 静默不跑；"
+                f"{'、'.join(missed) or '（没有带 paths 的 workflow）'} 的 paths 没匹配它；"
+                f"它当前只在 {where} 里跑；{fix}")
+    else:
+        passed += 1
+
+    # ---- (b) .github/workflows/ 下每个 workflow 都必须有 workflow 覆盖 ----
+    # 两个条件缺一不可：
+    #   1. 改这个 workflow 文件后，至少有一个 workflow 会因此触发
+    #   2. 仓库里至少有一个 always-on 的 workflow（不带 paths 过滤）
+    #      —— 没有它的话，「新增脚本忘了加进 paths」就会静默漏校验：
+    #         连报结论的 workflow 都不跑，什么都没人发现
+    always_on = [w["file"] for w in workflows if w.get("always_on")]
+    no_cover = []
+    for wf in workflows:
+        rel = wf["file"]
+        cov = ci_paths.workflow_coverage(workflows, rel)
+        if not cov["covered"]:
+            no_cover.append(
+                f"workflow 覆盖断言：{rel} 改动后没有任何 workflow 会因此触发 —— "
+                f"防止改了 CI 却没 CI 跑；"
+                f"改法：在 .github/workflows/consistency.yml 的 paths 里加上 "
+                f".github/workflows/**")
+    if not always_on:
+        no_cover.append(
+            "workflow 覆盖断言：仓库里没有 always-on 的 workflow —— "
+            "防止「新增脚本忘了加进 paths」时连结论都没人报；"
+            "改法：新建一个不带 paths 过滤的 workflow（push + pull_request），"
+            "里面跑 scripts/ci_classify.py 报结论")
+    if no_cover:
+        problems.extend(no_cover)
+    else:
+        passed += 1
 
 
 def main():
@@ -300,6 +425,9 @@ def main():
             problems.append(f"{rel}: 缺这些对象的条目 → {'、'.join(missing)}")
         else:
             passed += 1
+
+    # ---- 7. CI 覆盖反向断言 ----
+    check_ci_coverage()
 
     # ---- 汇总 ----
     print(f"磁盘实际：主表 {len(main_imgs)} 张（缩略图 {len(main_thumbs)}）· "

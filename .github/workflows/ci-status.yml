@@ -1,0 +1,60 @@
+name: CI 状态播报
+
+# 这个 workflow 永远触发（push + pull_request，不带 paths 过滤）。
+# 它只做两件事：
+#   1. 跑分类判定（scripts/ci_classify.py）—— 这次改动命中哪些校验
+#   2. 报一句人话结论，写进 Job Summary
+#
+# 为什么要有它：workflow 的 paths 是一份手工维护的清单。新增脚本时忘了
+# 加进清单，那个脚本的改动就不触发任何 CI —— 校验静默漏掉，没人发现。
+# 分类器只在 workflow 已经触发之后才跑，救不了这种漏检。所以这里挂一个
+# 永远触发的轻量探针：任何改动都来报一次「这次命中了什么 / 没命中什么」。
+# 它顺带做一次覆盖体检：改到的脚本要是没被任何 workflow 覆盖，报出来。
+#
+# 它刻意不跑重活（不跑 verify_counts.py / build_thumbs.py）：它一旦也挂掉，
+# 「没验过」和「没跑过」就再也分不清了。真正跑校验的活交给 consistency.yml。
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # 分类器要自己算 merge-base、自己 diff，所以要完整历史；
+          # 只读不写，checkout 完就把凭据丢掉
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 判定本次改动命中哪些校验
+        id: classify
+        run: python scripts/ci_classify.py
+
+      - name: 播报结论
+        env:
+          SUMMARY: ${{ steps.classify.outputs.summary }}
+          MODE: ${{ steps.classify.outputs.mode }}
+          CHECKS: ${{ steps.classify.outputs.checks }}
+          RUN_CHECKS: ${{ steps.classify.outputs.run_checks }}
+        run: |
+          echo "$SUMMARY"
+          {
+            echo "### CI 改动分类"
+            echo ""
+            echo "$SUMMARY"
+            echo ""
+            echo "- 判定模式：$MODE"
+            echo "- 命中校验：$CHECKS"
+            echo "- 会跑的校验：$RUN_CHECKS"
+          } >> "$GITHUB_STEP_SUMMARY"

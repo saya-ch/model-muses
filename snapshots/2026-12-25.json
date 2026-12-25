@@ -1,0 +1,260 @@
+{
+ "clones": {
+  "clones": [
+   {
+    "count": 43,
+    "timestamp": "2026-12-11T00:00:00Z",
+    "uniques": 21
+   },
+   {
+    "count": 264,
+    "timestamp": "2026-12-12T00:00:00Z",
+    "uniques": 124
+   },
+   {
+    "count": 394,
+    "timestamp": "2026-12-13T00:00:00Z",
+    "uniques": 154
+   },
+   {
+    "count": 78,
+    "timestamp": "2026-12-14T00:00:00Z",
+    "uniques": 32
+   },
+   {
+    "count": 19,
+    "timestamp": "2026-12-15T00:00:00Z",
+    "uniques": 18
+   },
+   {
+    "count": 178,
+    "timestamp": "2026-12-16T00:00:00Z",
+    "uniques": 15
+   },
+   {
+    "count": 43,
+    "timestamp": "2026-12-17T00:00:00Z",
+    "uniques": 21
+   },
+   {
+    "count": 49,
+    "timestamp": "2026-12-18T00:00:00Z",
+    "uniques": 10
+   },
+   {
+    "count": 47,
+    "timestamp": "2026-12-19T00:00:00Z",
+    "uniques": 29
+   },
+   {
+    "count": 47,
+    "timestamp": "2026-12-20T00:00:00Z",
+    "uniques": 36
+   },
+   {
+    "count": 267,
+    "timestamp": "2026-12-21T00:00:00Z",
+    "uniques": 26
+   },
+   {
+    "count": 23,
+    "timestamp": "2026-12-22T00:00:00Z",
+    "uniques": 22
+   },
+   {
+    "count": 40,
+    "timestamp": "2026-12-23T00:00:00Z",
+    "uniques": 26
+   },
+   {
+    "count": 38,
+    "timestamp": "2026-12-24T00:00:00Z",
+    "uniques": 28
+   }
+  ],
+  "count": 1530,
+  "uniques": 499
+ },
+ "date": "2026-12-25",
+ "popular_paths": [
+  {
+   "count": 802,
+   "path": "/saya-ch/model-muses",
+   "title": "Overview",
+   "uniques": 498
+  },
+  {
+   "count": 130,
+   "path": "/saya-ch/model-muses/tree/master/原画",
+   "title": "/tree/master/原画",
+   "uniques": 105
+  },
+  {
+   "count": 113,
+   "path": "/saya-ch/model-muses/blob/master/docs/画廊.md",
+   "title": "/blob/master/docs/画廊.md",
+   "uniques": 77
+  },
+  {
+   "count": 96,
+   "path": "/saya-ch/model-muses/blob/master/原画/gpt-ref.jpg",
+   "title": "/blob/master/原画/gpt-ref.jpg",
+   "uniques": 71
+  },
+  {
+   "count": 94,
+   "path": "/saya-ch/model-muses/blob/master/原画/deepseek-ref.jpg",
+   "title": "/blob/master/原画/deepseek-ref.jpg",
+   "uniques": 73
+  },
+  {
+   "count": 83,
+   "path": "/saya-ch/model-muses/blob/master/原画/gemini-ref.jpg",
+   "title": "/blob/master/原画/gemini-ref.jpg",
+   "uniques": 64
+  },
+  {
+   "count": 79,
+   "path": "/saya-ch/model-muses/blob/master/原画/claude-ref.jpg",
+   "title": "/blob/master/原画/claude-ref.jpg",
+   "uniques": 58
+  },
+  {
+   "count": 65,
+   "path": "/saya-ch/model-muses/blob/master/docs/画廊索引.md",
+   "title": "/blob/master/docs/画廊索引.md",
+   "uniques": 24
+  },
+  {
+   "count": 59,
+   "path": "/saya-ch/model-muses/blob/master/docs/素材来源导航.md",
+   "title": "/blob/master/docs/素材来源导航.md",
+   "uniques": 43
+  },
+  {
+   "count": 54,
+   "path": "/saya-ch/model-muses/blob/master/docs/来源与版权.md",
+   "title": "/blob/master/docs/来源与版权.md",
+   "uniques": 44
+  }
+ ],
+ "popular_referrers": [
+  {
+   "count": 422,
+   "referrer": "Google",
+   "uniques": 329
+  },
+  {
+   "count": 88,
+   "referrer": "github.com",
+   "uniques": 32
+  },
+  {
+   "count": 9,
+   "referrer": "Bing",
+   "uniques": 4
+  },
+  {
+   "count": 6,
+   "referrer": "l.meta.ai",
+   "uniques": 4
+  },
+  {
+   "count": 1,
+   "referrer": "guanxing.jizhi.live",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "referrer": "m.sogou.com",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "referrer": "t.co",
+   "uniques": 1
+  },
+  {
+   "count": 1,
+   "referrer": "teams.public.onecdn.static.microsoft",
+   "uniques": 1
+  }
+ ],
+ "repo": "saya-ch/model-muses",
+ "views": {
+  "count": 2536,
+  "uniques": 627,
+  "views": [
+   {
+    "count": 106,
+    "timestamp": "2026-12-11T00:00:00Z",
+    "uniques": 27
+   },
+   {
+    "count": 336,
+    "timestamp": "2026-12-12T00:00:00Z",
+    "uniques": 51
+   },
+   {
+    "count": 155,
+    "timestamp": "2026-12-13T00:00:00Z",
+    "uniques": 40
+   },
+   {
+    "count": 173,
+    "timestamp": "2026-12-14T00:00:00Z",
+    "uniques": 43
+   },
+   {
+    "count": 208,
+    "timestamp": "2026-12-15T00:00:00Z",
+    "uniques": 57
+   },
+   {
+    "count": 165,
+    "timestamp": "2026-12-16T00:00:00Z",
+    "uniques": 53
+   },
+   {
+    "count": 87,
+    "timestamp": "2026-12-17T00:00:00Z",
+    "uniques": 35
+   },
+   {
+    "count": 181,
+    "timestamp": "2026-12-18T00:00:00Z",
+    "uniques": 57
+   },
+   {
+    "count": 194,
+    "timestamp": "2026-12-19T00:00:00Z",
+    "uniques": 44
+   },
+   {
+    "count": 181,
+    "timestamp": "2026-12-20T00:00:00Z",
+    "uniques": 56
+   },
+   {
+    "count": 199,
+    "timestamp": "2026-12-21T00:00:00Z",
+    "uniques": 65
+   },
+   {
+    "count": 220,
+    "timestamp": "2026-12-22T00:00:00Z",
+    "uniques": 70
+   },
+   {
+    "count": 175,
+    "timestamp": "2026-12-23T00:00:00Z",
+    "uniques": 65
+   },
+   {
+    "count": 156,
+    "timestamp": "2026-12-24T00:00:00Z",
+    "uniques": 53
+   }
+  ]
+ }
+}

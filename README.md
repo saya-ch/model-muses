@@ -2,9 +2,9 @@
 
 <p align="center"><img src="assets/cover-ai-synth.png" width="880"></p>
 
-> 35 AI models & platforms · 35 standing portraits + 114 more in the gallery · technical profiles · per-image provenance
+> 36 AI models & platforms · 36 standing portraits + 114 more in the gallery · technical profiles · per-image provenance
 
-本仓库收录 35 个主流大模型与 AI 工具的拟人形象，**同一画师、同一画风**的白底全身立绘，一行一个对象，横向可比。主表只收白底竖版单人全身；同对象的换装、插画与梗图在[画廊](docs/画廊.md)（114 张），站内其余作品只做索引不落地（[画廊索引](docs/画廊索引.md)，2615 件，含 1923 件未署名），站外来源见 [跨平台来源](docs/跨平台来源.md)。
+本仓库收录 36 个主流大模型与 AI 工具的拟人形象，**同一画师、同一画风**的白底全身立绘，一行一个对象，横向可比。主表只收白底竖版单人全身；同对象的换装、插画与梗图在[画廊](docs/画廊.md)（114 张），站内其余作品只做索引不落地（[画廊索引](docs/画廊索引.md)，2615 件，含 1923 件未署名），站外来源见 [跨平台来源](docs/跨平台来源.md)。
 
 每张图配一段对象本体的技术说明：以架构机制与能力方向为底，也收录有明确出处的时效性前沿信息。点缩略图看原图，点对象名进官网。
 
@@ -184,6 +184,11 @@
 <td width="143" align="center"><a href="原画/nanobanana-ref.jpg" title="点开看原图"><img src="原画/thumbs/nanobanana.jpg" width="132"></a></td>
 <td>Nano Banana 是 Google 给 Gemini 图像能力的品牌名，从 <a href="https://blog.google/products-and-platforms/products/gemini/how-nano-banana-got-its-name/">LMArena</a> 盲测代号做成产品线，12 月 8 日上线的 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"><b>Nano Banana 3</b></a>（底座为 <a href="https://deepmind.google/models/model-cards/gemini-3-6-flash/">Gemini 3.6 Flash</a>）把重点从「画得好看」挪到「改得精准」：点一下、涂一笔或说一句话即可圈定某个对象，模型识别它的像素边界只改那一块，阴影、倒影与弯面贴字跟着自己调整；还能把扁平图拆成背景、物体、文字多层并补全被遮挡处，导出可编辑 <a href="https://www.w3.org/TR/SVG2/">SVG</a>，文字直接改写重排而非重画整张。原生输出透明 <a href="https://www.w3.org/TR/png-3/">PNG</a>，可用<a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/hex-color">十六进制色码</a>指定颜色、点名换字体，跨轮编辑时角色与产品保持一致，最高升到 8K。评测里文字渲染与图层分解压过 <a href="https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst">GPT-Image-2.5 Sunburst</a>，色彩与字体控制则输给对手；<a href="https://deepmind.google/models/model-cards/nano-banana-3/">模型卡</a>自陈 1K 小字会糊。全系带 <a href="https://deepmind.google/models/synthid/"><b>SynthID</b></a> 与 <a href="https://c2pa.org/"><b>C2PA</b></a> 水印，<a href="https://ai.google.dev/gemini-api/docs/pricing#gemini-nano-banana-3">API</a> 无免费档、按张计费。</td>
 </tr>
+<tr>
+<td width="170"><b>Kling（可灵）</b><br><a href="https://kling.ai/">官网</a> · <a href="https://kling.ai/document-api/quickStart/productIntroduction/overview">开放平台</a> · <a href="https://kling.ai/release-note/release-history">更新日志</a></td>
+<td width="143" align="center"><a href="原画/kling-ref.jpg" title="点开看原图"><img src="原画/thumbs/kling.jpg" width="132"></a></td>
+<td>Kling（可灵）是快手推出的视频与图像生成平台，2024 年 6 月上线，主打把文本或<a href="https://kling.ai/feature/image-to-video">图像</a>变成带对白、配乐与音效的连续镜头，并能用<a href="https://kling.ai/feature/ai-motion-control">动作控制</a>把参考视频的姿态与表情迁移到静态角色上，经 <a href="https://kling.ai/document-api/quickStart/productIntroduction/overview">开放平台 API</a> 与 <a href="https://docs.comfy.org/tutorials/partner-nodes/overview">ComfyUI 合作节点</a>接入创作流水线。路线从 <a href="https://kling.ai/blog/kling-ai-introduces-native-4k-video-model">原生 4K</a> 与 <a href="https://kling.ai/blog/kling40-kling-visual-realism-creative-control-introducing-storytelling">Kling 4.0</a> 的 30 秒单次生成、10-bit HDR、多关键帧与全模态参考，走到 12 月 14 日的 <a href="https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access">Kling 4.5 Preview</a>：单次最长 45 秒，提示词上限 1.6 万 token，可一次写明镜头顺序与人物动作，另设 480p 样片模式先低成本试拍再出 1080p，对白新增 18 种语言与方言口型同步，企业用户可经 API 精准模式按分镜控制。代价是闭源订阅制，4.5 仍是预览版、正式版未定，<a href="https://kling.ai/docs/user-policy">服务条款</a>要求输出标注 Kling 品牌标识，商用按<a href="https://kling.ai/dev/pricing">付费档</a>分级。</td>
+</tr>
 </table>
 
 ---
@@ -192,11 +197,11 @@
 
 | 文档 | 内容 |
 | --- | --- |
-| [docs/角色设定与设计规律.md](docs/角色设定与设计规律.md) | 35 个对象的层级归类、技术本体速查表、设计符号与真实技术特性的对应关系 |
+| [docs/角色设定与设计规律.md](docs/角色设定与设计规律.md) | 36 个对象的层级归类、技术本体速查表、设计符号与真实技术特性的对应关系 |
 | [docs/画廊.md](docs/画廊.md) | **任何类型的图**：立绘 47 / 插画 26 / 梗图 32 / 设定 8 / 漫画 1，共 114 张，每张都带预览与跳转 |
 | [docs/画廊索引.md](docs/画廊索引.md) | 原站 2615 件未收作品的全量缩略图墙，按对象与类型双索引，含 1923 件未署名作品的外链导览 |
 | [docs/跨平台来源.md](docs/跨平台来源.md) | 站外 9 个平台的采集结果：pixiv、GitHub 开源生态、萌娘百科、社区资源库，以及「为什么大部分没收」的判定标准 |
-| [docs/官方链接索引.md](docs/官方链接索引.md) | 35 个对象的官网 / 文档 / 代码仓库入口，按用途分类跳转 |
+| [docs/官方链接索引.md](docs/官方链接索引.md) | 36 个对象的官网 / 文档 / 代码仓库入口，按用途分类跳转 |
 | [docs/来源与版权.md](docs/来源与版权.md) | 逐图来源表（作品页 / 原图路径 / 尺寸）、来源链路图、三类主体区分、版权与使用提示 |
 | [docs/素材来源导航.md](docs/素材来源导航.md) | 跨模型统一形象、DeepSeek娘专题、通用素材与框架、厂商官方吉祥物，共 40+ 链接 |
 
@@ -204,10 +209,10 @@
 
 | 类型 | 内容 |
 | --- | --- |
-| **主表收录** | 35 张白底全身立绘（35 个对象），分辨率 941×1672 / 1024×1536 / 1143×2048 / 1152×2048 / 1530×2720 / 2160×3840 / 3072×5504 |
+| **主表收录** | 36 张白底全身立绘（36 个对象），分辨率 941×1672 / 1024×1536 / 1143×2048 / 1152×2048 / 1530×2720 / 2160×3840 / 3072×5504 |
 | **变体画廊** | 另有 114 张同对象的其他版本，五区分类，见 [docs/画廊.md](docs/画廊.md) |
 | **同系列但非立绘** | 另有换装版、四季封面、设定表、梗图等 7 件作品，与本仓库统一风格不符、且作者归属更混杂（Ninon / Muto66），**未随本仓库发布**；其逐图来源与授权状态仍在 [docs/来源与版权.md](docs/来源与版权.md) 中完整可查 |
-| **创作者** | 主表：ZipZipPipe 34 张 + @甶丶 1 张（MiMo）。画廊 114 张来自 **22 个来源**，其中蓝色大肥鱼档案馆 43、ZipZipPipe 28、@MX1951 13、@甶丶 4，其余各 1～2 张 |
+| **创作者** | 主表：ZipZipPipe 35 张 + @甶丶 1 张（MiMo）。画廊 114 张来自 **22 个来源**，其中蓝色大肥鱼档案馆 43、ZipZipPipe 28、@MX1951 13、@甶丶 4，其余各 1～2 张 |
 | **归档方** | lmy414（蓝色大肥鱼站点 + 原图仓 + 设定图集）、ObeyYourHeart（FUMO 图鉴）——**仅获收录与下载许可** |
 
 ## 目录结构
@@ -216,7 +221,7 @@
 AI娘原画/
 ├── README.md                 本文件
 ├── LICENSE                   双轨许可：文字 CC BY 4.0 / 图片按作者声明分四档
-├── 原画/                     35 张完整立绘原画（主表，白底竖版）
+├── 原画/                     36 张完整立绘原画（主表，白底竖版）
 │   └── thumbs/               表格内嵌缩略图（等比缩放进 220×320 框）
 ├── 原画/画廊/                114 张画廊图，按类型分五区
 │   ├── 立绘/  47 张          白底/透明底单人全身
@@ -237,7 +242,7 @@ AI娘原画/
 | 对象 | 授权 |
 | --- | --- |
 | README、docs/ 下全部文字内容 | **CC BY 4.0** —— 可自由使用、改编、再发布，需署名、标注许可、注明改动 |
-| `原画/` 下 30 张 · ZipZipPipe（DeepSeek 以外） | **可二创，非商业** —— 作者在视频简介中声明「我的图都是开源的……想拿去再创作什么的我也无所谓了」，但未给正式协议标识。**署名保留，禁止商业使用与转售** |
+| `原画/` 下 31 张 · ZipZipPipe（DeepSeek 以外） | **可二创，非商业** —— 作者在视频简介中声明「我的图都是开源的……想拿去再创作什么的我也无所谓了」，但未给正式协议标识。**署名保留，禁止商业使用与转售** |
 | `原画/deepseek-ref.jpg` | **CC BY-NC-SA 4.0** —— 鲸鱼娘形象由 @上善无形 原创、ZipZipPipe 二创，作者明示「依 CC BY-NC-SA 4.0 非商业使用，二创同协议授权」。**须署名两位作者、非商业、衍生以相同方式共享** |
 | `原画/mimo-ref.jpg` | **CC BY-NC** —— 著作权归 @甶丶 所有。允许非商业使用与二次创作，**须署名** |
 | `原画/画廊/` 下 114 张 | 按权利人分七档：ZipZipPipe 28 张（DeepSeek 相关 CC BY-NC-SA 4.0、其余口头声明可二创）、@MX1951 13 张 **CC0**、@甶丶 4 张 **CC BY-NC**、其他投稿者 13 张**仅授权站点展示**、作者授权 2 张、未填授权 3 张（按最严处理）、蓝色大肥鱼档案馆 43 张 **CC BY-NC-SA 4.0**。逐图标注见 [docs/画廊.md](docs/画廊.md) |
@@ -261,6 +266,6 @@ AI娘原画/
 
 ---
 
-*最后更新：2026-12-12。主表收录 35 个对象（Muse、Suno、Nano Banana 为第 33–35 个），画廊 114 张，索引墙按站点 OpenAPI 快照（2652 件）重建为 2615 件。全部 35 段技术描述按 12 月现况复核：DeepSeek 改为 DSpark 推测解码、混元视频世界模型线为 Apache 2.0、Muse 轻量档为稠密架构。溯源方式：抓取蓝色大肥鱼站 24 个角色页 + 全部 54 页作品列表 + 526 个作品详情页 → 解析 JSON-LD（创作者 / 版权声明 / 授权 / 尺寸 / 描述）→ 下载原图并逐张做完整性校验与白底特征检测 → 本目录图片与站点预览缩略图做整图灰度相关度匹配，22/22 命中相关度 1.000（完全一致）。文心一言娘不在该站作品库中，改由 [ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) 的 `参考原图/04_文心一言娘/` 取得同一画师的原始作品（1143×2048，白底坐姿全身，四角像素 255），整幅格式转换入库。ComfyUI 一张取自画师本人的 pixiv 合集（《一些更新》150718881 · p4，941×1672）。另 10 张（昇腾、阶跃星辰、JEV、LobeHub、GitHub Copilot、Microsoft Copilot、Cloudflare、Muse、Suno、Nano Banana）取自画师 B 站动态，其中 9 张为透明底、整幅合成白底，Cloudflare 一张原图为白底。画廊 114 张同样整幅处理：25 张取自画师 B 站动态（透明底合成白底）、38 张取自站点原图仓、8 张取自 GitHub 开源项目、43 张取自蓝色大肥鱼档案馆，**横版与方图按原比例保存，未缩放、未裁切、未补齐**。**MiMo（小米）一张是主表里唯一的非 ZipZipPipe 作品**，出自画师 @甶丶（站点授权字段为 `license-cc-by-nc`，即署名 + 非商业），1024×1536 透明底，整幅合成白底。全程未做任何截图、裁切或切片。*
+*最后更新：2026-12-29。主表收录 36 个对象（Muse、Suno、Nano Banana、Kling 为第 33–36 个），画廊 114 张，索引墙按站点 OpenAPI 快照（2652 件）重建为 2615 件。全部 35 段原有技术描述按 12 月现况复核，Kling 按 12-14 官方发布写入：DeepSeek 改为 DSpark 推测解码、混元视频世界模型线为 Apache 2.0、Muse 轻量档为稠密架构。溯源方式：抓取蓝色大肥鱼站 24 个角色页 + 全部 54 页作品列表 + 526 个作品详情页 → 解析 JSON-LD（创作者 / 版权声明 / 授权 / 尺寸 / 描述）→ 下载原图并逐张做完整性校验与白底特征检测 → 本目录图片与站点预览缩略图做整图灰度相关度匹配，22/22 命中相关度 1.000（完全一致）。文心一言娘不在该站作品库中，改由 [ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) 的 `参考原图/04_文心一言娘/` 取得同一画师的原始作品（1143×2048，白底坐姿全身，四角像素 255），整幅格式转换入库。ComfyUI 一张取自画师本人的 pixiv 合集（《一些更新》150718881 · p4，941×1672）。另 11 张（昇腾、阶跃星辰、JEV、LobeHub、GitHub Copilot、Microsoft Copilot、Cloudflare、Muse、Suno、Nano Banana、Kling）取自画师 B 站动态，其中 10 张为透明底、整幅合成白底，Cloudflare 一张原图为白底。画廊 114 张同样整幅处理：25 张取自画师 B 站动态（透明底合成白底）、38 张取自站点原图仓、8 张取自 GitHub 开源项目、43 张取自蓝色大肥鱼档案馆，**横版与方图按原比例保存，未缩放、未裁切、未补齐**。**MiMo（小米）一张是主表里唯一的非 ZipZipPipe 作品**，出自画师 @甶丶（站点授权字段为 `license-cc-by-nc`，即署名 + 非商业），1024×1536 透明底，整幅合成白底。全程未做任何截图、裁切或切片。*
 
 > **关于技术描述的时效性**：本表刻意只写**架构机制、能力方向、协议授权**这类相对稳定的结构性事实，**不写具体版本号、跑分、价格、份额与发布日期** —— 这些数字更新极快，写进仓库文档必然过期。每行末尾的官方链接是查证最新信息的入口，请以官方文档为准。

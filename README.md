@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/cover-ai-synth.png" width="880"></p>
 
-> 36 AI models & platforms · 36 standing portraits + 114 more in the gallery · technical profiles · per-image provenance · 上次内容检查：2026-12-29
+> 36 AI models & platforms · 36 standing portraits + 114 more in the gallery · technical profiles · per-image provenance · 上次内容检查：2027-01-01
 
 本仓库收录 36 个主流大模型与 AI 工具的拟人形象，**同一画师、同一画风**的白底全身立绘，一行一个对象，横向可比。主表只收白底竖版单人全身；同对象的换装、插画与梗图在[画廊](docs/画廊.md)（114 张），站内其余作品只做索引不落地（[画廊索引](docs/画廊索引.md)，2615 件，含 1923 件未署名），站外来源见 [跨平台来源](docs/跨平台来源.md)。
 
@@ -32,7 +32,7 @@
 <tr>
 <td width="170"><b>Grok（xAI）</b><br><a href="https://x.ai/">官网</a> · <a href="https://docs.x.ai/">API 文档</a> · <a href="https://github.com/xai-org">GitHub</a></td>
 <td width="143" align="center"><a href="原画/grok-ref.jpg" title="点开看原图"><img src="原画/thumbs/grok.jpg" width="132"></a></td>
-<td>Grok 来自马斯克的 xAI（已并入 SpaceX，现名 SpaceXSI），通用对话推理模型。差异点在<b>实时性</b>——检索层直接接 X 数据流，DeepSearch 一类能力会读当下帖子与突发新闻，而非静态训练知识。输出侧由 <b>Skills</b> 机制承接：把一次教会的工作流存成账号级技能、跨会话复用，并直接产出 Office 文档与 PDF；单次请求可并行发起上百个工具调用。2026 年产品线做了大重整：600 亿美元收购 Cursor 后改名为 <a href="https://docs.x.ai/build/overview"><b>Grok Build</b></a>，与 <a href="https://docs.x.ai/grok-bot/overview"><b>Grok Bot</b></a>（自带云电脑、登录应用自主干活）、Grok API、<a href="https://docs.x.ai/build/agents-window/origin"><b>Grok Origin</b></a> 并列。模型侧明显掉队：旗舰仍是 9 月发的 <a href="https://docs.x.ai/developers/grok-4-7"><b>Grok 4.7</b></a>，Grok 4.8 三次预告落空未发，Grok 5 官方只说「正在训练」；12 月 7 日遭纽约时报起诉（指控抓取付费墙文章、索赔销毁模型）。</td>
+<td>Grok 来自马斯克的 xAI（已并入 SpaceX，现名 SpaceXSI），通用对话推理模型。差异点在<b>实时性</b>——检索层直接接 X 数据流，DeepSearch 一类能力会读当下帖子与突发新闻，而非静态训练知识。输出侧由 <b>Skills</b> 机制承接：把一次教会的工作流存成账号级技能，并直接产出 Office 文档与 PDF；单次请求可并行发起上百个工具调用。2026 年产品线做了大重整：600 亿美元收购 Cursor 后改名为 <a href="https://docs.x.ai/build/overview"><b>Grok Build</b></a>，与 <a href="https://docs.x.ai/grok-bot/overview"><b>Grok Bot</b></a>（自带云电脑自主干活）、Grok API、<a href="https://docs.x.ai/build/agents-window/origin"><b>Grok Origin</b></a> 并列。模型侧刚翻身：旗舰 <a href="https://docs.x.ai/developers/grok-4-7"><b>Grok 4.7</b></a> 之后断档三个月，12 月 31 日 <a href="https://spacexsi.com/news/grok-5"><b>Grok 5 Beta</b></a> 上线——576K 上下文，API 仅限选定企业、测试期半价（<a href="https://docs.x.ai/developers/grok-5-beta"><b>文档</b></a>）；12 月 7 日遭纽约时报起诉（指控抓取付费墙文章、索赔销毁模型）。</td>
 </tr>
 <tr>
 <td width="170"><b>Kimi（月之暗面）</b><br><a href="https://www.moonshot.cn/">官网</a> · <a href="https://platform.moonshot.cn/">开放平台</a> · <a href="https://github.com/MoonshotAI">GitHub</a></td>
@@ -42,7 +42,7 @@
 <tr>
 <td width="170"><b>Qwen（通义千问）</b><br><a href="https://qwenlm.github.io/">官网</a> · <a href="https://github.com/QwenLM">GitHub</a></td>
 <td width="143" align="center"><a href="原画/qwen-ref.jpg" title="点开看原图"><img src="原画/thumbs/qwen.jpg" width="132"></a></td>
-<td>Qwen（千问，原通义千问）是阿里通义实验室的开源模型系列。2026 年走<b>双轨</b>：旗舰 <a href="https://www.alibabacloud.com/help/en/model-studio/qwen4-max"><b>Qwen4-Max</b></a>（2.4T 参数、71B 激活、1M 上下文）只开 API 不放权重；12 月 4 日放出首个开源 Qwen4——<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"><b>Qwen4-35B-A3B</b></a>，<a href="https://www.apache.org/licenses/LICENSE-2.0"><b>Apache 2.0</b></a> 无条件商用，35B 总参只激活 3B，1M 上下文、原生读图文视频。架构是<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"><b>混合线性注意力</b></a>：每 4 层里 3 层 <a href="https://arxiv.org/abs/2412.06464">Gated DeltaNet</a> 保持定长记忆、1 层 <a href="https://arxiv.org/abs/2608.30320">Qwen Sparse Attention</a> 回看选定 token，这才让百万上下文跑得动。外部评测列为同尺寸开源第一，代价是话多：跑评测用了 1.75 亿输出 token，近同类两倍。同期落地国行 iPhone：iOS 27.3 的 Apple Intelligence 由它驱动 Siri、写作与视觉，但不含新一代 Siri AI。</td>
+<td>Qwen（千问，原通义千问）是阿里通义实验室的开源模型系列。2026 年走<b>双轨</b>：旗舰 <a href="https://www.alibabacloud.com/help/en/model-studio/qwen4-max"><b>Qwen4-Max</b></a>（2.4T 参数、71B 激活）只开 API 不放权重；12 月 4 日放出首个开源 Qwen4——<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"><b>Qwen4-35B-A3B</b></a>，<a href="https://www.apache.org/licenses/LICENSE-2.0"><b>Apache 2.0</b></a> 无条件商用，35B 总参只激活 3B，1M 上下文、原生读图文视频。架构是<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"><b>混合线性注意力</b></a>：每 4 层里 3 层 <a href="https://arxiv.org/abs/2412.06464">Gated DeltaNet</a> 保持定长记忆、1 层 <a href="https://arxiv.org/abs/2608.30320">Qwen Sparse Attention</a> 回看选定 token，这才让百万上下文跑得动。外部评测列为同尺寸开源第一，代价是话多。12 月 30 日发 <a href="https://qwen.ai/blog?id=qwen_audio_4"><b>Qwen-Audio-4</b></a> 语音三件套：实时对话、153 语转写、138 语合成。同期落地国行 iPhone：iOS 27.3 的 Apple Intelligence 由它驱动，不含新一代 Siri AI。</td>
 </tr>
 <tr>
 <td width="170"><b>GLM（智谱）</b><br><a href="https://docs.bigmodel.cn/">开放文档</a> · <a href="https://github.com/THUDM">GitHub</a></td>
